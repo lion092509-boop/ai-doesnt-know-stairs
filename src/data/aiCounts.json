@@ -1,0 +1,18 @@
+{
+  "note": "GenRank.com API v2로 받은 2026-10-25~2026-12-27 주(10주)의 한국어 답변을 센 값. 답변 원문과 전체 추천 목록은 GenRank 규칙에 따라 저장소에 넣지 않음.",
+  "weeks": 10,
+  "week_from": "2026-10-25",
+  "week_to": "2026-12-27",
+  "ai_services": 8,
+  "recommendations_over": 11000,
+  "places_over": 1200,
+  "answers_read": 1224,
+  "answers_with_stairs_or_wheels": 28,
+  "answers_with_any_walking_burden": 67,
+  "categories": [
+    { "category": "places-travel-attractions", "label": "관광 명소", "answers": 432, "mentions": 16 },
+    { "category": "places-travel-unesco", "label": "유네스코 세계유산", "answers": 216, "mentions": 7 },
+    { "category": "places-travel-parks", "label": "국립공원·자연", "answers": 216, "mentions": 4 },
+    { "category": "places-cultural", "label": "박물관·미술관·문화", "answers": 360, "mentions": 1 }
+  ]
+}

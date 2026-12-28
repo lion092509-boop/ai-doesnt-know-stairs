@@ -1,3 +1,4 @@
+import { StairMentions, WeekRanks } from '../components/WeekRanks';
 import { placeIntro } from '../utils/placeIntro';
 import { photoAlt } from '../utils/photoCredits';
 import { PhotoCreditLine } from '../components/PhotoCreditLine';
@@ -47,13 +48,18 @@ function Shell({ root, children }: { root: string; children: ReactNode }) {
   );
 }
 
-function SpotRows({ spots, root, cols }: { spots: Spot[]; root: string; cols?: boolean }) {
+function SpotRows({ spots, root, cols, source }: { spots: Spot[]; root: string; cols?: boolean; source?: boolean }) {
   return (
     <ul className={cols ? 'rows cols' : 'rows'}>
       {spots.map((s) => (
         <li key={s.id}>
           <a href={root + placePath(s.name)}>{s.name}</a>
           <span className={s.mobility.grade}>{floorText(s)}</span>
+          {source && (
+            <a className="row-source" href={s.genrank.url}>
+              GenRank.com {s.genrank.category_label} {s.genrank.category_rank}위
+            </a>
+          )}
         </li>
       ))}
     </ul>
@@ -297,10 +303,18 @@ export function HomeFallback({ spots, audit }: { spots: Spot[]; audit: AuditData
       <p>
         AI가 추천한 국내 명소의 계단과 경사를 아파트 층수로 바꾸고, 부모님과 걷기 편한 평지 코스로 다시 짜 드려요.
       </p>
+      <h2>부모님이 쉬지 않고 몇 층까지 오르세요?</h2>
+      <p className="first-html-floors">
+        {[1, 3, 5, 10].map((floors) => (
+          <a key={floors} href={`./?floors=${floors}`}>{floors === 10 ? '10층 이상' : `${floors}층`}</a>
+        ))}
+      </p>
+      <WeekRanks spots={spots} audit={audit} />
+      <StairMentions />
       {groupByRegion(spots).map(([region, list]) => (
         <section key={region}>
           <h2>{region}</h2>
-          <SpotRows spots={list} root="./" />
+          <SpotRows spots={list} root="./" source />
         </section>
       ))}
       <CollectionLinks audit={audit} root="./" />

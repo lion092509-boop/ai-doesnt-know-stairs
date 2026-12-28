@@ -20,10 +20,12 @@ interface Props {
   onChange: (limit: number) => void;
   onDone: () => void;
   onNoStairs: () => void;
+  /** 질문 아래에 이어지는 내용. */
+  children?: React.ReactNode;
 }
 
 /** 첫 화면. 부모님이 쉬지 않고 오르는 층수를 계단 그림에서 고른다. */
-export const FloorQuestion: React.FC<Props> = ({ limit, onChange, onDone, onNoStairs }) => {
+export const FloorQuestion: React.FC<Props> = ({ limit, onChange, onDone, onNoStairs, children }) => {
   const dragging = useRef(false);
   const shown = Math.max(1, limit);
 
@@ -36,6 +38,7 @@ export const FloorQuestion: React.FC<Props> = ({ limit, onChange, onDone, onNoSt
 
   const right = (shown - 1) % 2 === 0;
   return (
+    <>
     <main className="floor-ask">
       <div className="floor-ask-in">
         <p className="floor-ask-brand">AI는 계단을 몰라요</p>
@@ -92,5 +95,7 @@ export const FloorQuestion: React.FC<Props> = ({ limit, onChange, onDone, onNoSt
         <button type="button" className="floor-ask-none" onClick={onNoStairs}>계단은 아예 못 오르세요</button>
       </div>
     </main>
+    {children && <div className="floor-ask-more">{children}</div>}
+    </>
   );
 };

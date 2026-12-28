@@ -1,7 +1,11 @@
 import React from 'react';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import type { AuditData } from '../types';
+import AI_COUNTS from '../data/aiCounts.json';
+import { categoryUrl } from '../utils/genrankLabel';
 import { formatWeek } from '../utils/week';
+
+const num = (n: number) => n.toLocaleString('ko-KR');
 
 interface Props {
   audit: AuditData;
@@ -25,18 +29,21 @@ export const EvidenceSection: React.FC<Props> = ({ audit }) => {
       <div className="evidence-body">
         <div className="evidence-intro-grid">
           <div>
-            <h2 className="evidence-title">GenRank.com AI 추천 데이터 관측 요약</h2>
+            <h2 className="evidence-title num">
+              10주 동안 AI가 국내 여행지 {num(AI_COUNTS.places_over)}여 곳을 {num(AI_COUNTS.recommendations_over)}번 넘게 추천했어요
+            </h2>
             <p className="evidence-desc">
-              ChatGPT·Claude·Gemini·네이버 AI·구글 AI의 국내 여행 답변{' '}
-              <strong className="num">{audit.total_responses}건</strong>(출처{' '}
-              <strong className="num">{audit.total_citations}개</strong>)을 GenRank API v2로 수집해
-              교차 대조했어요. 이 중 계단·휠체어·무장애 정보가 포함된 답변은{' '}
-              <strong className="num">{audit.total_mobility_mentions}건({audit.mention_rate}%)</strong>,
-              한국관광공사 무장애 DB 인용은{' '}
-              <strong className="num">
-                {audit.visitkorea_access_citations}개({audit.visitkorea_citation_rate}%)
-              </strong>
-              로 확인돼, 추천 순위에 무장애 정보를 결합해 제공합니다.
+              ChatGPT·Claude·Gemini·네이버 AI·구글 AI 등 AI 서비스 {AI_COUNTS.ai_services}개의 답변을 GenRank.com에서 모아
+              셌어요. 2026년 10월 25일 주부터 12월 27일 주까지예요.
+            </p>
+            <p className="evidence-desc">
+              같은 기간의 관광 명소·문화·유네스코·국립공원 답변{' '}
+              <strong className="num">{num(AI_COUNTS.answers_read)}개</strong>에서 계단이나 휠체어, 유모차로 다니기 어떤지 말한
+              답변은 <strong className="num">{AI_COUNTS.answers_with_stairs_or_wheels}개</strong>였어요. 오르막이나 체력
+              이야기까지 넓게 세도 {AI_COUNTS.answers_with_any_walking_burden}개예요. 그래서 이 앱이 계단 높이를 붙였어요.
+            </p>
+            <p className="evidence-method">
+              센 방법: 낱말이 나온 자리를 하나씩 읽고 “계단식 폭포”처럼 다니기와 상관없는 말은 뺐어요. 등산할 산, 섬, 해변을 물은 답변은 세지 않았어요. 산은 AI도 오르막을 자주 말해요.
             </p>
             <p className="evidence-method">
               판정 기준: 실내는 공공 무장애 편의시설(출입구·휠체어·화장실·주차), 야외는 SRTM 30m 지형 경사(1층 ≈ 3m)와
@@ -45,20 +52,17 @@ export const EvidenceSection: React.FC<Props> = ({ audit }) => {
             </p>
           </div>
 
-          <div className="audit-table" role="region" aria-label="카테고리별 무장애 언급률">
-            {audit.categories.map((cat) => (
+          <div className="audit-table" role="region" aria-label="분야별로 계단이나 휠체어, 유모차를 말한 답변 수">
+            {AI_COUNTS.categories.map((cat) => (
               <div key={cat.category} className="audit-row">
-                <a href={cat.url} target="_blank" rel="noopener noreferrer" className="audit-cat-link">
+                <a href={categoryUrl(cat.category) ?? undefined} target="_blank" rel="noopener noreferrer" className="audit-cat-link">
                   {cat.label}
                 </a>
                 <div className="audit-bar-bg" aria-hidden="true">
-                  <div
-                    className="audit-bar-fill"
-                    style={{ width: `${Math.max(cat.mention_rate, 3)}%` }}
-                  />
+                  <div className="audit-bar-fill" style={{ width: `${(cat.mentions / cat.answers) * 100}%` }} />
                 </div>
                 <span className="audit-count num">
-                  {cat.mobility_mentions}/{cat.responses} ({cat.mention_rate}%)
+                  {cat.answers}개 중 {cat.mentions}개
                 </span>
               </div>
             ))}

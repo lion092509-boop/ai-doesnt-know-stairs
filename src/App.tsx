@@ -1,5 +1,7 @@
 import { FloorQuestion } from './components/FloorQuestion';
 import { FirstPicks } from './components/FirstPicks';
+import { StatusNotice } from './components/StatusNotice';
+import { StairMentions, WeekRanks } from './components/WeekRanks';
 import { climbLeft, PICK_AREAS, PICK_COUNT, type FirstPick, areaPlaceLabel, areaView, firstPicks, isPicked, nextPage, pickAt, pickPage, steepNote, swapHard } from './utils/firstPicks';
 import { FacilityTags } from './components/FacilityTags';
 import { DEFAULT_LIMIT, MAX_LIMIT, climbVerdict, limitText, parseLimit, readSavedLimit, saveLimit } from './utils/climb';
@@ -234,17 +236,25 @@ export default function App() {
   const [liveDone, setLiveDone] = useState<boolean>(false);
 
   // Lazy-load nationwide barrier-free places on mount so map & search reflect them immediately
+  const [placesStatus, setPlacesStatus] = useState<'loading' | 'slow' | 'ready' | 'failed'>('loading');
+  const [placesTry, setPlacesTry] = useState(0);
   useEffect(() => {
     let alive = true;
+    setPlacesStatus('loading');
+    const slow = window.setTimeout(() => alive && setPlacesStatus('slow'), 3000);
     loadBfPlaces()
       .then((list) => {
-        if (alive) setBfList(list);
+        if (!alive) return;
+        setBfList(list);
+        setPlacesStatus('ready');
       })
-      .catch(() => {});
+      .catch(() => alive && setPlacesStatus('failed'))
+      .finally(() => window.clearTimeout(slow));
     return () => {
       alive = false;
+      window.clearTimeout(slow);
     };
-  }, []);
+  }, [placesTry]);
 
   useEffect(() => {
     document.body.classList.toggle('large-text', largeText);
@@ -634,7 +644,10 @@ export default function App() {
         onChange={setLimit}
         onDone={() => finish(Math.max(1, limit))}
         onNoStairs={() => finish(0)}
-      />
+      >
+        <WeekRanks spots={SPOTS} audit={AUDIT} />
+        <StairMentions />
+      </FloorQuestion>
     );
   }
 
@@ -725,6 +738,14 @@ export default function App() {
       </div>
 
       <main className={`page-container ${isMapView ? 'page-container--map' : activeTab === 'first' ? 'page-container--first' : ''}`}>
+        {placesStatus === 'slow' && (
+          <StatusNotice kind="loading" title="전국 장소를 받는 중이에요">인터넷이 느리면 조금 걸려요.</StatusNotice>
+        )}
+        {placesStatus === 'failed' && (
+          <StatusNotice kind="failed" title="전국 장소를 받지 못했어요" onRetry={() => setPlacesTry((n) => n + 1)}>
+            인터넷 연결을 확인해 주세요. 대표 명소는 그대로 볼 수 있어요.
+          </StatusNotice>
+        )}
         {activeTab === 'first' ? (
           <FirstPicks
             area={area}

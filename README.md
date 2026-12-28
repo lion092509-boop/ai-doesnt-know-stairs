@@ -32,14 +32,16 @@ AI에게 여행지를 추천받은 뒤 출발하기 전에 씁니다. 동행을 
 
 ## 데이터에서 찾은 것
 
-2026년 12월 20일 주에 GenRank.com이 측정한 국내 여행·문화 4개 카테고리의 AI 답변 114건을 읽고, 답변에 달린 출처 556개를 확인했습니다.
+2026년 10월 25일부터 12월 27일까지 10주 동안 AI 서비스 8개의 답변에서 국내 여행지 1,200여 곳이 11,000번 넘게 추천됐습니다. 주, 질문, AI, 장소가 같으면 한 번으로 세고 축제, 숙소, 맛집, 쇼핑, 해외는 뺐습니다. GenRank.com이 발표한 수치가 아니라 API로 받은 답변을 이 앱에서 직접 센 값입니다. 1,200여 곳의 계단을 모두 확인한 것은 아닙니다. 많이 추천된 곳부터 근거를 찾고 있고, 못 찾은 산은 "확인 전"이라고 적습니다.
 
-- 계단, 오르막, 휠체어처럼 이동과 관련된 말 12개 가운데 하나라도 쓴 답변은 6건(5.3%)입니다.
-- 한국관광공사 무장애 여행을 출처로 단 경우는 4개(0.7%)입니다.
+같은 10주의 관광 명소, 문화, 유네스코, 국립공원 답변 1,224개도 살펴봤습니다.
+
+- 계단이나 휠체어, 유모차로 다니기 어떤지 말한 답변은 28개(2.3%)입니다.
+- 오르막이나 체력 이야기까지 넓게 세도 67개(5.5%)입니다.
+
+낱말이 나온 자리를 Claude가 하나씩 읽고 "계단식 폭포"처럼 다니기와 상관없는 말을 뺐습니다. 등산할 산, 섬, 해변을 물은 답변은 세지 않았습니다. 산은 AI도 오르막을 자주 말합니다. 분야별 수는 `src/data/aiCounts.json`에 있습니다.
 
 그래서 AI 추천은 GenRank.com에서 가져오고, 부모님과 갈 만한지는 공공 무장애 데이터와 지형 고도로 확인해 힘든 곳만 바꿉니다.
-
-AI가 국내 여행지를 얼마나 추천하는지도 셌습니다. 2026년 10월 25일부터 12월 27일까지 10주 동안 AI 서비스 8개의 답변에서 국내 여행지 1,200여 곳이 11,000번 넘게 추천됐습니다. 주, 질문, AI, 장소가 같으면 한 번으로 세고 축제, 숙소, 맛집, 쇼핑, 해외는 뺐습니다. GenRank.com이 발표한 수치가 아니라 API로 받은 답변을 이 앱에서 직접 센 값입니다. 1,200여 곳의 계단을 모두 확인한 것은 아닙니다. 많이 추천된 곳부터 근거를 찾고 있고, 못 찾은 산은 "확인 전"이라고 적습니다.
 
 ## 사용한 GenRank.com API
 
@@ -87,13 +89,13 @@ TOUR_API_KEY=... node scripts/collect-visitkorea.mjs
 | 심사 항목 (각 10점) | 구현 | 파일 |
 |---|---|---|
 | 독창성 | AI가 추천한 곳을 부모님이 오르는 층수로 검사해 힘든 곳만 바꿈 | `src/utils/firstPicks.ts`, `src/utils/climb.ts`, `src/components/FirstPicks.tsx` |
-| 데이터의 새 쓰임 | AI 추천 순위에 전국 무장애 편의시설과 지형 고도를 결합 | `src/utils/bfPlaces.ts`, `src/data/` |
+| 데이터의 새 쓰임 | AI 추천 순위에 전국 무장애 편의시설과 지형 고도를 결합. AI 답변 1,224개 중 계단이나 휠체어, 유모차 이야기를 한 답변을 분야별로 셈 | `src/components/WeekRanks.tsx`, `src/utils/bfPlaces.ts`, `src/data/` |
 | 사용자와 문제 | 부모님, 휠체어·유모차 동행 두 가지로 기준을 나눔 | `src/utils/hiddenSpots.ts` |
 | 핵심 기능 | 검색 경고, 대신 갈 곳, 코스 재설계 | `src/utils/courseEngine.ts`, `src/components/PasteCheckerModal.tsx`, `src/components/HardPlaceNotices.tsx` |
-| 디자인과 만듦새 | 층수와 경사 곡선으로 높이 비교, 큰 글씨 모드 | `src/components/StairVisualizer.tsx`, `src/styles.css` |
+| 디자인과 만듦새 | 폰(390px) 먼저 설계: 계단 그림에서 층수를 고르고, 2x2 사진과 큰 버튼 2개로 이어짐. 색은 초록(갈 만함), 주황(쉬엄쉬엄), 빨강(힘듦) 셋, 큰 글씨 모드 | `src/components/FloorQuestion.tsx`, `src/components/FirstPicks.tsx`, `src/styles.css` |
 | 검색 노출 | 내용이 담긴 첫 HTML, 페이지별 제목·설명·대표 이미지, 장소·카테고리·질문별 주소 | `src/pages/`, `scripts/prerender.mjs` |
-| GenRank.com 연결 | 순위 옆에 측정 주 표시, 카테고리·명소·질문 페이지 링크 | `src/utils/week.ts`, `scripts/refresh-genrank.mjs` |
-| 안정성 | 키 없는 정적 빌드, 검색 결과 없음과 연결 실패를 다르게 안내 | `.github/workflows/`, `src/App.tsx` |
+| GenRank.com 연결 | 순위마다 측정 주와 GenRank.com 원문 링크, 한 주 전 순위 | `src/components/WeekRanks.tsx`, `src/utils/week.ts`, `scripts/refresh-genrank.mjs` |
+| 안정성 | 키 없는 정적 빌드. 자료가 늦으면 받는 중, 못 받으면 실패 안내와 다시 받기, 검색 결과가 없으면 없다고 안내. 지도 서버가 막히면 예비 서버로 넘어감 | `src/components/StatusNotice.tsx`, `src/components/SpotMapView.tsx`, `.github/workflows/` |
 | 확산 2개 항목 | 장소별 공유 주소와 미리보기 이미지 | `src/pages/renderSite.tsx`, `public/og/` |
 
 ## AI 도구를 쓴 범위

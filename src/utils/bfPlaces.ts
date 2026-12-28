@@ -177,6 +177,10 @@ export function loadBfPlaces(): Promise<BfPlace[]> {
       cachedList = list;
       return list;
     });
+    // 한 번 못 받았다고 계속 실패로 남지 않게, 다음에 다시 받는다.
+    cachedPromise.catch(() => {
+      cachedPromise = null;
+    });
   }
   return cachedPromise;
 }

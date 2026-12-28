@@ -4,6 +4,7 @@ import type { CompanionMode, Spot } from '../types';
 import type { Visit } from '../utils/climb';
 import { AI_WEEK, type AiSwap, type FirstPick, PICK_AREAS, climbLeft, rankText, visitText } from '../utils/firstPicks';
 import { climbHeight } from '../utils/bfPlaces';
+import { categoryUrl, shortCategory } from '../utils/genrankLabel';
 import { formatWeek } from '../utils/week';
 import { placeIntro } from '../utils/placeIntro';
 import { PhotoCreditLine } from './PhotoCreditLine';
@@ -59,6 +60,25 @@ const shortName = (label: string) => label.replace(/ (본관|서울)$/, '').repl
 
 /** 받침에 맞춰 은/는을 붙인다. */
 const withTopic = (name: string) => `${name}${(name.charCodeAt(name.length - 1) - 0xac00) % 28 ? '은' : '는'}`;
+
+/** 이 순위가 나온 GenRank.com 원문. 전국 자료에서 고른 곳은 분야 순위표로 잇는다. */
+const RankSource: React.FC<{ pick: FirstPick }> = ({ pick: { spot, place } }) => {
+  const link = spot
+    ? { url: spot.genrank.url, label: spot.genrank.category_label, rank: spot.genrank.category_rank }
+    : place?.rank && { url: categoryUrl(place.rank[0]), label: place.rank[0], rank: place.rank[1] };
+  if (!link?.url) return null;
+  return (
+    <a
+      className="first-pick-source num"
+      href={link.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`GenRank.com ${shortCategory(link.label)} ${link.rank}위 원문, ${formatWeek(AI_WEEK)}`}
+    >
+      GenRank.com {formatWeek(AI_WEEK).replace(' 측정', '')}
+    </a>
+  );
+};
 
 interface Props {
   area: string;
@@ -152,6 +172,7 @@ export const FirstPicks: React.FC<Props> = ({ area, picks, mode, ai, steep, onOp
                   <span className="first-pick-intro">{place ? place.text : placeIntro(id)}</span>
                 </span>
               </button>
+              <RankSource pick={pick} />
             </li>
           );
         })}
