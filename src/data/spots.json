@@ -1,0 +1,3694 @@
+[
+  {
+    "id": "spot-01",
+    "name": "국립중앙박물관",
+    "aliases": [
+      "중앙박물관"
+    ],
+    "genrank_name": "국립중앙박물관",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 192.39,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 1,
+      "previous_rank": 1,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립중앙박물관",
+      "contentId": "129703",
+      "cotId": "7d098879-9fd1-4b7a-b350-1815a4271deb",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7d098879-9fd1-4b7a-b350-1815a4271deb",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 12,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인전용 주차구역 있음(지하1층 총 24개가 설치되어 있으며 엘리베이터 이용 가능함)장애인주차요금 무료",
+        "접근 경로": "경사로 이용 가능",
+        "휠체어 대여": "1층 안내데스크에서 휠체어 10대 대여 가능",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음(긴급통보장치 있음)_무장애 편의시설",
+        "관람석": "장애인 관람석 있음(대강당 장애인석은 강단 바로 앞에 위치)경사로 있음극장 용의 장애인석은 출입문 바로 앞에 설치되어 있으며 수평접근이 가능함",
+        "유모차 대여": "대여 가능(상설전시관 1층)",
+        "수유실": "수유실 있음(1층 문화상품점 맞은편)아기침대, 소파, 정수기 등 구비되어 있음",
+        "영유아 기타": "아기침대, 소파, 정수기 등 구비되어 있음",
+        "오디오가이드": "음성안내 가이드 있음기획전시관 안내데스크와 상설전시관 안네데스크에서 오디오 가이드 대여 가능하며 대여료 3천원",
+        "점자 안내물": "전시관별로 촉지도식 안내판이 설치되어 있으며 전시물 전면에 점자안내판과 모형이 설치되어 있음계단 손잡이에 점자표지판이 설치되어 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 구간 평지·엘리베이터 완비, 휠체어 10대 대여",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "지하 1층 장애인 주차장→전시관 엘리베이터 직결, 상설전시관 휠체어 10대 무료 대여",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 87.1,
+      "knee": 90.3,
+      "wheelchair": 88.5,
+      "stroller": 85.7,
+      "short_walk": 83.7
+    },
+    "ai_rank": 1,
+    "coords": {
+      "lat": 37.52393,
+      "lng": 126.98049
+    }
+  },
+  {
+    "id": "spot-02",
+    "name": "N서울타워",
+    "aliases": [
+      "남산타워",
+      "남산서울타워"
+    ],
+    "genrank_name": "N서울타워",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 122.03,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 1,
+      "previous_rank": 1,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/n%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "남산서울타워",
+      "contentId": "126535",
+      "cotId": "d98a4e57-86de-4fae-a33e-7e60ed33fef6",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d98a4e57-86de-4fae-a33e-7e60ed33fef6",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설(장애인등록 차량의 경우, 남산서울타워 주차장까지 차량이동 가능)",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능(5층)",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음(1층,2층,4층,5층,T5층)",
+        "지체장애 기타": "남산 케이블카는 휠체어 접근이 어려움",
+        "유모차 대여": "대여가능(5층)",
+        "수유실": "수유실 있음(5층)"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 65,
+      "elevation_source": "명동역에서 남산 정상까지 약 200m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "명동역에서 걸어 오르면 계단과 급경사가 이어짐",
+      "walk_min": 35,
+      "terrain_tag": "급경사·계단",
+      "can_bypass": true,
+      "bypass_tip": "01A·01B 순환버스를 타고, 내려서 타워까지 남은 오르막만 걷기. 남산케이블카는 약 138m만 올려 주므로 명동역부터 약 20층은 걸어야 함",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "명동역",
+        "남산 정상"
+      ],
+      "bypass_climb": "some"
+    },
+    "scores": {
+      "overall": 10,
+      "knee": 14.9,
+      "wheelchair": 5,
+      "stroller": 6,
+      "short_walk": 14.1
+    },
+    "ai_rank": 2,
+    "coords": {
+      "lat": 37.55143,
+      "lng": 126.988
+    }
+  },
+  {
+    "id": "spot-03",
+    "name": "국립현대미술관 서울",
+    "aliases": [
+      "국립현대미술관"
+    ],
+    "genrank_name": "국립현대미술관 서울",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 96.34,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 3,
+      "previous_rank": 3,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%84%9C%EC%9A%B8",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립현대미술관 서울",
+      "contentId": "1934593",
+      "cotId": "7a262209-3e4e-4525-9734-51afc27cbc6b",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7a262209-3e4e-4525-9734-51afc27cbc6b",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 11,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인전용 주차구역 있음(15대/지하2층 10대, 지하3층 5대)_무장애 편의시설",
+        "휠체어 대여": "휠체어 대여가능 (수동 5대, 전동스쿠터 2대 / 안내데스크에서 대여가능)",
+        "출입구": "경사로를 이용하여 휠체어로 출입가능",
+        "엘리베이터": "엘리베이터",
+        "장애인 화장실": "다목적 화장실 있음 (장애인, 영유아가족 이용가능)",
+        "관람석": "장애인 전용 관람석 및 공간 있음",
+        "유모차 대여": "유모차 대여",
+        "수유실": "수유실 있음(1층)",
+        "점자 블록": "점자블록 설치되어있음",
+        "점자 안내물": "점자촉지도 설치되어있음 (3개소 배치/ 주출입구, 1층로비, 지하1층 전시실)",
+        "수어 안내": "예약시 수화안내 준비 가능"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 층 엘리베이터·경사로·전동휠체어 대여 완비",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "지하 주차장 엘리베이터 직결, 수동·전동 휠체어 7대 및 휴식 벤치 완비",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 84.3,
+      "knee": 89.3,
+      "wheelchair": 83.4,
+      "stroller": 81.3,
+      "short_walk": 83.3
+    },
+    "ai_rank": 3,
+    "coords": {
+      "lat": 37.57912,
+      "lng": 126.98043
+    }
+  },
+  {
+    "id": "spot-22",
+    "name": "설악산 국립공원",
+    "aliases": [
+      "설악산"
+    ],
+    "genrank_name": "설악산 국립공원",
+    "region": "강원",
+    "is_indoor": false,
+    "genrank": {
+      "score": 91.31,
+      "category": "places-travel-parks",
+      "category_label": "국립공원·자연",
+      "category_rank": 2,
+      "previous_rank": 2,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%A4%EC%95%85%EC%82%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-parks",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "설악산 국립공원(외설악)",
+      "contentId": "127586",
+      "cotId": "813b0c5c-b637-4126-8441-6faebf9fefc4",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=813b0c5c-b637-4126-8441-6faebf9fefc4",
+      "physicalCnt": 4,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 4,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 220,
+      "elevation_source": "설악산 소공원에서 울산바위 정상까지 약 660m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "울산바위 코스는 바위길과 철계단이 길게 이어짐",
+      "walk_min": 60,
+      "terrain_tag": "산악 계단",
+      "can_bypass": true,
+      "bypass_tip": "등산 코스 대신 소공원과 신흥사 주변만 걷거나 권금성 케이블카를 이용. 케이블카 위쪽은 바위길이라 승강장 주변까지만",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "설악산 소공원",
+        "울산바위 정상"
+      ],
+      "bypass_climb": "none",
+      "hike": true
+    },
+    "scores": {
+      "overall": 5,
+      "knee": 5,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 5
+    },
+    "ai_rank": 4,
+    "coords": {
+      "lat": 38.1726,
+      "lng": 128.4882
+    }
+  },
+  {
+    "id": "spot-37",
+    "name": "지리산",
+    "aliases": [
+      "지리산 국립공원",
+      "지리산국립공원"
+    ],
+    "genrank_name": "지리산",
+    "region": "전라",
+    "is_indoor": false,
+    "genrank": {
+      "score": 87.61,
+      "category": "places-travel-parks",
+      "category_label": "국립공원·자연",
+      "category_rank": 3,
+      "previous_rank": 3,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EB%A6%AC%EC%82%B0",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-parks",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "지리산국립공원(구례)",
+      "contentId": "127590",
+      "cotId": "c54eb222-52aa-48e4-be13-bea04eb9a660",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=c54eb222-52aa-48e4-be13-bea04eb9a660",
+      "physicalCnt": 2,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 2,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음_무장애 편의시설",
+        "장애인 화장실": "장애인 화장실 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 135,
+      "elevation_source": "성삼재 휴게소에서 노고단 정상까지 약 405m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "성삼재에서 노고단까지 산길 오르막이 계속됨",
+      "walk_min": 70,
+      "terrain_tag": "산악 장거리",
+      "can_bypass": true,
+      "bypass_tip": "성삼재 휴게소까지 차로 올라가 전망만 보고 내려오기",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "성삼재 휴게소",
+        "노고단 정상"
+      ],
+      "bypass_climb": "none",
+      "hike": true
+    },
+    "scores": {
+      "overall": 5,
+      "knee": 5,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 5
+    },
+    "ai_rank": 5,
+    "coords": {
+      "lat": 35.33694,
+      "lng": 127.73056
+    }
+  },
+  {
+    "id": "spot-04",
+    "name": "창덕궁",
+    "aliases": [
+      "창덕궁 후원"
+    ],
+    "genrank_name": "창덕궁",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 85.13,
+      "category": "places-travel-unesco",
+      "category_label": "유네스코 세계유산",
+      "category_rank": 3,
+      "previous_rank": 5,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%B0%BD%EB%8D%95%EA%B6%81",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-unesco",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "창덕궁과 후원 [유네스코 세계유산]",
+      "contentId": "127642",
+      "cotId": "2a6be831-20e6-49b3-9539-9fccdf4021cd",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2a6be831-20e6-49b3-9539-9fccdf4021cd",
+      "physicalCnt": 5,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 10,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인전용 주차구역 있음(돈화문 좌측, 2개)_무장애 편의시설",
+        "접근 경로": "휠체어 접근 가능",
+        "휠체어 대여": "휠체어 대여 가능함(안내부스, 6대)",
+        "출입구": "주출입구 무단차관람동선 내 전각마다 경사로가 설치되어 있음",
+        "장애인 화장실": "장애인 화장실 있음(돈화문, 낙선재, 부용정 옆)3개소 모두 긴급통보장치가 설치되어 있음",
+        "유모차 대여": "유모차 대여 가능함(10대, 돈화문 좌측 안내부스)",
+        "수유실": "수유실 있음(낙선재 맞은편 화장실)기저기교환대와 세면대, 전자레인지, 정수기, 소파 구비되어 있음",
+        "영유아 기타": "기저귀교환대 있음(수유실과 돈화문 옆 여자화장실, 낙선재 화장실 내부)",
+        "오디오가이드": "창덕궁 이야기 어플과 스마트투어가이드 어플을 설치후 전각 안내판 앞에서 어플 실행시 음성 안내 이용 가능",
+        "점자 안내물": "점자홍보물 있음(매표소 바로 옆 안내센터)"
+      }
+    },
+    "mobility": {
+      "grade": "caution",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "궁궐 앞쪽은 평지, 후원은 언덕과 계단",
+      "walk_min": 45,
+      "terrain_tag": "후원 언덕 주의",
+      "can_bypass": true,
+      "bypass_tip": "후원 관람을 빼고 인정전에서 낙선재까지만 걷기",
+      "floors_basis": "none",
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 54.1,
+      "knee": 61.1,
+      "wheelchair": 56.7,
+      "stroller": 63.5,
+      "short_walk": 34.9
+    },
+    "ai_rank": 6,
+    "coords": {
+      "lat": 37.57948,
+      "lng": 126.99117
+    }
+  },
+  {
+    "id": "spot-25",
+    "name": "국립경주박물관",
+    "aliases": [
+      "경주박물관"
+    ],
+    "genrank_name": "국립경주박물관",
+    "region": "경북",
+    "is_indoor": true,
+    "genrank": {
+      "score": 81.82,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 4,
+      "previous_rank": 4,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EA%B2%BD%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립경주박물관",
+      "contentId": "129778",
+      "cotId": "aa5246cb-4efe-4d3d-9311-183e67f53084",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=aa5246cb-4efe-4d3d-9311-183e67f53084",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 10,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음",
+        "휠체어 대여": "대여가능(정문)",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실있음(신라역사관)",
+        "오디오가이드": "음성안내기 대여가능",
+        "점자 안내물": "전시관마다 점자 키오스크 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "넓은 평지 마당과 실내 전시관 엘리베이터 완비",
+      "walk_min": 25,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "신라역사관·성덕대왕신종 모두 단차 없이 이동 가능, 휠체어 무료 대여",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 81.7,
+      "knee": 87.5,
+      "wheelchair": 81.9,
+      "stroller": 81.2,
+      "short_walk": 76.1
+    },
+    "ai_rank": 7,
+    "coords": {
+      "lat": 35.82898,
+      "lng": 129.22836
+    }
+  },
+  {
+    "id": "spot-05",
+    "name": "서울숲",
+    "aliases": [],
+    "genrank_name": "서울숲",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 80.7,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 3,
+      "previous_rank": 5,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%88%B2",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "서울숲",
+      "contentId": "128611",
+      "cotId": "d32f4903-aaea-4961-98bf-a11fa1b32761",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d32f4903-aaea-4961-98bf-a11fa1b32761",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 1,
+      "totalCnt": 5,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "가능",
+        "접근 경로": "출입구까지 단차가 없어 휠체어 접근 가능함(데크로드,숲길구간 있음)",
+        "휠체어 대여": "휠체어 대여 가능함(방문자센터에서 5대 대여 가능하고 신분증 필요 - 2시간 무료 대여)",
+        "장애인 화장실": "장애인 전용 화장실 있음(각 일반화장실마다)",
+        "유모차 대여": "유모차 무료대여 가능함 (방문자센터)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "출입구·산책로 단차 없는 평탄한 도심 숲길",
+      "walk_min": 20,
+      "terrain_tag": "평지 산책",
+      "can_bypass": true,
+      "bypass_tip": "방문자센터 휠체어 무료 대여, 거울연못~사슴방사장 무장애 데크 코스 추천",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 77.1,
+      "knee": 80.2,
+      "wheelchair": 76.6,
+      "stroller": 72.6,
+      "short_walk": 79.1
+    },
+    "ai_rank": 8,
+    "coords": {
+      "lat": 37.54463,
+      "lng": 127.03984
+    }
+  },
+  {
+    "id": "spot-17",
+    "name": "국립과천과학관",
+    "aliases": [
+      "과천과학관"
+    ],
+    "genrank_name": "국립과천과학관",
+    "region": "경기",
+    "is_indoor": true,
+    "genrank": {
+      "score": 75.39,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 5,
+      "previous_rank": 5,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EA%B3%BC%EC%B2%9C%EA%B3%BC%ED%95%99%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립과천과학관",
+      "contentId": "660722",
+      "cotId": "d1f83bef-8fe6-4b8e-9c9f-36e1b2b6d20f",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d1f83bef-8fe6-4b8e-9c9f-36e1b2b6d20f",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(44대)_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능(1층 중앙홀 안내데스크에 10대, 동주차장에 2대, 대형주차장에 2대)",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여가능(50대, 36개월 이하)",
+        "수유실": "수유실 있음",
+        "영유아 기타": "유아놀이방, 과학놀이터 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 구간 실내 평지·엘리베이터·넓은 관람 통로",
+      "walk_min": 25,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "대공원역 6번 출구 엘리베이터 연결, 손주·부모님 3대 가족 나들이 최적",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 83.9,
+      "knee": 87.5,
+      "wheelchair": 86.9,
+      "stroller": 85,
+      "short_walk": 76.1
+    },
+    "ai_rank": 9,
+    "coords": {
+      "lat": 37.43824,
+      "lng": 127.00591
+    }
+  },
+  {
+    "id": "spot-06",
+    "name": "경복궁",
+    "aliases": [],
+    "genrank_name": "경복궁",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 72.41,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 6,
+      "previous_rank": 7,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B2%BD%EB%B3%B5%EA%B6%81",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "경복궁",
+      "contentId": "126508",
+      "cotId": "99ec5e8a-d42e-4a25-8d22-842c8fb1df8d",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=99ec5e8a-d42e-4a25-8d22-842c8fb1df8d",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(광화문 우측 옥외 주차장에 9개)_무장애 편의시설",
+        "휠체어 대여": "대여가능",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음(흥례문, 주차장 여자화장실 내부)",
+        "영유아 기타": "기저귀교환대 있음(수유실, 일반화장실 내부)",
+        "오디오가이드": "음성안내 가이드 있음(티켓박스에서 음성안내기기와 PDA 대여가능)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "박석(돌길)과 전각 문턱",
+      "walk_min": 35,
+      "terrain_tag": "평지",
+      "can_bypass": true,
+      "bypass_tip": "흥례문 무장애 경사로 및 휠체어 대여 이용, 마사토 흙길은 비 온 뒤 피하기",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 67.8,
+      "knee": 72.7,
+      "wheelchair": 65.5,
+      "stroller": 77.4,
+      "short_walk": 55.7
+    },
+    "ai_rank": 10,
+    "coords": {
+      "lat": 37.57861,
+      "lng": 126.97722
+    }
+  },
+  {
+    "id": "spot-07",
+    "name": "서울식물원",
+    "aliases": [
+      "마곡식물원"
+    ],
+    "genrank_name": "서울식물원",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 72.01,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 4,
+      "previous_rank": 4,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "서울식물원",
+      "contentId": "2589349",
+      "cotId": "80766e53-e22f-4ee3-a114-5e6b0df5b6d3",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=80766e53-e22f-4ee3-a114-5e6b0df5b6d3",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 11,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음",
+        "휠체어 대여": "대여가능",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "지체장애 기타": "의자식 테이블 있음(4층 카페테리아)",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음",
+        "오디오가이드": "음성안내기 있음",
+        "점자 안내물": "점자안내판 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "실내 온실 엘리베이터·경사로 완비 사계절 평지",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "실내 온실이라 날씨 무관하게 부모님과 평지 산책 가능, 휠체어·유모차 대여",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 84.6,
+      "knee": 90,
+      "wheelchair": 83.3,
+      "stroller": 81.7,
+      "short_walk": 83.5
+    },
+    "ai_rank": 11,
+    "coords": {
+      "lat": 37.56956,
+      "lng": 126.83518
+    }
+  },
+  {
+    "id": "spot-18",
+    "name": "수원화성",
+    "aliases": [
+      "수원 화성",
+      "화성행궁"
+    ],
+    "genrank_name": "수원화성",
+    "region": "경기",
+    "is_indoor": false,
+    "genrank": {
+      "score": 70.89,
+      "category": "places-travel-unesco",
+      "category_label": "유네스코 세계유산",
+      "category_rank": 5,
+      "previous_rank": 2,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Claude Sonnet 5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%88%98%EC%9B%90%ED%99%94%EC%84%B1",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-unesco",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "수원 화성 [유네스코 세계유산]",
+      "contentId": "125555",
+      "cotId": null,
+      "url": "https://access.visitkorea.or.kr/",
+      "physicalCnt": 5,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "행궁주차장에 4면 연무대주차장에 6면 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능(4대/화성행궁)",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음(팔달문 외 모든 화장실에 장애인 전용칸)",
+        "유모차 대여": "대여가능(5대/화성행궁)",
+        "수유실": "수유실 있음(화성행궁 주차장 입구 화장실 옆 건물)",
+        "시각장애 기타": "점자블록 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 25,
+      "elevation_source": "화성행궁에서 서장대까지 약 80m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "팔달산 구간은 오르막과 돌계단이 이어짐",
+      "walk_min": 45,
+      "terrain_tag": "성곽 계단",
+      "can_bypass": true,
+      "bypass_tip": "성곽을 걷는 대신 화성어차를 타고, 평지인 화성행궁을 둘러보기",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "화성행궁",
+        "서장대"
+      ],
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 7.9,
+      "knee": 16,
+      "wheelchair": 5,
+      "stroller": 5.4,
+      "short_walk": 5
+    },
+    "ai_rank": 12,
+    "coords": {
+      "lat": 37.27222,
+      "lng": 127.00833
+    }
+  },
+  {
+    "id": "spot-08",
+    "name": "별마당 도서관",
+    "aliases": [
+      "별마당도서관",
+      "코엑스 별마당"
+    ],
+    "genrank_name": "별마당 도서관 (Starfield Library)",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 66.38,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 6,
+      "previous_rank": 7,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B3%84%EB%A7%88%EB%8B%B9-%EB%8F%84%EC%84%9C%EA%B4%80-starfield-library",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "별마당도서관",
+      "contentId": "2507822",
+      "cotId": "0a740fc0-d1e2-4013-a0a5-df4354768d8e",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=0a740fc0-d1e2-4013-a0a5-df4354768d8e",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함(수동문)",
+        "휠체어 대여": "대여 가능(3대/코엑스몰 메가박스 옆)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음(지하주차장)",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여 가능(150대/코엑스몰 메가박스 옆)",
+        "수유실": "수유실 있음",
+        "영유아 기타": "장애인 화장실 내 유아용 보호의자, 기저귀 교환대 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "코엑스몰 실내 단차 없는 평지, 도보 10분 알짜 동선",
+      "walk_min": 10,
+      "terrain_tag": "실내 평지",
+      "can_bypass": true,
+      "bypass_tip": "코엑스몰 안내데스크 휠체어·유모차 대여 가능, 주변 카페·휴식 의자 풍부",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 88.5,
+      "knee": 89.2,
+      "wheelchair": 81.9,
+      "stroller": 85,
+      "short_walk": 97.8
+    },
+    "ai_rank": 13,
+    "coords": {
+      "lat": 37.51017,
+      "lng": 127.06009
+    }
+  },
+  {
+    "id": "spot-09",
+    "name": "리움미술관",
+    "aliases": [
+      "리움"
+    ],
+    "genrank_name": "리움미술관",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 61.07,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 7,
+      "previous_rank": 6,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "리움미술관",
+      "contentId": "130525",
+      "cotId": "d2447654-ead5-4237-b7ba-0897830c8c92",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d2447654-ead5-4237-b7ba-0897830c8c92",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차 가능(2개)",
+        "접근 경로": "주차장에서 출입구까지 경사로 설치되어 있음",
+        "휠체어 대여": "휠체어 무료 대여(2대/로비 인포메이션)",
+        "출입구": "주출입구에 경사로가 완만하게 설치되어 있음",
+        "엘리베이터": "장애인 전용 엘리베이터 이용가능",
+        "장애인 화장실": "장애인 전용 화장실 이용가능",
+        "유모차 대여": "유모차 대여 가능(매표소)",
+        "수유실": "소파,아기침대,수유쿠션 등이 비치된 수유실이 로비층에 마련되어 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "한강진역에서 미술관까지 오르막, 안에는 엘리베이터",
+      "walk_min": 20,
+      "terrain_tag": "진입로 오르막",
+      "can_bypass": true,
+      "bypass_tip": "한강진역 도보 오르막이 가파르므로 택시·차량으로 미술관 로비 앞 바로 하차 권장",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 79.6,
+      "knee": 86.9,
+      "wheelchair": 71.5,
+      "stroller": 78.4,
+      "short_walk": 81.6
+    },
+    "ai_rank": 14,
+    "coords": {
+      "lat": 37.53697,
+      "lng": 127.00055
+    }
+  },
+  {
+    "id": "spot-10",
+    "name": "낙산공원",
+    "aliases": [],
+    "genrank_name": "낙산공원",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 54.32,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 8,
+      "previous_rank": 8,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "낙산공원",
+      "contentId": "129501",
+      "cotId": "d434a232-d3af-4804-bec7-c9838a3c79cf",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d434a232-d3af-4804-bec7-c9838a3c79cf",
+      "physicalCnt": 5,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 5,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(2대)_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함(흙길구간 있음)",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음(공중화장실,매점)",
+        "지체장애 기타": "낙산전시관 출입구까지 턱이 없어 휠체어 접근 가능함"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 25,
+      "elevation_source": "혜화역에서 낙산공원 정상까지 약 80m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "성곽길에 급경사와 돌계단이 있음",
+      "walk_min": 30,
+      "terrain_tag": "급경사·계단",
+      "can_bypass": true,
+      "bypass_tip": "종로03 마을버스를 타면 혜화역부터 이어지는 오르막을 줄일 수 있음",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "혜화역",
+        "낙산공원 정상"
+      ],
+      "bypass_climb": "some"
+    },
+    "scores": {
+      "overall": 12.4,
+      "knee": 17,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 22.4
+    },
+    "ai_rank": 15,
+    "coords": {
+      "lat": 37.58047,
+      "lng": 127.00758
+    }
+  },
+  {
+    "id": "spot-38",
+    "name": "전주 한옥마을",
+    "aliases": [
+      "전주한옥마을"
+    ],
+    "genrank_name": "전주 한옥마을",
+    "region": "전라",
+    "is_indoor": false,
+    "genrank": {
+      "score": 47.7,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 13,
+      "previous_rank": 20,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%A0%84%EC%A3%BC-%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "전북 전주 한옥마을 [슬로시티]",
+      "contentId": "264284",
+      "cotId": "f6d3dd5d-14c3-4640-a1e6-d15549b44d38",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=f6d3dd5d-14c3-4640-a1e6-d15549b44d38",
+      "physicalCnt": 5,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(유료주차장에 18면, 무료주차장에 20면)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음(완만함)",
+        "휠체어 대여": "대여 가능(1대/전주한옥마을 관광안내소)",
+        "엘리베이터": "엘리베이터 있음(어진박물관)",
+        "장애인 화장실": "장애인 화장실 있음(경기전, 최명희문학관, 전통술박물관, 공예품전시관 등)",
+        "유모차 대여": "대여 가능(3대/전주한옥마을 관광안내소)",
+        "수유실": "수유실 있음(전주공예품전시관, 한옥마을 관광안내소, 오목대 관광안내소)",
+        "영유아 기타": "장애인 화장실 내 유아용 보호의자 있음",
+        "점자 안내물": "촉지·음성 안내판 있음(관광안내소)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "오목대만 계단",
+      "walk_min": 30,
+      "terrain_tag": "평지",
+      "can_bypass": true,
+      "bypass_tip": "태조로·경기전 평지 동선만 이용하고 오목대 돌계단 코스는 생략 권장",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 71.7,
+      "knee": 79.4,
+      "wheelchair": 65.4,
+      "stroller": 77.8,
+      "short_walk": 64.3
+    },
+    "ai_rank": 16,
+    "coords": {
+      "lat": 35.81551,
+      "lng": 127.15455
+    }
+  },
+  {
+    "id": "spot-11",
+    "name": "코엑스 아쿠아리움",
+    "aliases": [
+      "코엑스아쿠아리움"
+    ],
+    "genrank_name": "코엑스 아쿠아리움",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 47.63,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 14,
+      "previous_rank": 12,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EC%97%91%EC%8A%A4-%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "코엑스 아쿠아리움",
+      "contentId": "130284",
+      "cotId": "8de0adcc-ad86-401e-80a9-f54f170b021a",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=8de0adcc-ad86-401e-80a9-f54f170b021a",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 10,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여 가능(3대/코엑스몰 메가박스 옆)",
+        "출입구": "주 출입구는 단차가 없어 휠체어 접근 가능함(수동문)",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "지체장애 기타": "아쿠아리움 내 경사로 및 손잡이 있음",
+        "유모차 대여": "대여 가능(150대/코엑스몰 메가박스 입구 옆)",
+        "수유실": "수유실 있음",
+        "영유아 기타": "화장실 내 기저귀 교환대 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "실내 무장애 관람로·수조 앞 휴식 벤치·수유실 완비",
+      "walk_min": 25,
+      "terrain_tag": "실내 평지",
+      "can_bypass": true,
+      "bypass_tip": "지체·어르신·유모차 공식 편의 20항목 등록, 앉아서 쉬며 관람하는 수조 다수",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 83.3,
+      "knee": 88.2,
+      "wheelchair": 83.2,
+      "stroller": 85.4,
+      "short_walk": 76.2
+    },
+    "ai_rank": 17,
+    "coords": {
+      "lat": 37.51318,
+      "lng": 127.05861
+    }
+  },
+  {
+    "id": "spot-12",
+    "name": "서울시립미술관 본관",
+    "aliases": [
+      "서울시립미술관"
+    ],
+    "genrank_name": "서울시립미술관 본관",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 47.39,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 11,
+      "previous_rank": 12,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80-%EB%B3%B8%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "서울시립미술관 서소문본관",
+      "contentId": "130071",
+      "cotId": "1c68411e-540a-457c-a22c-95654d5754db",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=1c68411e-540a-457c-a22c-95654d5754db",
+      "physicalCnt": 5,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인전용 주차구역 있음(옥외 2개)_무장애 편의시설",
+        "휠체어 대여": "대여 가능(안내데스크/수동 휠체어)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "엘리베이터": "장애인용 엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음긴급통보장치 있음",
+        "유모차 대여": "대여 가능(1층 안내데스크)",
+        "수유실": "수유실 있음(1층 놀이방 내부에 위치)",
+        "영유아 기타": "기저귀교환대 있음(수유실 내부, 1층 남녀 일반화장실)1층에 좌식형태의 놀이방이 설치되어 있음",
+        "오디오가이드": "음성안내 가이드 있음(1층 전시실 전면)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "정동길에서 완만하게 오름, 안에는 엘리베이터",
+      "walk_min": 20,
+      "terrain_tag": "완만한 진입로",
+      "can_bypass": true,
+      "bypass_tip": "본관 정문 좌측 무장애 경사로 진입 가능, 덕수궁 돌담길 평지 산책과 연계 추천",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 79.9,
+      "knee": 86.1,
+      "wheelchair": 70.8,
+      "stroller": 81.6,
+      "short_walk": 81.3
+    },
+    "ai_rank": 18,
+    "coords": {
+      "lat": 37.56406,
+      "lng": 126.97375
+    }
+  },
+  {
+    "id": "spot-30",
+    "name": "한려해상 국립공원",
+    "aliases": [
+      "한려해상국립공원",
+      "통영 미륵산"
+    ],
+    "genrank_name": "한려해상 국립공원",
+    "region": "부산·경남",
+    "is_indoor": false,
+    "genrank": {
+      "score": 41.38,
+      "category": "places-travel-parks",
+      "category_label": "국립공원·자연",
+      "category_rank": 9,
+      "previous_rank": 10,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EB%A0%A4%ED%95%B4%EC%83%81-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-parks",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "한려해상국립공원(통영)",
+      "contentId": "126014",
+      "cotId": "e99a0c20-0c53-49ba-91c4-7649092eceb3",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=e99a0c20-0c53-49ba-91c4-7649092eceb3",
+      "physicalCnt": 3,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 3,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(보야지주차장 2대,공중화장실 앞 4대)_무장애 편의시설",
+        "접근 경로": "출입구까지 단차가 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 전용 화장실 있음(주차장 공중화장실,경사로)"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "전망대로 가는 언덕과 데크 계단이 많음",
+      "walk_min": 40,
+      "terrain_tag": "언덕·계단",
+      "can_bypass": true,
+      "bypass_tip": "산길 대신 통영 케이블카나 유람선으로 바다 보기",
+      "floors_basis": "none",
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 26.4,
+      "knee": 36.6,
+      "wheelchair": 21.5,
+      "stroller": 21.9,
+      "short_walk": 25.5
+    },
+    "ai_rank": 19,
+    "coords": {
+      "lat": 34.7589,
+      "lng": 127.9758
+    }
+  },
+  {
+    "id": "spot-26",
+    "name": "불국사",
+    "aliases": [
+      "경주 불국사"
+    ],
+    "genrank_name": "불국사",
+    "region": "경북",
+    "is_indoor": false,
+    "genrank": {
+      "score": 40.75,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 13,
+      "previous_rank": 14,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B6%88%EA%B5%AD%EC%82%AC",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "경주 불국사 [유네스코 세계유산]",
+      "contentId": "126166",
+      "cotId": "df5ddf78-0cbf-47df-bf9c-5945933466b9",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=df5ddf78-0cbf-47df-bf9c-5945933466b9",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 1,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차구역이 있음(주출입구 근처)_무장애 편의시설",
+        "접근 경로": "주출입구에서 대웅전까지 경사로가 설치되어 있음장애인 탑승차량은 매표소 앞까지 차량접근 가능함",
+        "휠체어 대여": "휠체어 무료 대여 가능함(8대)",
+        "출입구": "원활한 이동 가능함",
+        "장애인 화장실": "장애인 화장실 있음(주차장과 불국사 내에 각 1곳씩(1.8mx1.8m))",
+        "지체장애 기타": "장애인이 이용가능한 음식점이 있음",
+        "유모차 대여": "유모차 대여 가능함"
+      }
+    },
+    "mobility": {
+      "grade": "caution",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "청운교·백운교 주변 돌계단과 전각 문턱",
+      "walk_min": 35,
+      "terrain_tag": "돌계단·우회 가능",
+      "can_bypass": true,
+      "bypass_tip": "청운교·백운교 돌계단 대신, 주출입구에서 대웅전까지 놓인 경사로로 가기",
+      "floors_basis": "none",
+      "bypass_climb": "some"
+    },
+    "scores": {
+      "overall": 57.6,
+      "knee": 65.2,
+      "wheelchair": 59.4,
+      "stroller": 56.2,
+      "short_walk": 49.5
+    },
+    "ai_rank": 20,
+    "coords": {
+      "lat": 35.79028,
+      "lng": 129.33194
+    }
+  },
+  {
+    "id": "spot-13",
+    "name": "북촌 한옥마을",
+    "aliases": [
+      "북촌"
+    ],
+    "genrank_name": "북촌 한옥마을",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 40.54,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 21,
+      "previous_rank": 21,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B6%81%EC%B4%8C-%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "북촌한옥마을",
+      "contentId": "126537",
+      "cotId": "8db8acb3-710a-4be6-8ee0-34bcea93a775",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=8db8acb3-710a-4be6-8ee0-34bcea93a775",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 0,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(창덕궁 주차장,정독도서관)_무장애 편의시설",
+        "접근 경로": "휠체어 접근 가능",
+        "휠체어 대여": "가을동 주민센터에서 휠체어 대여 가능",
+        "장애인 화장실": "장애인 전용 화장실 이용 가능함(안국역,정독도서관,가회동 주민센터)",
+        "점자 안내물": "예약 신청 시 점자 안내도 제공",
+        "시각장애 기타": "시각장애인 해설사의 인원은 요일별로 상이",
+        "청각장애 기타": "청각장애인 안내사의 인원은 요일별로 상이"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 10,
+      "elevation_source": "안국역에서 북촌동양문화박물관까지 약 28m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "가회동 언덕 골목에 급경사와 계단",
+      "walk_min": 35,
+      "terrain_tag": "급경사·계단",
+      "can_bypass": true,
+      "bypass_tip": "종로02 마을버스로 위쪽까지 간 뒤 내려오면서 보기",
+      "floors_basis": "elevation",
+      "bypass_climb": "some",
+      "floors_route": [
+        "안국역",
+        "가회동 언덕 위"
+      ]
+    },
+    "scores": {
+      "overall": 31.3,
+      "knee": 43.3,
+      "wheelchair": 25.1,
+      "stroller": 22.4,
+      "short_walk": 34.2
+    },
+    "ai_rank": 21,
+    "coords": {
+      "lat": 37.5826,
+      "lng": 126.983
+    }
+  },
+  {
+    "id": "spot-31",
+    "name": "해운대 동백섬·해변",
+    "aliases": [
+      "해운대",
+      "해운대해수욕장",
+      "누리마루",
+      "동백섬"
+    ],
+    "genrank_name": "해운대",
+    "region": "부산·경남",
+    "is_indoor": false,
+    "genrank": {
+      "score": 35.73,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 23,
+      "previous_rank": 23,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%ED%95%B4%EC%9A%B4%EB%8C%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "누리마루 APEC하우스",
+      "contentId": "1918263",
+      "cotId": "f02a7d4c-c4ed-48d0-8cdc-75b80f25fda9",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=f02a7d4c-c4ed-48d0-8cdc-75b80f25fda9",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 0,
+      "totalCnt": 6,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(4개,동백공원 주차장)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음",
+        "휠체어 대여": "무료대여가능 (3층 안내데스크, 2대구비)",
+        "출입구": "동백공원 장애인 전용주차장에서 출발해 산책로 아래쪽 도로를 따라온 탐방객은 1층 엘리베이터를 이용해 3층 전시 공간으로 진입",
+        "엘리베이터": "장애인용 엘리베이터 있음",
+        "장애인 화장실": "장애인전용화장실(남녀구분) 있음(3층)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "해변 호안 산책로~누리마루 무장애 평지·엘리베이터",
+      "walk_min": 20,
+      "terrain_tag": "해안 평지",
+      "can_bypass": true,
+      "bypass_tip": "동백섬 계단 구간 대신 해운대해변~누리마루 APEC하우스 무장애 평지 진입로·엘리베이터 이용",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 77.2,
+      "knee": 85.8,
+      "wheelchair": 77,
+      "stroller": 65.4,
+      "short_walk": 80.7
+    },
+    "ai_rank": 22,
+    "coords": {
+      "lat": 35.16083,
+      "lng": 129.16389
+    }
+  },
+  {
+    "id": "spot-14",
+    "name": "국립민속박물관",
+    "aliases": [
+      "민속박물관"
+    ],
+    "genrank_name": "국립민속박물관",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 35.68,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 15,
+      "previous_rank": 13,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Google AI Overviews",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립민속박물관",
+      "contentId": "2608977",
+      "cotId": "aeca9cd6-e779-4fa4-b095-89518e6908b6",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=aeca9cd6-e779-4fa4-b095-89518e6908b6",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "접근 경로": "출입구까지 경사로가 설치되어 있음_무장애 편의시설",
+        "휠체어 대여": "대여가능",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음",
+        "점자 안내물": "점자안내책 있음(국립민속박물관)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전시관 엘리베이터 및 야외 7080 추억의 거리 평지",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "추억의 거리가 단차 없이 조성되어 부모님 세대 공감·도보 만족도 우수",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 80.9,
+      "knee": 83.2,
+      "wheelchair": 79,
+      "stroller": 80,
+      "short_walk": 81.5
+    },
+    "ai_rank": 23,
+    "coords": {
+      "lat": 37.57948,
+      "lng": 126.97876
+    }
+  },
+  {
+    "id": "spot-15",
+    "name": "종묘",
+    "aliases": [],
+    "genrank_name": "종묘",
+    "region": "서울",
+    "is_indoor": false,
+    "genrank": {
+      "score": 33.35,
+      "category": "places-travel-unesco",
+      "category_label": "유네스코 세계유산",
+      "category_rank": 12,
+      "previous_rank": 8,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Claude Sonnet 5",
+        "GPT-5.6 Luna",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%A2%85%EB%AC%98",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-unesco",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "종묘 [유네스코 세계유산]",
+      "contentId": "126510",
+      "cotId": null,
+      "url": "https://access.visitkorea.or.kr/",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(종묘주차장,외대문앞)_무장애 편의시설",
+        "접근 경로": "일부구간 경사로가 설치되어 있음",
+        "휠체어 대여": "대여가능",
+        "출입구": "전각에 경사로가 설치되어 있으나 일부구간 접근 어려움",
+        "장애인 화장실": "장애인 화장실(재궁, 영녕전, 전사청 앞)",
+        "지체장애 기타": "관광안내도에 휠체어와 유모차가 이동 가능한 관람경로가 표시되어 있음",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음(외대문 좌측)",
+        "영유아 기타": "기저귀교환대 있음(수유실 내부)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "길고 거친 돌길과 흙길",
+      "walk_min": 30,
+      "terrain_tag": "박석길",
+      "can_bypass": true,
+      "bypass_tip": "거친 박석 중앙 대신 측면 평탄 보행로를 따라 이동, 휠체어 동행 보조 권장",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 71.4,
+      "knee": 75.9,
+      "wheelchair": 68.1,
+      "stroller": 78.3,
+      "short_walk": 63.3
+    },
+    "ai_rank": 24,
+    "coords": {
+      "lat": 37.57444,
+      "lng": 126.99417
+    }
+  },
+  {
+    "id": "spot-44",
+    "name": "성산일출봉",
+    "aliases": [
+      "제주 성산일출봉"
+    ],
+    "genrank_name": "성산일출봉",
+    "region": "제주",
+    "is_indoor": false,
+    "genrank": {
+      "score": 32.15,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 26,
+      "previous_rank": 29,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "성산일출봉 [유네스코 세계자연유산]",
+      "contentId": "126435",
+      "cotId": "2c7347c4-c36e-4575-8096-04a4df7c0953",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2c7347c4-c36e-4575-8096-04a4df7c0953",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 주차대수 : 8대(성산일출봉주차장)주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.관광지까지의 거리 : 약 100m",
+        "대중교통 경로": "대중교통 이용가능 : 성산일출봉입구[서] 정류장저상버스 없음.",
+        "휠체어 대여": "대여가능(1대/관리사무소)",
+        "장애인 화장실": "장애인 화장실 있음",
+        "수유실": "수유실 있음",
+        "영유아 기타": "기저귀교환대 있음",
+        "점자 안내물": "매표소에 점자홍보물 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 45,
+      "elevation_source": "성산일출봉 매표소에서 정상 전망대까지 약 130m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "정상까지 가파른 계단이 이어짐",
+      "walk_min": 50,
+      "terrain_tag": "긴 계단",
+      "can_bypass": true,
+      "bypass_tip": "정상 대신 매표소 주변에서 일출봉을 올려다보기. 우뭇개해안으로 내려가는 길에도 계단이 있음",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "성산일출봉 매표소",
+        "정상 전망대"
+      ],
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 5,
+      "knee": 5,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 5
+    },
+    "ai_rank": 25,
+    "coords": {
+      "lat": 33.45853,
+      "lng": 126.94225
+    }
+  },
+  {
+    "id": "spot-16",
+    "name": "롯데월드 어드벤처",
+    "aliases": [
+      "롯데월드",
+      "잠실 롯데월드"
+    ],
+    "genrank_name": "롯데월드 어드벤처",
+    "region": "서울",
+    "is_indoor": true,
+    "genrank": {
+      "score": 27.68,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 31,
+      "previous_rank": 26,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "롯데월드 어드벤처",
+      "contentId": "126498",
+      "cotId": null,
+      "url": "https://access.visitkorea.or.kr/",
+      "physicalCnt": 5,
+      "elderlyCnt": 2,
+      "infantsCnt": 1,
+      "totalCnt": 6,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(롯데마트,롯데월드 공용)_무장애 편의시설",
+        "접근 경로": "출입구가 여러곳 있으며 무단차진입 가능한 입구 있음",
+        "휠체어 대여": "휠체어 대여 가능함(10대,보증금 10,000원)_무장애 편의정보",
+        "장애인 화장실": "장애인 전용 화장실 있음",
+        "지체장애 기타": "장애인과 보호자 1인 우선탑승제도 있음",
+        "유모차 대여": "유모차 유료대여 가능함(300대,만 36개월 미만,대여료 3,000원,보증금 10,000원)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "잠실 실내 평지·엘리베이터·유모차 대여소 완비",
+      "walk_min": 30,
+      "terrain_tag": "실내 평지",
+      "can_bypass": true,
+      "bypass_tip": "잠실역 지하 직결 및 전 층 장애인 화장실·엘리베이터 구비, 날씨 영향 없는 실내 코스",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 77.5,
+      "knee": 80.5,
+      "wheelchair": 85.4,
+      "stroller": 76.7,
+      "short_walk": 67.2
+    },
+    "ai_rank": 26,
+    "coords": {
+      "lat": 37.51108,
+      "lng": 127.09819
+    }
+  },
+  {
+    "id": "spot-27",
+    "name": "첨성대",
+    "aliases": [
+      "대릉원",
+      "경주 첨성대"
+    ],
+    "genrank_name": "첨성대",
+    "region": "경북",
+    "is_indoor": false,
+    "genrank": {
+      "score": 26.45,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 32,
+      "previous_rank": 39,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%B2%A8%EC%84%B1%EB%8C%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "경주 첨성대",
+      "contentId": "126207",
+      "cotId": "40505dae-d412-4127-8f9d-fe85076a7fc8",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=40505dae-d412-4127-8f9d-fe85076a7fc8",
+      "physicalCnt": 3,
+      "elderlyCnt": 1,
+      "infantsCnt": 1,
+      "totalCnt": 4,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음(월성입구)",
+        "영유아 기타": "여자화장실 내 기저귀갈이대 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "첨성대~대릉원 전 구간 완전 평지, 도보 15분",
+      "walk_min": 15,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "비단벌레 전동차 탑승 시 걷지 않고도 경주 핵심 평지 유적 일주 가능",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 74.7,
+      "knee": 75,
+      "wheelchair": 71.3,
+      "stroller": 67.6,
+      "short_walk": 84.7
+    },
+    "ai_rank": 27,
+    "coords": {
+      "lat": 35.83472,
+      "lng": 129.21917
+    }
+  },
+  {
+    "id": "spot-40",
+    "name": "태안해안국립공원",
+    "aliases": [
+      "꽃지해수욕장",
+      "태안해안"
+    ],
+    "genrank_name": "태안해안국립공원",
+    "region": "충청",
+    "is_indoor": false,
+    "genrank": {
+      "score": 24.93,
+      "category": "places-travel-parks",
+      "category_label": "국립공원·자연",
+      "category_rank": 14,
+      "previous_rank": 14,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.7 Flash",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%ED%83%9C%EC%95%88%ED%95%B4%EC%95%88%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-parks",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "태안해안국립공원",
+      "contentId": "125818",
+      "cotId": "56e35c37-312b-4196-a19a-a030155aeab1",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=56e35c37-312b-4196-a19a-a030155aeab1",
+      "physicalCnt": 3,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 4,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(남원분소 뒤 대형주차장)_무장애 편의시설",
+        "접근 경로": "태안 해변길에 일부구간 데크로드로 구성된 길 있음(5코스 노을길)",
+        "장애인 화장실": "장애인 전용 화장실 있음(태안해안국립공원 남원분소)",
+        "점자 블록": "점자블록 있음 (남원분소,자원봉사센터)_시각장애인 편의시설"
+      }
+    },
+    "mobility": {
+      "grade": "caution",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "모래길과 나무 계단이 섞인 해안 산책로",
+      "walk_min": 30,
+      "terrain_tag": "모래·데크",
+      "can_bypass": true,
+      "bypass_tip": "모래사장 대신 나무데크가 깔린 구간만 걷기",
+      "floors_basis": "none",
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 52.7,
+      "knee": 60.2,
+      "wheelchair": 49.3,
+      "stroller": 46.6,
+      "short_walk": 54.7
+    },
+    "ai_rank": 28,
+    "coords": {
+      "lat": 36.79,
+      "lng": 126.14
+    }
+  },
+  {
+    "id": "spot-32",
+    "name": "감천문화마을",
+    "aliases": [
+      "감천마을"
+    ],
+    "genrank_name": "감천문화마을",
+    "region": "부산·경남",
+    "is_indoor": false,
+    "genrank": {
+      "score": 21.88,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 37,
+      "previous_rank": 31,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "부산 감천문화마을",
+      "contentId": "1997221",
+      "cotId": "af60ff09-bc26-42f4-91f3-3523fb0bba4a",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=af60ff09-bc26-42f4-91f3-3523fb0bba4a",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 11,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "부산교육역사관 내 3대, 감내별마루체육센터 내 1대",
+        "접근 경로": "출입구에 턱이 없어 휠체어 접근 가능",
+        "대중교통 경로": "대중교통 이용 가능 : 감천문화마을.부산교육역사관 정류장저상버스 : 61번",
+        "휠체어 대여": "대여 위치 : 마을안내센터, 휠체어 종류: 수동 휠체어, 개수 : 2대",
+        "출입구": "마을자체는 개방된 공간으로 별도의 출입구 없음, 개별 요소별 출입문 상이",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "수유실": "수유실 있음",
+        "영유아 기타": "기저귀 교환대 있음, 임산부 주차장 있음",
+        "시각장애 기타": "점자블록 있음, 보조견동반 가능, 점자안내판/촉지도식 안내판 제공",
+        "청각장애 기타": "문화해설사가 수화 가능(사전 신청)"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 45,
+      "elevation_source": "토성역에서 감천문화마을작은박물관까지 약 130m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "산비탈 골목마다 급경사와 계단",
+      "walk_min": 40,
+      "terrain_tag": "급경사·계단",
+      "can_bypass": true,
+      "bypass_tip": "마을버스를 타고 부산교육역사관 정류장에서 내려 큰길(감내2로)만 걷기. 큰길에도 비탈이 있음",
+      "floors_basis": "elevation",
+      "bypass_climb": "some",
+      "floors_route": [
+        "토성역",
+        "감천문화마을작은박물관"
+      ]
+    },
+    "scores": {
+      "overall": 34.2,
+      "knee": 48,
+      "wheelchair": 28.5,
+      "stroller": 31.5,
+      "short_walk": 28.8
+    },
+    "ai_rank": 29,
+    "coords": {
+      "lat": 35.09634,
+      "lng": 129.00879
+    }
+  },
+  {
+    "id": "spot-28",
+    "name": "석굴암",
+    "aliases": [
+      "경주 석굴암"
+    ],
+    "genrank_name": "석굴암",
+    "region": "경북",
+    "is_indoor": false,
+    "genrank": {
+      "score": 21.77,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 27,
+      "previous_rank": 30,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews",
+        "Naver AI Briefing",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%84%9D%EA%B5%B4%EC%95%94",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "경주 석굴암 [유네스코 세계유산]",
+      "contentId": "126216",
+      "cotId": "31cef08c-1da8-4d13-9104-96da117a9ffc",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=31cef08c-1da8-4d13-9104-96da117a9ffc",
+      "physicalCnt": 5,
+      "elderlyCnt": 2,
+      "infantsCnt": 0,
+      "totalCnt": 5,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(석굴암주차장 2대)",
+        "접근 경로": "주차장에서 매표소 진입로까지 경사로가 있으며 도움이 필요",
+        "휠체어 대여": "휠체어대여 가능함(일주문)",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음"
+      }
+    },
+    "mobility": {
+      "grade": "caution",
+      "apartment_floors": null,
+      "elevation_source": "주차장부터 잰 높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "숲길을 걷고 마지막에 돌계단을 오름",
+      "walk_min": 35,
+      "terrain_tag": "언덕·돌계단",
+      "can_bypass": false,
+      "bypass_tip": "마지막 돌계단을 피할 길이 없음",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 43.3,
+      "knee": 54.2,
+      "wheelchair": 36.3,
+      "stroller": 33.6,
+      "short_walk": 49.2
+    },
+    "ai_rank": 30,
+    "coords": {
+      "lat": 35.79506,
+      "lng": 129.34964
+    }
+  },
+  {
+    "id": "spot-45",
+    "name": "국립제주박물관",
+    "aliases": [
+      "제주박물관"
+    ],
+    "genrank_name": "국립제주박물관",
+    "region": "제주",
+    "is_indoor": true,
+    "genrank": {
+      "score": 20.46,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 29,
+      "previous_rank": 28,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EC%A0%9C%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립제주박물관",
+      "contentId": "130461",
+      "cotId": "ebfee039-8a41-465b-a807-67336db2a259",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=ebfee039-8a41-465b-a807-67336db2a259",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 12,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(정문에 5칸, 후문에 1칸)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음",
+        "휠체어 대여": "대여가능(1층 안내실, 전동2대, 일반3대)",
+        "출입구": "주출입구는 경사로가 있어 휠체어 접근 가능함",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음(외부화장실)",
+        "관람석": "장애인 전용 관람석 있음(3석/2층 강당)",
+        "유모차 대여": "대여가능(1층 안내소)",
+        "수유실": "수유실 있음 (1층)",
+        "영유아 기타": "기저귀교환대 있음 (화장실 내 )",
+        "오디오가이드": "음성안내어플 제공",
+        "점자 안내물": "점자안내판 있음(전시실 입구)_시각장애인 편의시설"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 층 엘리베이터·경사로를 갖춘 제주 실내 완전 평지",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "휠체어·유모차 무료 대여 및 정원까지 단차 없는 평지라 비·바람 부는 날 제주 추천",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 85.1,
+      "knee": 89.7,
+      "wheelchair": 82.3,
+      "stroller": 85.2,
+      "short_walk": 83.3
+    },
+    "ai_rank": 31,
+    "coords": {
+      "lat": 33.514,
+      "lng": 126.54897
+    }
+  },
+  {
+    "id": "spot-33",
+    "name": "국립해양박물관",
+    "aliases": [
+      "부산 해양박물관"
+    ],
+    "genrank_name": "국립해양박물관",
+    "region": "부산·경남",
+    "is_indoor": true,
+    "genrank": {
+      "score": 19.89,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 31,
+      "previous_rank": 29,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%ED%95%B4%EC%96%91%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립해양박물관",
+      "contentId": "1825843",
+      "cotId": "92b6dc0b-a5dc-4426-ad40-646553c5562e",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=92b6dc0b-a5dc-4426-ad40-646553c5562e",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 11,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 있음(9대,장애인표지판)_무장애 편의시설",
+        "접근 경로": "주출입구는 단차가 없어 휠체어 접근 가능함",
+        "휠체어 대여": "무료대여(1층 안내데스크-1대,2층-2대)",
+        "출입구": "주차장(야외)에서 주출입구(2층) 이동시 엘리베이터 이용",
+        "엘리베이터": "엘리베이터 있음(2대이상 가능크기)",
+        "장애인 화장실": "장애인전용 화장실 있음(각 층마다)",
+        "유모차 대여": "유모차 대여 가능 (2층안내소)",
+        "수유실": "수유실 있음(2,4층, 4층에 전자레인지 있음)",
+        "영유아 기타": "2층 수유실앞 유아전용 화장실 있음 실외놀이터 화장실에 기저귀교환대, 영유아보호의자, 남아소변기, 유아세면대 있음 장애인화장실에 기저귀교환대, 영유아보호의자 있음어린이 박물관 내 키즈 마술쇼, 종이접기 등 체험 프로그램다양",
+        "점자 안내물": "촉지안내도 있음",
+        "시각장애 기타": "촉각모형 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "바다 전망 실내 전시관 전 층 엘리베이터·평지 완비",
+      "walk_min": 25,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "휠체어·유모차 무료 대여 및 실내 수족관·바다 전망 휴게공간이 넓어 부산 추천",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 82,
+      "knee": 87.1,
+      "wheelchair": 80.2,
+      "stroller": 84.7,
+      "short_walk": 75.8
+    },
+    "ai_rank": 32,
+    "coords": {
+      "lat": 35.07865,
+      "lng": 129.08026
+    }
+  },
+  {
+    "id": "spot-41",
+    "name": "고수동굴",
+    "aliases": [
+      "단양 고수동굴"
+    ],
+    "genrank_name": "고수동굴",
+    "region": "충청",
+    "is_indoor": false,
+    "genrank": {
+      "score": 19.62,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 41,
+      "previous_rank": 87,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B3%A0%EC%88%98%EB%8F%99%EA%B5%B4",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": false,
+      "title": null,
+      "cotId": null,
+      "url": "https://access.visitkorea.or.kr/",
+      "physicalCnt": 0,
+      "elderlyCnt": 0,
+      "infantsCnt": 0,
+      "totalCnt": 0,
+      "highlights": [
+        "무장애 정보 미등록"
+      ],
+      "details": {}
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": null,
+      "elevation_source": "자료마다 높이가 달라 층수를 적지 않음",
+      "stairs_note": "동굴 안은 좁고 가파른 철제 계단",
+      "walk_min": 50,
+      "terrain_tag": "동굴 계단",
+      "can_bypass": false,
+      "bypass_tip": "동굴 안에는 계단을 피할 길이 없음",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 5.5,
+      "knee": 6.8,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 5
+    },
+    "ai_rank": 33,
+    "coords": {
+      "lat": 36.98833,
+      "lng": 128.38139
+    }
+  },
+  {
+    "id": "spot-23",
+    "name": "남이섬",
+    "aliases": [
+      "춘천 남이섬"
+    ],
+    "genrank_name": "남이섬",
+    "region": "강원",
+    "is_indoor": false,
+    "genrank": {
+      "score": 17.01,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 51,
+      "previous_rank": 47,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%82%A8%EC%9D%B4%EC%84%AC",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "남이섬",
+      "contentId": "128019",
+      "cotId": "4a578f13-c1c3-446e-93ee-3daae35d9669",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=4a578f13-c1c3-446e-93ee-3daae35d9669",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(2주차장에 10칸, 4주차장에 10칸)_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여 가능(무료/섬 안 관광청)",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여 가능(유료/섬 안 관광청)",
+        "수유실": "수유실 있음(고객센터, 관광청, 노래박물관, 유니세프라운지, 그림책놀이터, 호텔정관루 리셉션센터)",
+        "영유아 기타": "수유실 내 기저귀 교환대 있음",
+        "점자 안내물": "촉지·음성 안내판 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "흙길",
+      "walk_min": 30,
+      "terrain_tag": "평지",
+      "can_bypass": true,
+      "bypass_tip": "선착장 휠체어 승선 지원, 섬 내부 나눔열차·투어버스 탑승 시 도보 부담 최소화",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 69.8,
+      "knee": 74.1,
+      "wheelchair": 65.2,
+      "stroller": 77.1,
+      "short_walk": 62.7
+    },
+    "ai_rank": 34,
+    "coords": {
+      "lat": 37.79173,
+      "lng": 127.52514
+    }
+  },
+  {
+    "id": "spot-46",
+    "name": "한라산 국립공원",
+    "aliases": [
+      "한라산"
+    ],
+    "genrank_name": "한라산 국립공원",
+    "region": "제주",
+    "is_indoor": false,
+    "genrank": {
+      "score": 16.84,
+      "category": "places-travel-parks",
+      "category_label": "국립공원·자연",
+      "category_rank": 18,
+      "previous_rank": 17,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.7 Flash",
+        "Google AI Overviews",
+        "Naver AI Tab"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%ED%95%9C%EB%9D%BC%EC%82%B0-%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-parks",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "한라산",
+      "contentId": "127635",
+      "cotId": null,
+      "url": "https://access.visitkorea.or.kr/",
+      "physicalCnt": 4,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 5,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 전용 주차구역 주차 대수 : 3대.주변 휠체어 이용자 등이 이용할 수 있는 여유공간 있음.",
+        "대중교통 경로": "대중교통 이용 가능 : 어리목[북]정류장저상버스 없음.",
+        "출입구": "출입통로 형태 : 상시오픈형(개방형)출입통로가 넓어 휠체어, 전동 스쿠터 사용자 진입 쉬움.",
+        "장애인 화장실": "장애인용 화장실 있음",
+        "오디오가이드": "음성안내 가이드 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 400,
+      "elevation_source": "성판악 탐방로 입구에서 백록담까지 약 1,200m 오름 · 공개 지형 고도(SRTM)로 계산",
+      "stairs_note": "정상까지 성판악 코스로 편도 9.6km, 약 4시간 30분 걸리는 등산길",
+      "walk_min": 70,
+      "terrain_tag": "산악 계단",
+      "can_bypass": true,
+      "bypass_tip": "정상 대신 차로 1100고지까지 올라가 습지 나무데크 산책",
+      "floors_basis": "elevation",
+      "floors_route": [
+        "성판악 탐방로 입구",
+        "백록담"
+      ],
+      "bypass_climb": "none",
+      "hike": true
+    },
+    "scores": {
+      "overall": 5,
+      "knee": 5,
+      "wheelchair": 5,
+      "stroller": 5,
+      "short_walk": 5
+    },
+    "ai_rank": 35,
+    "coords": {
+      "lat": 33.36167,
+      "lng": 126.52917
+    }
+  },
+  {
+    "id": "spot-29",
+    "name": "안동 하회마을",
+    "aliases": [
+      "하회마을"
+    ],
+    "genrank_name": "안동 하회마을",
+    "region": "경북",
+    "is_indoor": false,
+    "genrank": {
+      "score": 15.81,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 40,
+      "previous_rank": 35,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%95%88%EB%8F%99-%ED%95%98%ED%9A%8C%EB%A7%88%EC%9D%84",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "안동 하회마을 [유네스코 세계유산]",
+      "contentId": "894027",
+      "cotId": "6d69a70b-7af3-48cc-9052-489ae21b8a48",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=6d69a70b-7af3-48cc-9052-489ae21b8a48",
+      "physicalCnt": 5,
+      "elderlyCnt": 2,
+      "infantsCnt": 1,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(1주차장과 2주차장에 각각 7~8개, 총 15개 보유)_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여 가능(사무실에 5대, 휠체어 보관함에 3대)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여 가능(3대/사무실)",
+        "오디오가이드": "오디오 가이드가 있음(한국어, 외국어)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "흙길, 부용대는 산길",
+      "walk_min": 30,
+      "terrain_tag": "평지",
+      "can_bypass": true,
+      "bypass_tip": "주차장~마을 셔틀버스 운행, 강 건너 부용대 등산만 제외하면 전 구간 평탄한 흙길",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 69,
+      "knee": 74.9,
+      "wheelchair": 68.1,
+      "stroller": 70,
+      "short_walk": 63
+    },
+    "ai_rank": 36,
+    "coords": {
+      "lat": 36.53806,
+      "lng": 128.52056
+    }
+  },
+  {
+    "id": "spot-20",
+    "name": "에버랜드",
+    "aliases": [
+      "용인 에버랜드"
+    ],
+    "genrank_name": "에버랜드",
+    "region": "경기",
+    "is_indoor": false,
+    "genrank": {
+      "score": 15.34,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 56,
+      "previous_rank": 63,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "에버랜드",
+      "contentId": "127797",
+      "cotId": "04a1220c-b027-413d-80af-30cc6e8eeed7",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=04a1220c-b027-413d-80af-30cc6e8eeed7",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(MA,MB,1~5번 각 주차장 별 장애인 주차공간 있음)_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능(정문 입장 후 오른쪽 손님서비스센터, 보행 불편한 장애인 우선대여,현장에서 핸드폰 본인 확인 후 대여,일반 3,000원(장애인등록증 제시시 무료)/전동 10,000원(장애인등록증 제시 시 5,000원))",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음(정문 홈기프트샵 옆, 바이킹 옆, 이솝기프트샵 옆, 굿 프렌즈 캐빈 식당 옆 외 7곳)",
+        "지체장애 기타": "의자식 테이블 있음",
+        "유모차 대여": "대여가능(정문 입장 후 오른쪽 손님서비스센터,선착순 대여,1인용 5,000원(보증금 1,000원)/2인용 15,000원(보증금 5,000원)/유모차 잠금장치 5,000원(보증금 3,000원),보조금 현금만 가능)",
+        "수유실": "수유실 있음(사파리 월드 오른쪽, 차이나문 옆, 이솝 기프트~릴리댄스 사이, 키즈커버리 내,베이비서비스(수유실,모유수유실,미아보호실,기저귀 가는곳, 전자렌지,젖병소독기,정수기,아기침대,아기의자 구비))"
+      }
+    },
+    "mobility": {
+      "grade": "caution",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "산비탈에 있어 경사가 많고 오래 걸음",
+      "walk_min": 60,
+      "terrain_tag": "경사·장거리",
+      "can_bypass": true,
+      "bypass_tip": "정문에서 휠체어를 빌리고 곤돌라 운행 여부를 먼저 확인하기",
+      "floors_basis": "none",
+      "bypass_climb": "some"
+    },
+    "scores": {
+      "overall": 46.2,
+      "knee": 56.2,
+      "wheelchair": 55.6,
+      "stroller": 59.8,
+      "short_walk": 13.1
+    },
+    "ai_rank": 37,
+    "coords": {
+      "lat": 37.29197,
+      "lng": 127.20262
+    }
+  },
+  {
+    "id": "spot-39",
+    "name": "순천만 습지",
+    "aliases": [
+      "순천만습지",
+      "순천만국가정원"
+    ],
+    "genrank_name": "순천만 습지",
+    "region": "전라",
+    "is_indoor": false,
+    "genrank": {
+      "score": 14.46,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 60,
+      "previous_rank": 48,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%88%9C%EC%B2%9C%EB%A7%8C-%EC%8A%B5%EC%A7%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "순천만습지",
+      "contentId": "126730",
+      "cotId": "1a1821fc-b2cf-4e1c-9d83-56f5adb79bce",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=1a1821fc-b2cf-4e1c-9d83-56f5adb79bce",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 0,
+      "totalCnt": 6,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능(수동휠체어 2대)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "지체장애 기타": "열린관광지 선정(2015년)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "용산전망대는 산길",
+      "walk_min": 25,
+      "terrain_tag": "데크 평지",
+      "can_bypass": true,
+      "bypass_tip": "용산전망대 산길은 생략하고 갈대밭 무장애 데크길과 순천만 갈대열차만 이용 추천",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 69.4,
+      "knee": 77.4,
+      "wheelchair": 67.3,
+      "stroller": 62.5,
+      "short_walk": 70.4
+    },
+    "ai_rank": 38,
+    "coords": {
+      "lat": 34.88522,
+      "lng": 127.50941
+    }
+  },
+  {
+    "id": "spot-19",
+    "name": "광명동굴",
+    "aliases": [],
+    "genrank_name": "광명동굴",
+    "region": "경기",
+    "is_indoor": false,
+    "genrank": {
+      "score": 14.33,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 62,
+      "previous_rank": 44,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B4%91%EB%AA%85%EB%8F%99%EA%B5%B4",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "광명동굴",
+      "contentId": "2649975",
+      "cotId": "6b66f08b-64ea-4b24-9257-854b285d7558",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=6b66f08b-64ea-4b24-9257-854b285d7558",
+      "physicalCnt": 7,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(5대 이상/제1주차장, 제2주차장 권장)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음(완만함)_무장애 편의시설",
+        "대중교통 경로": "7호선 철산역 2번 출구버스 17번 탑승",
+        "휠체어 대여": "대여가능(5대/관광안내소)",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음(대변기 손잡이 설치, 슬라이딩문)",
+        "지체장애 기타": "휠체어 이용 가능한 관람동선 있음(단, 동굴지하세계 입장불가)",
+        "수유실": "수유실 있음(매표소 옆/아기침대, 기저귀 교환대 있음",
+        "영유아 기타": "여자화장실 내 유아용 변기 커버 설치 여자화장실, 장애인 화장실 내 기저귀 교환대 설치 주 출입구 옆 유아차 보관소"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "동굴 안 지하로 내려가는 계단이 가파름",
+      "walk_min": 45,
+      "terrain_tag": "동굴 계단",
+      "can_bypass": true,
+      "bypass_tip": "지하 계단 구간은 빼고 입구에서 웜홀광장까지만 보기",
+      "floors_basis": "none",
+      "bypass_climb": "some"
+    },
+    "scores": {
+      "overall": 31,
+      "knee": 42,
+      "wheelchair": 30.5,
+      "stroller": 31.4,
+      "short_walk": 20.2
+    },
+    "ai_rank": 39,
+    "coords": {
+      "lat": 37.42681,
+      "lng": 126.86552
+    }
+  },
+  {
+    "id": "spot-47",
+    "name": "아쿠아플라넷 제주",
+    "aliases": [
+      "제주 아쿠아플라넷"
+    ],
+    "genrank_name": "아쿠아플라넷 제주",
+    "region": "제주",
+    "is_indoor": true,
+    "genrank": {
+      "score": 13.07,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 74,
+      "previous_rank": 56,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%BF%A0%EC%95%84%ED%94%8C%EB%9D%BC%EB%84%B7-%EC%A0%9C%EC%A3%BC",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "아쿠아플라넷 제주",
+      "contentId": "2048059",
+      "cotId": "be2a48ae-896e-400b-86fe-492c1d701942",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=be2a48ae-896e-400b-86fe-492c1d701942",
+      "physicalCnt": 6,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 8,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(16대)",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함(수동문/회전문)",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음(2층)"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "성산일출봉 5분 거리 실내 완전 평지·대형 공연장 의자",
+      "walk_min": 25,
+      "terrain_tag": "실내 평지",
+      "can_bypass": true,
+      "bypass_tip": "성산일출봉 계단이 부담스러울 때 바로 옆 섭지코지에서 바다 전망과 실내 평지 관람을 함께 해결",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 81.3,
+      "knee": 87,
+      "wheelchair": 81.6,
+      "stroller": 80.8,
+      "short_walk": 75.8
+    },
+    "ai_rank": 40,
+    "coords": {
+      "lat": 33.4332,
+      "lng": 126.92744
+    }
+  },
+  {
+    "id": "spot-34",
+    "name": "부산 태종대",
+    "aliases": [
+      "태종대"
+    ],
+    "genrank_name": "부산 태종대",
+    "region": "부산·경남",
+    "is_indoor": false,
+    "genrank": {
+      "score": 12.74,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 79,
+      "previous_rank": 64,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%82%B0-%ED%83%9C%EC%A2%85%EB%8C%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "태종대",
+      "contentId": "126658",
+      "cotId": "9c2a4f06-d7b8-4e2c-b26d-d0a445b44f1f",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9c2a4f06-d7b8-4e2c-b26d-d0a445b44f1f",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 7,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인전용 주차구역 있음_무장애 편의시설 장애인의 경우 무료이용 가능",
+        "휠체어 대여": "휠체어 대여 가능함(관광안내소)",
+        "출입구": "주출입구 무단차원활한 이동 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "유모차 대여 가능함(관광안내소) ,다누비열차 내에 접이식 유모차 반입 가능,공원일주로를 따라 유모차 이동가능(단, 영도등대는 계단이 많아 유모차 이동 불가)",
+        "수유실": "수유실 있음 (관광안내소)",
+        "유아용 의자": "유아용보조의자 있음(유원지 사업소 내부)"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "영도등대로 내려가는 나무 계단을 다시 올라와야 함",
+      "walk_min": 45,
+      "terrain_tag": "절벽 계단",
+      "can_bypass": true,
+      "bypass_tip": "다누비열차는 안전점검으로 멈춤(2026년 12월 확인). 무료 순환버스를 타고 등대 계단은 빼기",
+      "floors_basis": "none",
+      "bypass_climb": "none"
+    },
+    "scores": {
+      "overall": 30.4,
+      "knee": 39.5,
+      "wheelchair": 24.9,
+      "stroller": 37.8,
+      "short_walk": 19.5
+    },
+    "ai_rank": 41,
+    "coords": {
+      "lat": 35.05361,
+      "lng": 129.08583
+    }
+  },
+  {
+    "id": "spot-24",
+    "name": "오죽헌",
+    "aliases": [
+      "강릉 오죽헌"
+    ],
+    "genrank_name": "오죽헌",
+    "region": "강원",
+    "is_indoor": false,
+    "genrank": {
+      "score": 9.82,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 107,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "GPT-6 Luna",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EC%A3%BD%ED%97%8C",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "강릉 오죽헌·시립박물관",
+      "contentId": "129784",
+      "cotId": "b4e76408-f34d-4778-8641-dbcceb340ece",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=b4e76408-f34d-4778-8641-dbcceb340ece",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 2,
+      "totalCnt": 10,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "위치 : 지상주차장, 개수 : 4대위치 : 서원커피 주차장, 개수 : 2대",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음",
+        "대중교통 경로": "오죽헌 정류장 하차 후 도보 6분",
+        "휠체어 대여": "대여 가능(5대/매표소 발권 후 우측에 보관함)",
+        "출입구": "경사로 있음",
+        "엘리베이터": "엘리베이터 있음",
+        "장애인 화장실": "장애인 화장실 있음",
+        "유모차 대여": "대여 가능(5대/매표소 발권 후 우측에 보관함)",
+        "수유실": "수유실 있음",
+        "시각장애 기타": "점자블록"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "강릉 대표 평지 역사 정원·시립박물관 경사로 완비",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "오죽헌과 시립박물관을 평지로 함께 둘러보기 좋은 곳",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 81.2,
+      "knee": 86.3,
+      "wheelchair": 80.4,
+      "stroller": 77.5,
+      "short_walk": 80.7
+    },
+    "ai_rank": 42,
+    "coords": {
+      "lat": 37.77944,
+      "lng": 128.87806
+    }
+  },
+  {
+    "id": "spot-21",
+    "name": "아침고요수목원",
+    "aliases": [
+      "가평 아침고요수목원"
+    ],
+    "genrank_name": "가평 아침고요수목원",
+    "region": "경기",
+    "is_indoor": false,
+    "genrank": {
+      "score": 9.54,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 111,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [
+        "Claude Haiku 5.5"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B0%80%ED%8F%89-%EC%95%84%EC%B9%A8%EA%B3%A0%EC%9A%94%EC%88%98%EB%AA%A9%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "아침고요수목원",
+      "contentId": "126668",
+      "cotId": "11173879-450d-45da-92bf-4aa445bca86c",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=11173879-450d-45da-92bf-4aa445bca86c",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 3,
+      "totalCnt": 9,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(7대)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음(완만함)",
+        "휠체어 대여": "대여 가능(수동휠체어 15대/매표소)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "지체장애 기타": "휠체어(유료)의자 대여 가능",
+        "유모차 대여": "대여 가능(50대/매표소)",
+        "수유실": "수유실 있음(입구 근처)",
+        "영유아 기타": "화장실/유아휴게실 내 기저귀 교환대 있음유아차(유료)수유실 내 소파, 기저귀 교환대, 전자레인지 있음의자 대여 가능"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": null,
+      "elevation_source": "높이를 확인할 자료가 없어 층수를 적지 않음",
+      "stairs_note": "완만한 경사",
+      "walk_min": 25,
+      "terrain_tag": "완만한 정원길",
+      "can_bypass": true,
+      "bypass_tip": "출입구 휠체어·유모차 대여 완비, 하경정원 중심 무장애 관람 동선 지도 비치",
+      "floors_basis": "none"
+    },
+    "scores": {
+      "overall": 75,
+      "knee": 77.3,
+      "wheelchair": 74.4,
+      "stroller": 78,
+      "short_walk": 70.4
+    },
+    "ai_rank": 43,
+    "coords": {
+      "lat": 37.74173,
+      "lng": 127.35202
+    }
+  },
+  {
+    "id": "spot-48",
+    "name": "비자림",
+    "aliases": [
+      "제주 비자림"
+    ],
+    "genrank_name": "비자림",
+    "region": "제주",
+    "is_indoor": false,
+    "genrank": {
+      "score": 8.44,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 126,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B9%84%EC%9E%90%EB%A6%BC",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "비자림",
+      "contentId": "126472",
+      "cotId": "33c37895-6fb2-498a-96e0-2204fab24533",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=33c37895-6fb2-498a-96e0-2204fab24533",
+      "physicalCnt": 4,
+      "elderlyCnt": 2,
+      "infantsCnt": 0,
+      "totalCnt": 4,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인전용주차구역 있음_무장애 편의시설",
+        "접근 경로": "삼림욕을 즐길 수 있는 오솔길은 턱은 없지만 흙으로 되어 있는 비포장길 있음",
+        "휠체어 대여": "휠체어 무료 대여 가능함(4대/관리사무소)",
+        "장애인 화장실": "장애인 화장실 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "유모차·어르신도 편히 걷는 제주 대표 평지 숲길",
+      "walk_min": 25,
+      "terrain_tag": "평지 숲길",
+      "can_bypass": true,
+      "bypass_tip": "휠체어·유모차 통행 가능한 단축 평지 코스가 정비되어 그늘 아래 무릎 부담 없이 산책 가능",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 72.2,
+      "knee": 77.9,
+      "wheelchair": 75.4,
+      "stroller": 64.1,
+      "short_walk": 71.5
+    },
+    "ai_rank": 44,
+    "coords": {
+      "lat": 33.485,
+      "lng": 126.81028
+    }
+  },
+  {
+    "id": "spot-35",
+    "name": "부산시립미술관",
+    "aliases": [],
+    "genrank_name": "부산시립미술관",
+    "region": "부산·경남",
+    "is_indoor": true,
+    "genrank": {
+      "score": 7.28,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 80,
+      "previous_rank": 59,
+      "in_top_rankings": true,
+      "recommended_models": [
+        "Claude Haiku 5.5",
+        "Gemini 3.5 Flash-Lite",
+        "Google AI Overviews",
+        "Naver AI Briefing"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%82%B0%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "부산시립미술관",
+      "contentId": "130166",
+      "cotId": "91648cf1-4fad-4b10-b3b9-301bcd89e90f",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=91648cf1-4fad-4b10-b3b9-301bcd89e90f",
+      "physicalCnt": 7,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 11,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(5대)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음(완만함)_무장애 편의시설",
+        "대중교통 경로": "부산2호선 벡스코역 5번 출구에서 259m",
+        "휠체어 대여": "대여 가능(3대/안내데스크)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함(여닫이문 통과 후 자동문)",
+        "엘리베이터": "엘리베이터 있음(2개, 점자 버튼 있음)",
+        "장애인 화장실": "장애인 화장실 있음(각 층에 위치/남녀공용/점자 표시)",
+        "유모차 대여": "대여 가능(10대/안내소)",
+        "수유실": "수유실 있음 (안내소 뒤쪽)",
+        "영유아 기타": "수유실 내 소파, 기저귀교환대, 전자레인지, 세면대 있음임산부 주차구역 있음(2면)",
+        "오디오가이드": "음성안내 서비스 제공(홈페이지 내 '전시')"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 층 엘리베이터·경사로를 갖춘 실내 완전 평지",
+      "walk_min": 20,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "해운대 센텀시티 평지 위치, 장애인 주차·엘리베이터·휠체어 대여가 모두 갖춰진 안심 코스",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 85.1,
+      "knee": 89.4,
+      "wheelchair": 82.9,
+      "stroller": 85,
+      "short_walk": 83.2
+    },
+    "ai_rank": 45,
+    "coords": {
+      "lat": 35.16679,
+      "lng": 129.13698
+    }
+  },
+  {
+    "id": "spot-36",
+    "name": "해동 용궁사",
+    "aliases": [
+      "해동용궁사",
+      "용궁사"
+    ],
+    "genrank_name": "해동 용궁사",
+    "region": "부산·경남",
+    "is_indoor": false,
+    "genrank": {
+      "score": 5.24,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 210,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [],
+      "url": "https://www.genrank.com/ko-kr/e/%ED%95%B4%EB%8F%99-%EC%9A%A9%EA%B6%81%EC%82%AC",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "해동용궁사",
+      "contentId": "126848",
+      "cotId": "6e8a6f87-f917-4424-9a26-87e92435f3bd",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=6e8a6f87-f917-4424-9a26-87e92435f3bd",
+      "physicalCnt": 2,
+      "elderlyCnt": 1,
+      "infantsCnt": 0,
+      "totalCnt": 2,
+      "highlights": [
+        "장애인 화장실",
+        "장애인 주차"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차구역 있음(5대)",
+        "장애인 화장실": "장애인 화장실 있음"
+      }
+    },
+    "mobility": {
+      "grade": "trap",
+      "apartment_floors": 6,
+      "elevation_source": "아래 본당까지 108계단 · 한 계단 18cm로 계산",
+      "stairs_note": "본당으로 내려가고 다시 올라오는 108계단",
+      "walk_min": 35,
+      "terrain_tag": "108계단",
+      "can_bypass": false,
+      "bypass_tip": "계단 없는 길은 확인하지 못함. 휠체어는 가기 전에 사찰(051-722-7744)에 문의",
+      "floors_basis": "stairs",
+      "floors_route": [
+        "108계단 위",
+        "아래 본당"
+      ]
+    },
+    "scores": {
+      "overall": 36.5,
+      "knee": 45,
+      "wheelchair": 26.6,
+      "stroller": 29,
+      "short_walk": 45.3
+    },
+    "ai_rank": 46,
+    "coords": {
+      "lat": 35.18806,
+      "lng": 129.22306
+    }
+  },
+  {
+    "id": "spot-42",
+    "name": "독립기념관",
+    "aliases": [
+      "천안 독립기념관"
+    ],
+    "genrank_name": "독립기념관",
+    "region": "충청",
+    "is_indoor": true,
+    "genrank": {
+      "score": 4.23,
+      "category": "places-cultural",
+      "category_label": "박물관·미술관·문화",
+      "category_rank": 137,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [
+        "Google AI Overviews"
+      ],
+      "url": "https://www.genrank.com/ko-kr/e/%EB%8F%85%EB%A6%BD%EA%B8%B0%EB%85%90%EA%B4%80",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-cultural",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "독립기념관",
+      "contentId": "129790",
+      "cotId": "7c3b78e6-dff2-430e-895e-df6a86c7d2b8",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7c3b78e6-dff2-430e-895e-df6a86c7d2b8",
+      "physicalCnt": 9,
+      "elderlyCnt": 3,
+      "infantsCnt": 3,
+      "totalCnt": 16,
+      "highlights": [
+        "휠체어 대여",
+        "엘리베이터",
+        "장애인 화장실"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음(제1주차장 22대 / 제2주차장 24대 / 겨레의 집 6대)_무장애 편의시설",
+        "접근 경로": "출입구까지 경사로가 설치되어 있음(완만함)",
+        "대중교통 경로": "400, 383, 390번 버스 탑승 후 독립기념관에서 106m",
+        "휠체어 대여": "대여 가능(전동휠체어 8대, 일반휠체어 11대/종합안내센터)",
+        "출입구": "주 출입구는 턱이 없어 휠체어 접근 가능함(자동문)",
+        "엘리베이터": "엘리베이터 있음(겨레의 집 좌측, 3.1문화마당 우측)휠체어 리프트 있음(제4전시관)",
+        "장애인 화장실": "장애인 화장실 있음(겨레의 집, 고객지원센터/자동문 버튼, 비상벨)",
+        "관람석": "장애인 전용 관람석 있음(MR 독립영상관)",
+        "지체장애 기타": "의무실 있음",
+        "유모차 대여": "대여 가능(27대/정문안내센터, 고객지원센터)",
+        "수유실": "수유실 있음(제2전시관, 제6전시관, MR독립영상관, 고객지원센터, 종합안내센터, 함께하는독립운동영유아체험존)",
+        "영유아 기타": "- 유아놀이방 있음(3·1문화마당, 화합의장 아래)- 임산부 주차구역 있음(3대/겨레의집)- 제2, 6전시관 화장실 내 유아용 세면대, 유아용 변기, 기저귀 교환대 있음- 독립운동체험관, MR독립영상관 내 유아용 화장실, 유아용 세면대 있음- 장애인 화장실 내 영유아 거치대 있음- 수유실 내 소파, 기저귀교환대, 아기침대, 아기의자, 세면대, 정수기, 전자레인지, 커튼 있음- 제1~3전시관, MR독립영상관 내 기저귀교환대 있음- 유아차가 다닐 수 있는 길이 별도로 있어 유아차 접근이 용이함",
+        "오디오가이드": "음성안내기 있음(제6전시관/QR코드, 음성헤드폰 제공)음성안내어플 제공(현충시설기념관 안내 앱/전시품 및 야외전시 음성해설)",
+        "점자 안내물": "점자 표지판 있음(겨래의집, 제6전시관)점자 홍보물 있음(제2, 3, 6전시관)",
+        "시각장애 기타": "점자 키오스크 있음",
+        "청각장애 기타": "점자 키오스크에서 수어 통역 서비스 제공"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "넓은 평지 광장·순환열차, 휠체어·유모차 대여 완비",
+      "walk_min": 25,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "태극열차(순환열차) 탑승 및 휠체어 무료 대여로 충청권 부모님·3대 가족 나들이에 좋음",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 85.2,
+      "knee": 89.2,
+      "wheelchair": 89.2,
+      "stroller": 86,
+      "short_walk": 76.4
+    },
+    "ai_rank": 47,
+    "coords": {
+      "lat": 36.78305,
+      "lng": 127.22488
+    }
+  },
+  {
+    "id": "spot-43",
+    "name": "국립세종수목원",
+    "aliases": [
+      "세종수목원"
+    ],
+    "genrank_name": "국립세종수목원",
+    "region": "충청",
+    "is_indoor": true,
+    "genrank": {
+      "score": 2.67,
+      "category": "places-travel-attractions",
+      "category_label": "관광 명소",
+      "category_rank": 374,
+      "previous_rank": null,
+      "in_top_rankings": false,
+      "recommended_models": [],
+      "url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%90",
+      "category_url": "https://www.genrank.com/ko-kr/c/places-travel-attractions",
+      "week_start": "2026-12-20"
+    },
+    "visitkorea": {
+      "registered": true,
+      "title": "국립세종수목원",
+      "contentId": "2675068",
+      "cotId": "a1bda4c2-5a7c-480a-96cd-c002dc49989f",
+      "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=a1bda4c2-5a7c-480a-96cd-c002dc49989f",
+      "physicalCnt": 6,
+      "elderlyCnt": 2,
+      "infantsCnt": 2,
+      "totalCnt": 10,
+      "highlights": [
+        "휠체어 대여",
+        "장애인 화장실",
+        "유모차 대여"
+      ],
+      "details": {
+        "주차 위치": "장애인 주차장 있음_무장애 편의시설",
+        "접근 경로": "출입구까지 턱이 없어 휠체어 접근 가능함",
+        "휠체어 대여": "대여가능",
+        "출입구": "주출입구는 턱이 없어 휠체어 접근 가능함",
+        "장애인 화장실": "장애인 화장실 있음",
+        "지체장애 기타": "의자식 테이블 있음(식음업장), 의무실",
+        "유모차 대여": "대여가능",
+        "수유실": "수유실 있음",
+        "오디오가이드": "음성안내 버튼(점자안내판)",
+        "점자 안내물": "점자안내판 있음"
+      }
+    },
+    "mobility": {
+      "grade": "safe",
+      "apartment_floors": 0,
+      "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
+      "stairs_note": "전 구간 평지 산책로·실내 온실 엘리베이터 완비",
+      "walk_min": 25,
+      "terrain_tag": "완전 평지",
+      "can_bypass": true,
+      "bypass_tip": "휠체어·유모차 대여 완비, 충청권에서 계단 걱정 없는 사계절 평지 수목원",
+      "floors_basis": "flat"
+    },
+    "scores": {
+      "overall": 79.7,
+      "knee": 82.5,
+      "wheelchair": 81.3,
+      "stroller": 80.5,
+      "short_walk": 74.4
+    },
+    "ai_rank": 48,
+    "coords": {
+      "lat": 36.49476,
+      "lng": 127.28297
+    }
+  }
+]

@@ -1,0 +1,813 @@
+{
+ "rule": "3m=1층 반올림, 계단 18cm (기존 앱 기준)",
+ "places": [
+  {
+   "name": "경주 월성(반월성)",
+   "region": "경주",
+   "lat": 35.8325,
+   "lng": 129.2249,
+   "start": {
+    "name": "첨성대",
+    "lat": 35.83468,
+    "lng": 129.21905,
+    "elev_srtm": 47,
+    "elev_copernicus": 44.0
+   },
+   "end": {
+    "name": "월성 (관광공사 좌표)",
+    "lat": 35.8325,
+    "lng": 129.2249,
+    "elev_srtm": 59,
+    "elev_copernicus": 56.4
+   },
+   "rise_m": 12,
+   "floors": 4,
+   "basis": "elevation",
+   "confidence": "높음",
+   "check": "지형 자료 두 개가 각각 12m, 12.4m. 주변 3x3칸 중앙값으로는 11m, 13.9m라 4~5층 범위. 나무가 선 성벽 꼭대기는 더 높게 나오지만 도착점으로 쓰지 않음.",
+   "easier": null,
+   "easier_note": "덜 걷는 길과 무장애 여부는 확인 못 함.",
+   "intro": "신라 궁궐이 있던 반달 모양 언덕. 남천 북쪽의 낮은 구릉 위에 있음.",
+   "sources": [
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E129.hgt.gz",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E129_00_DEM/Copernicus_DSM_COG_10_N35_00_E129_00_DEM.tif",
+    "https://www.ktriptips.com/kor/tourspot/128117",
+    "https://encykorea.aks.ac.kr/Article/E0002909"
+   ]
+  },
+  {
+   "name": "정방폭포",
+   "region": "제주",
+   "lat": 33.2447479529,
+   "lng": 126.5730501303,
+   "start": {
+    "name": "매표소",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "폭포 앞",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "steps": 130,
+   "rise_m": 23.4,
+   "floors": 8,
+   "basis": "stairs",
+   "confidence": "높음",
+   "check": "서로 다른 글 두 곳이 모두 130계단. 한 계단 18cm는 해동 용궁사와 같은 앱 기준. 매표소·폭포 앞 좌표는 확인 못 함(위 좌표는 관광공사 대표 좌표).",
+   "easier": null,
+   "easier_note": "먼저 내려갔다가 같은 계단을 다시 올라옴. \"올라올 때 8층\"으로 적기. 유모차 불가(jeju.com).",
+   "intro": "폭포 물이 바다로 바로 떨어지는 곳. 폭포 높이 23m.",
+   "sources": [
+    "https://www.jeju.com/blog/itinerary-seogwipo-day-trip",
+    "https://www.lovely-days.co.kr/2711",
+    "https://www.ktriptips.com/kor/tourspot/126437"
+   ]
+  },
+  {
+   "name": "산굼부리",
+   "region": "제주",
+   "lat": 33.43487,
+   "lng": 126.6885,
+   "start": {
+    "name": "오름 아래",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "분화구 둘레 언덕",
+    "lat": null,
+    "lng": null,
+    "elev": 437.4
+   },
+   "rise_m": 31,
+   "floors": 10,
+   "basis": "reference",
+   "confidence": "중간",
+   "floors_is_max": true,
+   "check": "비고 31m(한국민족문화대백과). 비고는 오름 밑에서 꼭대기까지라 매표소에서 오르는 높이는 이보다 낮을 수 있음. \"많아야 10층\"으로 적기.",
+   "easier": null,
+   "easier_note": "완만한 탐방로지만 계단 구간이 있음(jeju.com). 계단 없는 길은 확인 못 함.",
+   "intro": "깊이 132m 분화구를 언덕 위에서 내려다보는 곳. 천연기념물.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0051440",
+    "https://www.jeju.com/blog/spot-oreum-12-by-region",
+    "https://m.seoul.co.kr/news/2023/11/25/20231125500002"
+   ]
+  },
+  {
+   "name": "아부오름",
+   "region": "제주",
+   "lat": 33.4473291064,
+   "lng": 126.7776133886,
+   "start": {
+    "name": "송당리 산164-1 주차장",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "분화구 둘레길",
+    "lat": null,
+    "lng": null,
+    "elev": 301
+   },
+   "rise_m": 51,
+   "floors": 17,
+   "basis": "reference",
+   "confidence": "중간",
+   "floors_is_max": true,
+   "check": "비고 51m(한국민족문화대백과). 표고 301m는 가장 높은 점. 지형 자료에서는 둘레길 낮은 쪽이 훨씬 낮아 실제로는 덜 오를 가능성이 큼. \"많아야 17층\"으로 적기.",
+   "easier": null,
+   "easier_note": "주차장과 입구가 붙어 있고 짧고 가파른 계단으로 5분(jeju.com). 덜 걷는 길 없음.",
+   "intro": "커다란 원형 분화구 둘레 1.4km를 걷는 낮은 오름.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0074989",
+    "https://www.jeju.com/blog/trail-oreum-hiking-guide",
+    "https://www.ktriptips.com/kor/tourspot/1351320"
+   ]
+  },
+  {
+   "name": "도두봉",
+   "region": "제주",
+   "lat": 33.5082,
+   "lng": 126.4688,
+   "start": {
+    "name": "오름 아래",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "정상",
+    "lat": 33.5082,
+    "lng": 126.4688,
+    "elev": 65.3
+   },
+   "rise_m": 55,
+   "floors": 18,
+   "basis": "reference",
+   "confidence": "중간",
+   "floors_is_max": true,
+   "check": "표고 65.3m, 비고 55m(제주환경일보). 정상 65.3m는 서울신문도 같음. 도두항 쪽 입구가 바다보다 높아 실제는 조금 낮을 수 있음. \"많아야 18층\"으로 적기.",
+   "easier": null,
+   "easier_note": "계단이 있고 정상까지 5~10분. 덜 걷는 길은 확인 못 함.",
+   "intro": "제주공항 바로 옆 낮은 오름. 정상에 키세스존 사진 자리가 있음.",
+   "sources": [
+    "http://www.newsje.com/news/articleView.html?idxno=95366",
+    "https://m.seoul.co.kr/news/2023/08/19/20230819500002",
+    "https://www.ktriptips.com/kor/tourspot/2738665"
+   ]
+  },
+  {
+   "name": "청라언덕 90계단",
+   "region": "대구",
+   "lat": 35.8666074145,
+   "lng": 128.5849554948,
+   "start": {
+    "name": "90계단 아래",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "청라언덕",
+    "lat": 35.8666074145,
+    "lng": 128.5849554948,
+    "elev": null
+   },
+   "steps": 90,
+   "rise_m": 16.2,
+   "floors": 5,
+   "basis": "stairs",
+   "confidence": "높음",
+   "check": "매일신문 \"모두 90개의 계단\", 관광공사 소개에도 90계단. 한 계단 18cm로 계산. 계단 아래 좌표는 확인 못 함.",
+   "easier": null,
+   "easier_note": "계단을 피해 언덕에 닿는 길은 확인 못 함.",
+   "intro": "1919년 3월 8일 대구 학생들이 만세운동을 하러 지나간 계단.",
+   "sources": [
+    "https://www.imaeil.com/page/view/2026022616104703914",
+    "https://www.ktriptips.com/kor/tourspot/2611140"
+   ]
+  },
+  {
+   "name": "경포대",
+   "region": "강릉",
+   "lat": 37.79505,
+   "lng": 128.89662,
+   "start": {
+    "name": "관광공사 좌표(길 쪽 입구)",
+    "lat": 37.7955136762,
+    "lng": 128.8964839666,
+    "elev_srtm": 7,
+    "elev_copernicus": 2.7
+   },
+   "end": {
+    "name": "경포대 정자",
+    "lat": 37.79505,
+    "lng": 128.89662,
+    "elev_srtm": 15,
+    "elev_copernicus": 15.5
+   },
+   "rise_m": 13,
+   "floors": 4,
+   "floors_is_max": true,
+   "basis": "elevation",
+   "confidence": "중간",
+   "check": "지형 자료 두 개가 8m와 12.8m로 갈림(3~4층). 작은 언덕이라 30m 간격 자료로는 정밀하지 않음. 높은 쪽을 써서 \"많아야 4층\"으로 적기.",
+   "easier": "출입구까지 턱이 없어 휠체어로 갈 수 있음",
+   "easier_note": "한국관광공사 무장애 정보. 정문 쪽 지상 주차장 4면. 남는 오르막 경사는 확인 못 함.",
+   "intro": "경포호 북쪽 언덕에 있는 누각.",
+   "sources": [
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E128.hgt.gz",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E128_00_DEM/Copernicus_DSM_COG_10_N37_00_E128_00_DEM.tif",
+    "https://dh.aks.ac.kr/Edu/wiki/index.php/%EA%B0%95%EB%A6%89_%EA%B2%BD%ED%8F%AC%EB%8C%80",
+    "https://access.visitkorea.or.kr/ms/detail.do?cotId=5b4625f7-8d6c-4d26-81a4-ae034590ae31",
+    "https://www.ktriptips.com/kor/tourspot/125790"
+   ],
+   "batch": 2
+  },
+  {
+   "name": "강릉 남산공원",
+   "region": "강릉",
+   "lat": 37.74732001,
+   "lng": 128.8934279,
+   "start": {
+    "name": "남산 입구",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "end": {
+    "name": "오성정",
+    "lat": null,
+    "lng": null,
+    "elev": null
+   },
+   "steps": 190,
+   "rise_m": 34.2,
+   "floors": 11,
+   "basis": "stairs",
+   "confidence": "중간",
+   "check": "190계단은 기사 한 곳뿐. 지형 자료의 언덕 높이는 대략 25~31m라 크게 어긋나지는 않지만 실제는 조금 낮을 수 있음.",
+   "easier": null,
+   "easier_note": "계단을 피하는 길은 확인 못 함.",
+   "intro": "정상에 1927년에 세운 오성정이 있는 공원. 벚꽃 명소.",
+   "sources": [
+    "https://www.famtimes.co.kr/news/articleView.html?idxno=705875",
+    "https://www.ktriptips.com/kor/tourspot/3022373"
+   ],
+   "batch": 2
+  },
+  {
+   "name": "자유공원",
+   "region": "인천",
+   "lat": 37.4752405648,
+   "lng": 126.6222615765,
+   "start": {
+    "name": "인천역",
+    "lat": 37.475833,
+    "lng": 126.616667,
+    "elev_srtm": 10,
+    "elev_copernicus": 6.8
+   },
+   "end": {
+    "name": "응봉산 정상",
+    "lat": null,
+    "lng": null,
+    "elev": 69
+   },
+   "rise_m": 60,
+   "floors": 20,
+   "basis": "elevation",
+   "confidence": "중간",
+   "check": "정상 69m는 인천시 자료. 역 높이는 지형 자료 7~10m라 차이 59~62m(20~21층). 발표값과 지형값을 섞은 계산.",
+   "easier": null,
+   "easier_note": "관광공사에 주차 가능으로 나옴. 차로 간 뒤 남는 오르막은 확인 못 함.",
+   "intro": "항구가 보이는 응봉산 언덕의 공원.",
+   "sources": [
+    "https://www.incheon.go.kr/IC040312/1516782",
+    "https://itwiki.kr/w/%EC%9D%B8%EC%B2%9C(%EC%9E%90%EC%9C%A0%EA%B3%B5%EC%9B%90)%EC%97%AD",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E126.hgt.gz",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E126_00_DEM/Copernicus_DSM_COG_10_N37_00_E126_00_DEM.tif",
+    "https://www.ktriptips.com/kor/tourspot/125519"
+   ],
+   "batch": 2
+  },
+  {
+   "name": "대동하늘공원",
+   "region": "대전",
+   "lat": 36.3317158535,
+   "lng": 127.4515662177,
+   "start": {
+    "name": "대동역",
+    "lat": 36.329466,
+    "lng": 127.442908,
+    "elev_srtm": 59,
+    "elev_copernicus": 57.2
+   },
+   "end": {
+    "name": "대동하늘공원 언덕",
+    "lat": null,
+    "lng": null,
+    "elev": 127
+   },
+   "rise_m": 68,
+   "floors": 23,
+   "basis": "elevation",
+   "confidence": "중간",
+   "check": "언덕 127m는 글 두 곳이 같음. 지형 자료의 꼭대기도 122~126m로 비슷함. 차이 68~70m(23층).",
+   "easier": null,
+   "easier_note": "공용주차장에서 입구까지 400m, 가파른 계단과 오르막이 있음(trvlogue). 주차장 높이는 확인 못 함.",
+   "intro": "풍차가 있는 언덕에서 대전 시내를 내려다보는 곳.",
+   "sources": [
+    "https://www.sidae.com/article/2019110114428029123",
+    "https://www.trvlogue.com/ko/daedong-sky-park-daejeon",
+    "https://itwiki.kr/w/%EB%8C%80%EB%8F%99(%EC%9A%B0%EC%86%A1%EB%8C%80%ED%95%99%C2%B7%ED%95%98%EB%8A%98%EA%B3%B5%EC%9B%90)%EC%97%AD",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N36/N36E127.hgt.gz",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N36_00_E127_00_DEM/Copernicus_DSM_COG_10_N36_00_E127_00_DEM.tif",
+    "https://www.ktriptips.com/kor/tourspot/2612261"
+   ],
+   "batch": 2
+  },
+  {
+   "name": "팔공산 갓바위",
+   "region": "대구",
+   "card": [
+    "팔공산 갓바위",
+    "관암사부터 돌계단이 1,365개쯤 이어져요. 덜 걷는 길은 확인하지 못했어요"
+   ],
+   "where": [
+    "경북",
+    "경북 경산시"
+   ],
+   "lat": 35.98017,
+   "lng": 128.73777,
+   "start": {
+    "name": "관암사"
+   },
+   "end": {
+    "name": "관봉 석조여래좌상"
+   },
+   "rise_m": 246,
+   "floors": 82,
+   "basis": "steps",
+   "confidence": "보통",
+   "check": "돌계단 약 1,365개 x 18cm = 246m. 계단 수 출처 1곳, 관봉 높이 850m는 신문 2곳이 같음. 관암사까지 가는 오르막은 넣지 않음.",
+   "easier": null,
+   "easier_note": "경산 선본사 쪽이 30분으로 짧지만 계단이 있는지 확인 못 함.",
+   "intro": "갓을 쓴 듯한 모습의 돌부처가 있는 봉우리.",
+   "sources": [
+    "https://www.telltrip.com/domestic-travel/palgongsan-gatbawi-buddha-trekking-course/",
+    "https://www.imaeil.com/page/view/2007032707170162822",
+    "https://dh.aks.ac.kr/~heritage/wiki/index.php/경산_팔공산_관봉_석조여래좌상"
+   ]
+  },
+  {
+   "name": "앞산 전망대",
+   "region": "대구",
+   "card": [
+    "앞산전망대",
+    "걸어 오를 때 높이예요. 케이블카를 타면 내려서 5분쯤 완만하게 걸어요"
+   ],
+   "where": [
+    "대구",
+    "대구 남구"
+   ],
+   "lat": 35.82436,
+   "lng": 128.58714,
+   "start": {
+    "name": "앞산케이블카 아래 승강장"
+   },
+   "end": {
+    "name": "앞산케이블카 위 승강장"
+   },
+   "rise_m": 330,
+   "floors": 110,
+   "basis": "elevation",
+   "confidence": "보통",
+   "check": "케이블카 고도차 330m. 좌표는 관광공사 '앞산 케이블카(앞산 전망대)' 항목.",
+   "easier": "앞산케이블카",
+   "easier_note": "위 승강장에서 전망대까지 약 200m, 완만함. 계단이 있는지는 확인 못 함.",
+   "intro": "대구 시내가 내려다보이는 해발 510m 전망대.",
+   "sources": [
+    "https://www.telltrip.com/domestic-travel/daegu-apsan-observatory-sunrise-nightview/",
+    "https://info.koreacharts.com/tour/en/2408163/contents.html"
+   ]
+  },
+  {
+   "name": "북한산국립공원",
+   "region": "서울",
+   "card": [
+    "북한산국립공원",
+    "북한산우이역에서 백운대까지 걸어 오를 때 높이예요"
+   ],
+   "where": [
+    "경기",
+    "경기 고양시 덕양구"
+   ],
+   "lat": 37.67542,
+   "lng": 126.96883,
+   "start": {
+    "name": "북한산우이역",
+    "elev": 68
+   },
+   "end": {
+    "name": "백운대",
+    "elev": 836.5
+   },
+   "rise_m": 768,
+   "floors": 256,
+   "basis": "elevation",
+   "intro": "서울 북쪽에 바위 봉우리가 이어진 국립공원.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Seoul",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E127.hgt.gz"
+   ]
+  },
+  {
+   "name": "도봉산",
+   "region": "서울",
+   "card": [
+    "도봉산",
+    "도봉산역에서 꼭대기까지의 높이예요"
+   ],
+   "where": [
+    "서울",
+    "서울 도봉구"
+   ],
+   "lat": 37.6987,
+   "lng": 127.0154,
+   "start": {
+    "name": "도봉산역",
+    "elev": 36
+   },
+   "end": {
+    "name": "자운봉",
+    "elev": 739.5
+   },
+   "rise_m": 704,
+   "floors": 235,
+   "basis": "elevation",
+   "intro": "북한산국립공원 안에 있는 바위산.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Seoul",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E127.hgt.gz"
+   ]
+  },
+  {
+   "name": "관악산자연공원",
+   "region": "서울",
+   "card": [
+    "관악산자연공원",
+    "관악산역에서 연주대까지 걸어 오를 때 높이예요"
+   ],
+   "where": [
+    "서울",
+    "서울 관악구"
+   ],
+   "lat": 37.46516,
+   "lng": 126.94449,
+   "start": {
+    "name": "관악산역",
+    "elev": 55
+   },
+   "end": {
+    "name": "연주대",
+    "elev": 632
+   },
+   "rise_m": 577,
+   "floors": 192,
+   "basis": "elevation",
+   "intro": "서울 남쪽에 있는 바위산.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Seoul",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E126.hgt.gz"
+   ]
+  },
+  {
+   "name": "인왕산",
+   "region": "서울",
+   "card": [
+    "인왕산",
+    "독립문역에서 꼭대기까지의 높이예요"
+   ],
+   "where": [
+    "서울",
+    "서울 종로구"
+   ],
+   "lat": 37.586,
+   "lng": 126.9581,
+   "start": {
+    "name": "독립문역",
+    "elev": 55
+   },
+   "end": {
+    "name": "인왕산 정상",
+    "elev": 338.2
+   },
+   "rise_m": 283,
+   "floors": 94,
+   "basis": "elevation",
+   "intro": "한양도성 성곽이 지나는 바위산.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Seoul",
+    "https://mediahub.seoul.go.kr/archives/2007699",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E126.hgt.gz"
+   ]
+  },
+  {
+   "name": "아차산",
+   "region": "서울",
+   "card": [
+    "아차산",
+    "아차산역에서 꼭대기까지의 높이예요"
+   ],
+   "where": [
+    "서울",
+    "서울 광진구"
+   ],
+   "lat": 37.5716,
+   "lng": 127.1036,
+   "start": {
+    "name": "아차산역",
+    "elev": 41
+   },
+   "end": {
+    "name": "아차산 정상",
+    "elev": 287
+   },
+   "rise_m": 246,
+   "floors": 82,
+   "basis": "elevation",
+   "intro": "한강이 내려다보이는 서울 동쪽의 산.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Seoul",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E127.hgt.gz"
+   ]
+  },
+  {
+   "name": "응봉산",
+   "region": "서울",
+   "card": [
+    "응봉산",
+    "응봉역에서 팔각정까지의 높이예요. 계단으로 올라요"
+   ],
+   "where": [
+    "서울",
+    "서울 성동구"
+   ],
+   "lat": 37.5483,
+   "lng": 127.0297,
+   "start": {
+    "name": "응봉역",
+    "elev": 20
+   },
+   "end": {
+    "name": "팔각정",
+    "elev": 95.4
+   },
+   "rise_m": 75,
+   "floors": 25,
+   "basis": "elevation",
+   "intro": "봄에 개나리가 산을 덮는 한강 옆 언덕.",
+   "sources": [
+    "https://mediahub.seoul.go.kr/archives/2007482",
+    "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N37/N37E127.hgt.gz"
+   ]
+  },
+  {
+   "name": "덕유산국립공원",
+   "region": "무주",
+   "card": [
+    "덕유산국립공원",
+    "곤도라에서 내려 향적봉까지 20분쯤 걸어 오르는 높이예요"
+   ],
+   "where": [
+    "전북",
+    "전북 무주군"
+   ],
+   "lat": 35.90088,
+   "lng": 127.7752,
+   "start": {
+    "name": "설천봉(곤도라 내리는 곳)",
+    "elev": 1520
+   },
+   "end": {
+    "name": "향적봉",
+    "elev": 1614
+   },
+   "rise_m": 94,
+   "floors": 31,
+   "basis": "elevation",
+   "intro": "곤도라를 타고 오르는 설경 명소.",
+   "sources": [
+    "https://www.telltrip.com/domestic-travel/deogyusan-winter-scenery/"
+   ]
+  },
+  {
+   "name": "소백산국립공원",
+   "region": "단양",
+   "card": [
+    "소백산국립공원",
+    "죽령에서 비로봉까지의 높이예요"
+   ],
+   "where": [
+    "충북",
+    "충북 단양군"
+   ],
+   "lat": 36.95847,
+   "lng": 128.48046,
+   "start": {
+    "name": "죽령 주차장",
+    "elev": 689
+   },
+   "end": {
+    "name": "비로봉",
+    "elev": 1439.5
+   },
+   "rise_m": 750,
+   "floors": 250,
+   "basis": "elevation",
+   "intro": "봄 철쭉과 겨울 눈꽃으로 알려진 산.",
+   "sources": [
+    "https://www.imaeil.com/page/view/2026061016343286441"
+   ]
+  },
+  {
+   "name": "오대산국립공원",
+   "region": "평창",
+   "card": [
+    "오대산국립공원",
+    "상원사에서 비로봉까지의 높이예요. 월정사 전나무숲길로 가면 꼭대기까지 오르지 않아요"
+   ],
+   "where": [
+    "강원",
+    "강원 홍천군"
+   ],
+   "lat": 37.7954,
+   "lng": 128.47923,
+   "start": {
+    "name": "상원사 입구",
+    "elev": 900
+   },
+   "end": {
+    "name": "비로봉",
+    "elev": 1563
+   },
+   "rise_m": 663,
+   "floors": 221,
+   "basis": "elevation",
+   "intro": "월정사와 상원사가 있는 국립공원.",
+   "sources": [
+    "https://m.seoul.co.kr/news/2009/12/31/20091231021006"
+   ]
+  },
+  {
+   "name": "계방산",
+   "region": "평창",
+   "card": [
+    "계방산",
+    "운두령에서 꼭대기까지의 높이예요"
+   ],
+   "where": [
+    "강원",
+    "강원 평창군"
+   ],
+   "lat": 37.7286,
+   "lng": 128.4661,
+   "start": {
+    "name": "운두령",
+    "elev": 1089
+   },
+   "end": {
+    "name": "계방산 정상",
+    "elev": 1577
+   },
+   "rise_m": 488,
+   "floors": 163,
+   "basis": "elevation",
+   "intro": "겨울 눈꽃 산행으로 알려진 산.",
+   "sources": [
+    "https://m.seoul.co.kr/news/2009/08/27/20090827020003"
+   ]
+  },
+  {
+   "name": "선자령",
+   "region": "평창",
+   "card": [
+    "선자령",
+    "옛 대관령휴게소에서 꼭대기까지의 높이예요. 오르막은 완만해요"
+   ],
+   "where": [
+    "강원",
+    "강원 평창군"
+   ],
+   "lat": 37.7228,
+   "lng": 128.745,
+   "start": {
+    "name": "옛 대관령휴게소",
+    "elev": 840
+   },
+   "end": {
+    "name": "선자령 정상",
+    "elev": 1157
+   },
+   "rise_m": 317,
+   "floors": 106,
+   "basis": "elevation",
+   "intro": "풍력발전기가 늘어선 백두대간 언덕.",
+   "sources": [
+    "https://twig24.com/news/lifestyle/trip/2024/01/05/20240105014001"
+   ]
+  },
+  {
+   "name": "함백산",
+   "region": "태백",
+   "card": [
+    "함백산",
+    "만항재에서 꼭대기까지의 높이예요"
+   ],
+   "where": [
+    "강원",
+    "강원 태백시"
+   ],
+   "lat": 37.1611,
+   "lng": 128.9206,
+   "start": {
+    "name": "만항재",
+    "elev": 1330
+   },
+   "end": {
+    "name": "함백산 정상",
+    "elev": 1573
+   },
+   "rise_m": 243,
+   "floors": 81,
+   "basis": "elevation",
+   "intro": "야생화로 알려진 만항재 옆의 산.",
+   "sources": [
+    "https://kormedi.com/1189675/",
+    "https://www.segye.com/newsView/20260117501078"
+   ]
+  }
+ ],
+ "held": [
+  {
+   "name": "금장대(경주)",
+   "why": "지형 자료로 약 32~42m(11~14층)지만 정자의 정확한 좌표가 없고 소나무 높이가 섞임. 발표된 해발·계단 수도 못 찾음."
+  },
+  {
+   "name": "백률사(경주)",
+   "why": "관광공사 좌표로는 약 80m(26층 안팎). 낮은 언덕이 아니고 계단 수도 없음."
+  },
+  {
+   "name": "불국사(경주)",
+   "why": "일주문·주차장 좌표나 해발을 이번에도 못 찾음. 빈칸 유지."
+  },
+  {
+   "name": "석굴암(경주)",
+   "why": "마지막 계단 수를 적은 자료 없음. 빈칸 유지."
+  },
+  {
+   "name": "골굴사(경주)",
+   "why": "난간과 밧줄을 잡는 가파른 바위 계단(뉴시스). 부모님께 권하기 어려움."
+  },
+  {
+   "name": "산방굴사(제주)",
+   "why": "가파른 계단 20~30분. 계단 수 못 찾음. 해발 150m라 낮은 곳도 아님."
+  },
+  {
+   "name": "황우지해안(제주)",
+   "why": "낙석 위험으로 내려가는 계단 출입 통제(2026-06 기사)."
+  },
+  {
+   "name": "만장굴·천제연·수월봉(제주)",
+   "why": "계단 수나 오르는 높이를 적은 자료를 못 찾음."
+  },
+  {
+   "name": "청일조계지 경계계단(인천)",
+   "why": "시·신문·위키 자료 어디에도 전체 계단 수나 높이가 없음."
+  },
+  {
+   "name": "월미전망대(인천)",
+   "why": "전망대까지 오르는 높이를 적은 자료를 못 찾음."
+  },
+  {
+   "name": "불로동 고분군(대구)",
+   "why": "주차장 좌표가 없어 오르는 높이를 정할 수 없음."
+  },
+  {
+   "name": "대전의 낮은 언덕",
+   "why": "2~9층으로 근거가 있는 곳을 못 찾음."
+  },
+  {
+   "name": "인천의 낮은 언덕",
+   "why": "2~9층으로 근거가 있는 곳을 못 찾음."
+  }
+ ]
+}
