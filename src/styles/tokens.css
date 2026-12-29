@@ -1,0 +1,41 @@
+/*
+ * 색, 모서리, 여백, 글꼴의 기준값.
+ * - 바탕은 따뜻한 흰색과 먹색이고, 색은 판정에만 쓴다: 초록은 갈 만함, 주황은 쉬엄쉬엄, 빨강은 힘듦.
+ * - 어르신과 함께 보는 화면이라 휴대폰에서 읽는 글은 13px 이상, 누르는 것은 40px 이상으로 둔다.
+ */
+:root {
+  --canvas: #fbfbf9;
+  --surface: #ffffff;
+  --surface-subtle: #f2f1ec;
+  --ink: #16181a;
+  --ink-2: #4a4d52;
+  --ink-3: #63676d;
+  --hairline: #e6e4dd;
+  --hairline-strong: #d5d2c8;
+
+  --safe: #1b6b4a;
+  --safe-soft: #edf6f1;
+  --safe-tint: var(--safe-soft);
+  --caution: #b25e12;
+  --caution-soft: #fcf4e8;
+  --danger: #c83e2b;
+  --danger-soft: #fceeed;
+
+  --overlay-badge: rgba(22, 24, 26, 0.74);
+  --shadow-float: 0 12px 32px rgba(22, 24, 26, 0.08);
+  --shadow-drawer: -12px 0 40px rgba(22, 24, 26, 0.14);
+
+  /* 누르는 것과 사진은 8px, 여러 개 중 하나를 고르는 칩만 둥글게 */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* 휴대폰 화면의 왼쪽·오른쪽 끝선. 모든 화면이 같은 줄에서 시작한다. */
+  --edge: 20px;
+  /* 자주 누르는 버튼의 높이 */
+  --touch: 44px;
+
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;
+}

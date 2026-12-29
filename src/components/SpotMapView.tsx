@@ -1,6 +1,7 @@
 import { shortCategory } from '../utils/genrankLabel';
 import { photoUrl } from './FirstPicks';
 import { FacilityTags } from './FacilityTags';
+import { StatusNotice } from './StatusNotice';
 import { PlacePhoto, PlaceSource, PlaceText } from './PlaceMediaView';
 import { loadPlaceMedia, mediaKey, type PlaceMedia } from '../utils/placeMedia';
 import { PhotoCreditLine } from './PhotoCreditLine';
@@ -784,6 +785,8 @@ export function SpotMapView({
   const focusedAtRef = useRef<number>(0);
 
   const [tilesReady, setTilesReady] = useState<boolean>(false);
+  /** 도로 지도를 주는 서버가 모두 막혔을 때 true. 그동안은 시·군·구 경계만 보인다. */
+  const [tilesFailed, setTilesFailed] = useState<boolean>(false);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [selectedBfPlace, setSelectedBfPlace] = useState<BfPlace | null>(null);
@@ -1014,15 +1017,20 @@ export function SpotMapView({
     return flatsNear(selectedBfPlace, 1)[0] ?? null;
   }, [selectedBfPlace, bfElevations, flatsNear, mode, limit]);
 
-  const [placeMedia, setPlaceMedia] = useState<Record<string, PlaceMedia>>({});
+  /** 사진과 설명 자료. 아직 받는 중이면 null, 못 받았으면 'failed'. */
+  const [mediaTable, setMediaTable] = useState<Record<string, PlaceMedia> | 'failed' | null>(null);
+  const [mediaTry, setMediaTry] = useState(0);
   useEffect(() => {
     let alive = true;
-    loadPlaceMedia().then((table) => alive && setPlaceMedia(table)).catch(() => undefined);
+    setMediaTable(null);
+    loadPlaceMedia()
+      .then((table) => alive && setMediaTable(table))
+      .catch(() => alive && setMediaTable('failed'));
     return () => {
       alive = false;
     };
-  }, []);
-  const selectedMedia = selectedBfPlace ? placeMedia[mediaKey(selectedBfPlace)] : undefined;
+  }, [mediaTry]);
+  const selectedMedia = selectedBfPlace && mediaTable && mediaTable !== 'failed' ? mediaTable[mediaKey(selectedBfPlace)] : undefined;
 
   const nearestFlatForLive = useMemo(() => {
     if (!selectedLive) return null;
@@ -1103,6 +1111,7 @@ export function SpotMapView({
     let loadedCount = 0;
     let errorCount = 0;
     let revealed = false;
+    let gaveUp = false;
     const tileLayer = L.tileLayer(provider.url, {
       subdomains: provider.subdomains,
       maxZoom: provider.maxZoom,
@@ -1128,12 +1137,15 @@ export function SpotMapView({
     });
 
     const useNext = () => {
-      if (loadedCount >= 2 || providerIdxRef.current !== idx || mapRef.current !== map) return;
+      if (gaveUp || loadedCount >= 2 || providerIdxRef.current !== idx || mapRef.current !== map) return;
+      gaveUp = true;
       map.removeLayer(tileLayer);
       setTilesReady(false);
       if (idx + 1 < TILE_PROVIDERS.length) {
         providerIdxRef.current = idx + 1;
         attachTileLayer(map, idx + 1);
+      } else {
+        setTilesFailed(true);
       }
     };
     tileLayer.on('tileerror', (event: L.TileErrorEvent) => {
@@ -1152,7 +1164,7 @@ export function SpotMapView({
       }, 2000 * (tries + 1));
     });
     // 답이 없는 서버는 오류도 내지 않으므로, 오래 기다리게 하지 않고 다음 서버로 넘어간다.
-    if (idx + 1 < TILE_PROVIDERS.length) window.setTimeout(useNext, 6000);
+    window.setTimeout(useNext, idx + 1 < TILE_PROVIDERS.length ? 6000 : 15000);
 
     tileLayer.addTo(map);
   }, []);
@@ -1634,7 +1646,7 @@ export function SpotMapView({
             <input
               type="search"
               className="map-search-input"
-              placeholder={region === '전체' ? '장소·지역 검색 (남산, 화담숲…)' : `${home ? `${home.name} 근처` : region} 장소 검색…`}
+              placeholder={region === '전체' ? '장소 검색 (남산, 화담숲)' : `${home ? `${home.name} 근처` : region} 검색`}
               value={query}
               onFocus={() => setSearchOpen(true)}
               onClick={() => setSearchOpen(true)}
@@ -1655,6 +1667,9 @@ export function SpotMapView({
               </button>
             )}
 
+            {nothingFound && liveLoading && (
+              <div className="map-search-popover map-lookup" role="status"><p>전국 지도에서 찾고 있어요. 몇 초 걸려요.</p></div>
+            )}
             {nothingFound && !liveLoading && liveResults.length === 0 && (
               <div className="map-search-popover map-lookup" role="status">
                 <p>
@@ -1764,6 +1779,21 @@ export function SpotMapView({
       {/* 공공 자료에 출입구가 적힌 곳이 다른 지역은 절반쯤인데 전라는 열에 하나도 안 된다. */}
       {region === '전라' && <p className="map-region-note">전라도는 입구 정보가 적힌 곳이 적어요. 편한 곳이 더 있을 수 있어요.</p>}
 
+      {tilesFailed && (
+        <StatusNotice
+          kind="failed"
+          place="strip"
+          title="도로 지도를 못 받아 경계만 보여요"
+          onRetry={() => {
+            const map = mapRef.current;
+            if (!map) return;
+            setTilesFailed(false);
+            providerIdxRef.current = 0;
+            attachTileLayer(map, 0);
+          }}
+        />
+      )}
+
       <div className="map-split-layout">
         {mobileSheetOpen && (
           <div
@@ -1823,7 +1853,7 @@ export function SpotMapView({
               ))
             ) : visibleSidebarEntries.length === 0 ? (
               <li className="map-list-empty">
-                현재 지도 화면에 조건에 맞는 장소가 없어요. 지도를 축소하거나 이동해 보세요.
+                <StatusNotice kind="empty" title="이 화면에는 맞는 곳이 없어요">지도를 옮기거나 축소해 보세요.</StatusNotice>
               </li>
             ) : (
               visibleSidebarEntries.map((entry) => {
@@ -2085,7 +2115,12 @@ export function SpotMapView({
           {!selectedItem && selectedBfPlace && (
             <div key={selectedBfPlace.id} className="map-preview-card map-place-card" role="region" aria-label={`${selectedBfPlace.name} 설명`}>
               <div className="map-place-scroll">
-                <PlacePhoto place={selectedBfPlace} media={selectedMedia} />
+                <PlacePhoto
+                  place={selectedBfPlace}
+                  media={selectedMedia}
+                  state={mediaTable === null ? 'loading' : mediaTable === 'failed' ? 'failed' : 'ready'}
+                  onRetry={() => setMediaTry((n) => n + 1)}
+                />
                 <div className="map-place-body">
                   <strong className="map-place-name">{selectedBfPlace.name}</strong>
                   <p className={`map-place-floor ${selectedBfGrade} num`}>{selectedBfBadge}</p>

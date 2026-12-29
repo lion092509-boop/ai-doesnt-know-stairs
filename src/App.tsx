@@ -15,6 +15,7 @@ import { SpotDetailModal } from './components/SpotDetailModal';
 import { EvidenceSection } from './components/EvidenceSection';
 import { shortCategory } from './utils/genrankLabel';
 import { useSessionState } from './utils/sessionState';
+import { useOffline } from './utils/useOffline';
 import { PasteCheckerView } from './components/PasteCheckerModal';
 import { MiniTerrainSvg } from './components/MiniTerrainSvg';
 import { type ExploreFilter, SpotMapView } from './components/SpotMapView';
@@ -238,9 +239,15 @@ export default function App() {
   // Lazy-load nationwide barrier-free places on mount so map & search reflect them immediately
   const [placesStatus, setPlacesStatus] = useState<'loading' | 'slow' | 'ready' | 'failed'>('loading');
   const [placesTry, setPlacesTry] = useState(0);
+  const retryPlaces = () => setPlacesTry((n) => n + 1);
+  const offline = useOffline();
+  /** 추천한 곳을 눌렀는데 장소 자료가 늦거나 안 올 때의 안내. */
+  const [waiting, setWaiting] = useState<'slow' | 'failed' | null>(null);
+  const waitingFor = useRef<() => void>(() => {});
   useEffect(() => {
     let alive = true;
-    setPlacesStatus('loading');
+    // 다시 받기를 눌렀으면 바로 받는 중이라고 알린다.
+    setPlacesStatus(placesTry > 0 ? 'slow' : 'loading');
     const slow = window.setTimeout(() => alive && setPlacesStatus('slow'), 3000);
     loadBfPlaces()
       .then((list) => {
@@ -255,6 +262,24 @@ export default function App() {
       window.clearTimeout(slow);
     };
   }, [placesTry]);
+
+  /** 전국 장소를 기다려 다음 일을 한다. 늦으면 받는 중, 못 받으면 실패를 누른 버튼 위에 띄운다. */
+  const withPlaces = async (next: (places: BfPlace[]) => void) => {
+    waitingFor.current = () => withPlaces(next);
+    const slow = window.setTimeout(() => setWaiting('slow'), 400);
+    try {
+      const places = await loadBfPlaces();
+      setWaiting(null);
+      setBfList(places);
+      setPlacesStatus('ready');
+      // 기다리는 사이 다른 화면으로 갔으면 끌고 가지 않는다.
+      if (lastScreen.current?.tab === 'first') next(places);
+    } catch {
+      setWaiting('failed');
+    } finally {
+      window.clearTimeout(slow);
+    }
+  };
 
   useEffect(() => {
     document.body.classList.toggle('large-text', largeText);
@@ -738,12 +763,25 @@ export default function App() {
       </div>
 
       <main className={`page-container ${isMapView ? 'page-container--map' : activeTab === 'first' ? 'page-container--first' : ''}`}>
-        {placesStatus === 'slow' && (
+        {offline && (
+          <StatusNotice kind="failed" title="인터넷이 끊겼어요">
+            이미 받은 장소와 코스는 그대로 볼 수 있어요. 연결되면 이 안내는 사라져요.
+          </StatusNotice>
+        )}
+        {placesStatus === 'slow' && waiting === null && (
           <StatusNotice kind="loading" title="전국 장소를 받는 중이에요">인터넷이 느리면 조금 걸려요.</StatusNotice>
         )}
-        {placesStatus === 'failed' && (
-          <StatusNotice kind="failed" title="전국 장소를 받지 못했어요" onRetry={() => setPlacesTry((n) => n + 1)}>
+        {placesStatus === 'failed' && !offline && waiting === null && (
+          <StatusNotice kind="failed" title="전국 장소를 받지 못했어요" onRetry={retryPlaces}>
             인터넷 연결을 확인해 주세요. 대표 명소는 그대로 볼 수 있어요.
+          </StatusNotice>
+        )}
+        {activeTab === 'first' && waiting === 'slow' && (
+          <StatusNotice kind="loading" place="floating" title="전국 장소를 받는 중이에요">다 받으면 바로 이어져요.</StatusNotice>
+        )}
+        {activeTab === 'first' && waiting === 'failed' && (
+          <StatusNotice kind="failed" place="floating" title="전국 장소를 받지 못했어요" onRetry={() => waitingFor.current()}>
+            인터넷 연결을 확인하고 다시 눌러 주세요.
           </StatusNotice>
         )}
         {activeTab === 'first' ? (
@@ -759,24 +797,21 @@ export default function App() {
               setPickStart(0);
             }}
             onMorePicks={pool.length > PICK_COUNT + 1 ? () => setPickStart((n) => nextPage(pool, n)) : undefined}
-            onOpenPick={async (pick) => {
+            onOpenPick={(pick) => {
               if (pick.spot) {
                 openSpot(pick.spot);
                 return;
               }
-              if (pick.visit.kind === 'swap') {
+              withPlaces((places) => {
                 // 힘든 곳은 지도에서 빠져 있어 검색으로 열어야 높이와 대신 갈 곳이 나온다.
-                setQuery(pick.label);
-              } else {
-                const place = (await loadBfPlaces().catch(() => [])).find((p) => isPicked(p, pick));
-                setFocusedBfPlace(place ?? null);
-              }
-              setActiveTab('rank');
-              setViewMode('map');
-              window.scrollTo(0, 0);
+                if (pick.visit.kind === 'swap') setQuery(pick.label);
+                else setFocusedBfPlace(places.find((p) => isPicked(p, pick)) ?? null);
+                setActiveTab('rank');
+                setViewMode('map');
+                window.scrollTo(0, 0);
+              });
             }}
-            onMakeCourse={async () => {
-              const bfPlaces = await loadBfPlaces().catch(() => []);
+            onMakeCourse={() => withPlaces((bfPlaces) => {
               const toCourse = (pick: FirstPick): CoursePlace | null => {
                 if (pick.spot) return spotToCoursePlace(pick.spot);
                 const place = bfPlaces.find((p) => isPicked(p, pick));
@@ -797,7 +832,7 @@ export default function App() {
               setKeepOriginalUids(NOTHING_KEPT);
               setActiveTab('paste');
               setCourseJump((n) => n + 1);
-            }}
+            })}
             onOpenMap={() => {
               setRegion(PICK_AREAS[area].region);
               setMapArea(area);
@@ -1029,12 +1064,9 @@ export default function App() {
               ) : filteredSpots.length === 0 && scopedBfPlaces.length === 0 ? (
                 <div className="live-lookup-section" aria-label="실시간 지형·경사 판정 결과">
                   {liveLoading ? (
-                    <div className="empty-box">
-                      <p className="empty-title">“{query.trim()}” 지형 고도와 경사를 측정하고 있어요</p>
-                      <p className="empty-desc">
-                        주변 고도차와 공공 무장애 등록 여부를 확인해 부모님 동행 적합도를 판정합니다.
-                      </p>
-                    </div>
+                    <StatusNotice kind="loading" place="page" title={`“${query.trim()}” 높이를 재고 있어요`}>
+                      주변 땅 높이와 공공 무장애 자료를 확인해요. 몇 초 걸려요.
+                    </StatusNotice>
                   ) : liveResults.length > 0 ? (
                     <div className="unified-list-wrap">
                       <div className="gallery-meta-row">
@@ -1107,46 +1139,43 @@ export default function App() {
                       </ol>
                     </div>
                   ) : (
-                    <div className="empty-box">
-                      <p className="empty-title">
-                        {liveFailed
+                    <StatusNotice
+                      kind={liveFailed ? 'failed' : 'empty'}
+                      place="page"
+                      title={
+                        liveFailed
                           ? '지도 검색에 연결하지 못했어요'
                           : liveDone
                             ? `“${query.trim()}” 위치를 찾지 못했어요`
-                            : `“${query.trim()}”은 목록에 없어요`}
-                      </p>
-                      <p className="empty-desc">
-                        {liveFailed
-                          ? '인터넷 연결을 확인하고 다시 눌러 주세요.'
-                          : liveDone
-                            ? '동피랑 벽화마을, 도봉산처럼 정확한 이름으로 다시 검색해 보세요.'
-                            : '전국 지도에서 찾아볼까요? 엔터를 눌러도 됩니다.'}
-                      </p>
-                      <div className="empty-actions">
-                        {!liveDone && query.trim().length >= 2 && (
-                          <button type="button" className="btn-primary" onClick={triggerManualLiveLookup}>
-                            {liveFailed ? '다시 찾기' : '전국 지도에서 찾기'}
+                            : query.trim()
+                              ? `“${query.trim()}”은 목록에 없어요`
+                              : '조건에 맞는 곳이 없어요'
+                      }
+                      actions={
+                        <>
+                          {!liveDone && query.trim().length >= 2 && (
+                            <button type="button" onClick={triggerManualLiveLookup}>{liveFailed ? '다시 찾기' : '전국 지도에서 찾기'}</button>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setQuery('');
+                              setRegion('전체');
+                            }}
+                          >
+                            전체 명소 보기
                           </button>
-                        )}
-                        <button
-                          type="button"
-                          className="btn-primary"
-                          onClick={() => {
-                            setQuery('');
-                            setRegion('전체');
-                          }}
-                        >
-                          전체 명소 보기
-                        </button>
-                        <button
-                          type="button"
-                          className="btn-secondary"
-                          onClick={() => setActiveTab('paste')}
-                        >
-                          코스 만들기
-                        </button>
-                      </div>
-                    </div>
+                        </>
+                      }
+                    >
+                      {liveFailed
+                        ? '인터넷 연결을 확인하고 다시 눌러 주세요.'
+                        : liveDone
+                          ? '동피랑 벽화마을, 도봉산처럼 정확한 이름으로 다시 검색해 보세요.'
+                          : placesStatus !== 'ready'
+                            ? '전국 장소를 아직 못 받아 대표 명소에서만 찾았어요.'
+                            : query.trim() && '전국 지도에서 찾아 높이를 재 드릴게요.'}
+                    </StatusNotice>
                   )}
                 </div>
               ) : (
@@ -1176,6 +1205,25 @@ export default function App() {
                         {warningCard}
                         {leftOutBar}
 
+                        {unifiedListItems.length === 0 && !searchWarning && (
+                          <StatusNotice
+                            kind="empty"
+                            title={listFilter === 'safe' ? '여기에는 편한 곳이 없어요' : '이 층수로 갈 만한 곳이 없어요'}
+                            actions={
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  if (listFilter === 'safe') setListFilter('all');
+                                  else setRegion('전체');
+                                }}
+                              >
+                                {listFilter === 'safe' ? '쉬엄쉬엄 갈 곳까지 보기' : '전국에서 보기'}
+                              </button>
+                            }
+                          >
+                            위에서 층수를 올리면 더 나올 수 있어요.
+                          </StatusNotice>
+                        )}
                         <ol className="unified-place-grid">
                           {visibleUnifiedItems.map((entry) => {
                             if (entry.kind === 'core') {

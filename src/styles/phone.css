@@ -1,0 +1,178 @@
+/*
+ * 휴대폰 화면(폭 760px 이하)의 순서, 여백, 글자 크기.
+ * 앞의 styles.css보다 나중에 읽혀 휴대폰에서만 덮어쓴다.
+ */
+
+/* ---------- 모든 화면에 같은 규칙 ---------- */
+
+/* 고른 칩과 가장 중요한 버튼은 늘 초록이다. */
+.map-toolbar-chip.active,
+.map-popover-chip.active,
+.list-filter-chip.active,
+.segment-btn.active,
+.map-region-pill { background: var(--safe); border-color: var(--safe); color: #fff; }
+.underline-tab.active::after { background: var(--safe); }
+.btn-primary { border-radius: var(--radius-md); background: var(--safe); }
+.btn-secondary { border-radius: var(--radius-md); }
+.place-ai-badge { border-radius: var(--radius-sm); background: var(--surface-subtle); color: var(--ink-2); }
+
+/* 사진과 버튼의 모서리를 맞춘다. */
+.ai-pick-photo img, .ai-pick-photo svg.ai-pick-drawn,
+.first-pick-photo, .first-picks-more, .first-picks-go button,
+.op-btn-forest, .op-btn-outline, .op-stop-photo, .op-stop-photo img, .op-sheet,
+.cp-run-btn, .cp-paste-toggle, .cp-search-input, .cp-preset-btn, .cp-mode-bar, .cp-mode-btn,
+.hard-warning, .map-search-box, .map-mode-select, .search-input { border-radius: var(--radius-md); }
+/* 시각, 이동, 고른 장소처럼 작은 표시 */
+.op-time-stamp, .op-leg-badge, .op-cover-tag, .op-alt-swap-row button, .cp-picked-item, .cp-preset-tab { border-radius: var(--radius-sm); }
+/* 지도 라이브러리의 기본 글꼴 대신 앱과 같은 글꼴을 쓴다. */
+.leaflet-host.leaflet-container { font-family: var(--font-sans); }
+.first-pick-photo { overflow: hidden; }
+.first-pick-instead { border-radius: 0 0 var(--radius-md) 0; }
+.first-pick-rank { border-radius: 0 var(--radius-md) 0 0; }
+.op-sheet { overflow: hidden; }
+.map-place-photo.is-empty button { min-height: var(--touch); padding: 0 16px; border: 0; border-radius: var(--radius-md); background: var(--safe); color: #fff; font: inherit; font-weight: 700; }
+.map-list-empty .status-notice { padding: 16px 0; }
+
+/* 첫 질문 화면 아래에 다음 제목이 보이게 해, 내려 볼 것이 있음을 알린다. */
+.week-ranks-down { display: none; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+
+  /* 모든 화면의 왼쪽 끝선을 --edge 하나로 맞춘다. */
+  .topbar-inner, .topbar--map .topbar-inner { padding-left: var(--edge); padding-right: var(--edge); }
+  .limit-bar-in { padding: 0 calc(var(--edge) - 5px) 0 var(--edge); }
+  .page-container:not(.page-container--map):not(.page-container--first) { padding: 0 var(--edge) 40px; }
+  .map-unified-bar { padding: 8px var(--edge); }
+  .site-footer { padding: 20px var(--edge) 32px; }
+  .page-container--first .evidence-drawer { margin: 24px var(--edge) 0; }
+  .evidence-drawer { margin-top: 32px; }
+  .status-notice.failed > svg { display: none; }
+  .status-notice.failed.page > svg { display: block; }
+  .evidence-drawer-summary { padding: 18px 0; }
+
+  .nav-link { font-size: 16px; }
+  .primary-nav { height: var(--touch); gap: 22px; }
+  .text-toggle { height: 40px; font-size: 15px; }
+  .topbar-inner, .topbar--map .topbar-inner { row-gap: 0; padding-top: 4px; }
+
+  /* ---------- 층수 질문 ---------- */
+  .floor-ask { min-height: calc(100vh - 56px); min-height: calc(100svh - 56px); padding: 20px var(--edge) 12px; }
+  .floor-ask-in { gap: 10px; margin: auto; }
+  .floor-ask .floor-ask-go { border-radius: var(--radius-md); }
+  .floor-ask-more { padding-top: 0; }
+  .floor-ask-more .week-ranks:first-child { margin-top: 0; }
+  .floor-ask-more .week-ranks:first-child h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    font-size: clamp(16px, 4.7vw, 19px);
+    white-space: nowrap;
+  }
+  .floor-ask-more .week-ranks-when { margin-top: 0; }
+  .first-html-floors a { border-radius: var(--radius-md); }
+  .floor-ask-more .week-ranks-down { display: block; flex: none; width: 24px; height: 24px; fill: none; stroke: var(--safe); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ---------- 갈 만한 4곳 ---------- */
+  .ai-picks { padding: 14px 0; }
+  .ai-picks button { letter-spacing: -0.04em; }
+  .first-picks-ours { margin-top: 18px; }
+  .first-picks--ai .first-picks-list { gap: 18px 14px; }
+  .first-pick-source { display: inline-flex; align-items: center; min-height: 32px; padding: 0; }
+
+  /* ---------- 지도: 위의 줄이 늘어도 지도가 남은 높이를 채운다 ---------- */
+  .topbar--map .topbar-inner { height: 88px; }
+  /* 140px은 위의 이름 줄과 층수 줄. 안내가 떠 있으면 그만큼 지도를 줄여 아래 버튼이 화면에 남게 한다. */
+  .page-container--map > section { min-height: calc(100vh - 140px); min-height: calc(100dvh - 140px); display: flex; flex-direction: column; }
+  .page-container--map:has(> .status-notice) > section { min-height: calc(100dvh - 252px); }
+  .map-stage-fullscreen { flex: 1 0 auto; display: flex; flex-direction: column; }
+  .map-stage-fullscreen .map-split-layout { flex: 1 0 auto; height: auto; min-height: 380px; }
+  .map-search-box, .map-mode-select { height: var(--touch); font-size: 15px; }
+  .map-search-input { font-size: 16px; }
+  .map-mode-select { max-width: 146px; font-family: inherit; font-size: 14px; }
+  .map-stage-fullscreen .map-toolbar-chip { height: 36px; padding: 0 12px; font-size: 14px; }
+  .map-climb-legend { padding-left: 0; font-size: 13px; }
+  .map-mobile-sheet-trigger { height: 48px; padding: 0 20px; border: 0; border-radius: var(--radius-md); background: #fff; color: var(--ink); font-size: 16px; font-weight: 700; }
+  .map-sheet-close-btn { width: var(--touch); height: var(--touch); }
+  .map-list-name { font-size: 18px; }
+  .map-list-meta, .map-list-floor { font-size: 15px; }
+  .page-container--map .live-lookup-section { padding: 0 var(--edge) 24px; }
+
+  /* ---------- 장소 목록: 첫 장소가 첫 화면 안에 들어오게 줄인다 ---------- */
+  .page-intro { padding: 16px 0 0; }
+  .page-intro-title { margin: 0; font-size: 22px; }
+  .page-intro-sub { display: none; }
+  .control-bar { padding: 12px 0 0; margin-bottom: 14px; }
+  .control-top-row { gap: 10px; }
+  .control-left-group { width: 100%; }
+  .mode-segment { overflow: visible; }
+  .segment-btn { flex: 1; min-height: 40px; font-size: 15px; font-weight: 600; }
+  .search-input { height: 48px; font-size: 16px; }
+  .search-clear { padding: 12px; right: 2px; }
+  .control-bottom-row { margin-top: 6px; }
+  .region-tabs { flex-wrap: nowrap; gap: 20px; margin: 0 calc(var(--edge) * -1); padding: 0 var(--edge); overflow-x: auto; scrollbar-width: none; }
+  .region-tabs::-webkit-scrollbar { display: none; }
+  .underline-tab { flex: none; min-height: var(--touch); padding: 0; font-size: 16px; white-space: nowrap; }
+  .gallery-meta-row { margin-bottom: 10px; }
+  .gallery-heading { font-size: 19px; }
+  .gallery-count { font-size: 13px; }
+  .list-filter-chip { min-height: 40px; font-size: 15px; }
+
+  .unified-place-grid { gap: 0; margin-top: 0; }
+  .unified-list-wrap { gap: 0; }
+  .unified-list-wrap > .left-out { margin: 14px 0 0; border-bottom: 0; }
+  .left-out-toggle { padding: 9px 0; font-size: 15px; }
+  .map-list-pane .left-out-toggle { padding: 9px var(--edge); }
+  .unified-list-wrap > .hard-warning { margin: 14px 0 0; }
+  .place-card { gap: 6px; padding: 16px 0; border: 0; border-top: 1px solid var(--hairline); border-radius: 0; background: none; }
+  .place-card-name { font-size: 19px; font-weight: 700; }
+  .place-card-loc, .place-card-note { font-size: 15px; line-height: 1.5; }
+  .grade-inline { font-size: 15px; font-weight: 700; }
+  .place-ai-badge, .bf-gr-badge, .bf-flag { font-size: 13px; }
+  .place-detail-btn, .bf-map-jump-btn, .bf-alt-chip { min-height: 40px; font-size: 14px; }
+
+  /* ---------- 한 장 일정: 상자 안의 상자를 없애 글이 쓸 폭을 넓힌다 ---------- */
+  .op-sheet { margin: 0 calc(var(--edge) * -1); border: 0; border-radius: 0; }
+  .op-cover-content { padding: 16px var(--edge); }
+  .op-cover-title { font-size: 26px; }
+  .op-cover-point { font-size: 15px; text-wrap: balance; }
+  .op-plate { margin: 0; padding: 22px var(--edge) 18px; border: 0; }
+  .op-sheet { scroll-margin-top: 88px; }
+  .op-compare { margin-bottom: 0; }
+  .op-facts { margin-top: 0; font-size: 16px; }
+  .op-timeline-section { padding: 28px var(--edge) 6px; }
+  .op-stop-tip, .op-stop-foot { font-size: 15px; line-height: 1.5; }
+  .op-checklist-plate { margin: 12px var(--edge) 20px; padding: 16px; }
+  .op-checklist-items, .op-checklist-head { font-size: 15px; }
+  .op-sheet-footer { padding: 16px var(--edge) 20px; }
+  .op-leg-line { display: none; }
+  .cp-mode-criteria { font-size: 14px; }
+  .cp-search-input { font-size: 16px; }
+
+  /* ---------- 손가락으로 누르는 것은 40px 이상, 읽는 글은 13px 이상 ---------- */
+  .cp-mode-btn, .op-btn-forest, .op-btn-outline { min-height: var(--touch); font-size: 15px; }
+  .op-alt-swap-btn, .cp-picked-item, .cp-clear-btn { min-height: 40px; font-size: 14px; }
+  .cp-picked-del { min-width: 32px; min-height: 40px; }
+  .cp-picked-item { padding: 0 2px 0 10px; }
+  .op-alt-swap-btn { padding: 0 10px; }
+  .op-stop-name-btn { min-height: 32px; }
+  .brand-group, .map-stage-fullscreen .map-toolbar-chip { min-height: 40px; }
+  .map-canvas-fit-btn, .map-canvas-loc-btn { width: 40px; height: 40px; }
+  .ext-link, .evidence-drawer .ext-link, .cp-selected-row span, .cp-row-label, .cp-picked-floor, .op-slot-num, .op-stop-floor-tag, .op-gr-link, .op-alt-swap-label, .op-leg-badge,
+  .op-sheet-footer, .op-sheet-footer *, .evidence-kicker, .evidence-body .model-name, .evidence-body .zero-label,
+  .map-sidebar-sub, .map-bf-gr-tag, .map-list-more-hint, .first-pick-rank, .place-ai-badge { font-size: 13px; }
+}
+
+/* 코스 화면의 장소 이름 버튼도 손가락으로 누를 높이로 */
+@media (max-width: 760px) {
+  .op-stop-name-btn { min-height: 40px; }
+}
+@media (max-width: 760px) {
+  .cp-preset-tab span { font-size: 13px; }
+
+  /* 큰 글씨: 지도(좌표 계산이 어긋남)를 뺀 화면 전체를 한 단계 키운다 */
+  body.large-text .page-intro-title { font-size: 22px; }
+  body.large-text .first-pick-source { white-space: normal; }
+  body.large-text .page-container:not(.page-container--map) { zoom: 1.14; }
+}

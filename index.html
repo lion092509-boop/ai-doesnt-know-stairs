@@ -28,6 +28,33 @@
     </script>
   </head>
   <body>
+    <!-- 앱을 받는 데 오래 걸리거나 실패했을 때 뜨는 안내. 앱이 뜨면 src/main.tsx가 지운다. -->
+    <div id="boot-notice" class="status-notice" role="status" hidden>
+      <p>
+        <strong>층수 고르는 화면을 받고 있어요</strong>
+        <span>인터넷이 느리면 조금 걸려요. 아래 명소 높이는 지금 볼 수 있어요.</span>
+      </p>
+      <button type="button" hidden>다시 받기</button>
+    </div>
+    <script>
+      (function () {
+        var box = document.getElementById('boot-notice');
+        var timer = setTimeout(function () { box.hidden = false; }, 3000);
+        addEventListener('error', function (e) {
+          if (!e.target || e.target.tagName !== 'SCRIPT') return;
+          clearTimeout(timer);
+          box.hidden = false;
+          box.className = 'status-notice failed';
+          box.setAttribute('role', 'alert');
+          box.querySelector('strong').textContent = '층수 고르는 화면을 받지 못했어요';
+          box.querySelector('span').textContent = '인터넷 연결을 확인해 주세요. 아래 명소 높이는 그대로 볼 수 있어요.';
+          var again = box.querySelector('button');
+          again.hidden = false;
+          again.onclick = function () { location.reload(); };
+        }, true);
+      })();
+    </script>
+    <noscript><p>이 앱은 자바스크립트를 켜야 층수를 고를 수 있어요. 아래 명소 높이는 그대로 볼 수 있어요.</p></noscript>
     <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

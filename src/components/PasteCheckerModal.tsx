@@ -45,6 +45,7 @@ import {
   stopBadge,
 } from '../utils/courseEngine';
 import { downloadCourseOnePagerPng } from '../utils/onePagerCanvas';
+import { breakName } from '../utils/breakName';
 import { loadPlaceMedia, type PlaceMedia } from '../utils/placeMedia';
 import { formatWeek } from '../utils/week';
 
@@ -392,7 +393,7 @@ export const PasteCheckerView: React.FC<Props> = ({
 
   const handleRunAnalyzeNow = () => {
     if (selectedPlaces.length === 0) return;
-    triggerCourseAnalysis(`선택한 ${selectedPlaces.length}곳 계단 분석 · 원페이저 완성`, true);
+    triggerCourseAnalysis(`선택한 ${selectedPlaces.length}곳 계단 분석 · 한 장 일정 완성`, true);
   };
 
   const handleParsePastedText = (rawText: string) => {
@@ -594,7 +595,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                 placeholder={
                   selectedPlaces.length >= MAX_COURSE_STOPS
                     ? '최대 5곳까지 담을 수 있어요 · 기존 장소를 빼고 추가하세요'
-                    : '장소 검색 후 엔터 (예: 윤동주문학관, 설악산, 두물머리, 경복궁…)'
+                    : '장소 검색 (경복궁, 두물머리)'
                 }
                 aria-label="코스에 추가할 여행지 검색"
               />
@@ -611,7 +612,7 @@ export const PasteCheckerView: React.FC<Props> = ({
               {searchOpen && selectedPlaces.length < MAX_COURSE_STOPS && (
                 <div className="cp-suggest-popover" role="listbox" aria-label="검색 추천 여행지">
                   {searchSuggestions.length === 0 ? (
-                    <div className="cp-suggest-empty">일치하는 관광지를 찾지 못했어요.</div>
+                    <div className="cp-suggest-empty">{bfList.length > 0 ? '맞는 곳이 없어요. 다른 이름으로 찾아보세요.' : '전국 장소를 아직 못 받아 대표 명소에서만 찾았어요.'}</div>
                   ) : (
                     searchSuggestions.map((cand) => {
                       const bfGrade =
@@ -728,7 +729,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                   className="op-btn-forest"
                   onClick={() => handleParsePastedText(pasteDraft)}
                 >
-                  장소 추출해서 원페이저 만들기 <ArrowRight size={14} />
+                  이 일정으로 코스 만들기 <ArrowRight size={14} />
                 </button>
               </div>
             </div>
@@ -794,7 +795,7 @@ export const PasteCheckerView: React.FC<Props> = ({
             <div className="op-action-meta">
               <span className="op-ready-dot" aria-hidden="true" />
               <span>
-                <strong>원페이저 완성</strong> · 가족 단톡방 공유 또는 이미지 저장
+                <strong>한 장 일정이 됐어요</strong> 단톡방에 보내거나 저장하세요
               </span>
             </div>
             <div className="op-action-buttons">
@@ -805,7 +806,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                 disabled={downloadingPng || analysisPhase === 'running'}
               >
                 <Download size={14} strokeWidth={1.8} />
-                {downloadingPng ? '이미지 생성 중…' : '원페이저 PNG 저장'}
+                {downloadingPng ? '이미지 생성 중…' : '이미지로 저장'}
               </button>
               <button type="button" className="op-btn-outline" onClick={handleCopyKakao}>
                 {copiedKakao ? <Check size={14} strokeWidth={2} /> : <Copy size={14} strokeWidth={1.6} />}
@@ -867,7 +868,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                     const row = compareStop(stop, course.limit);
                     return (
                       <tr key={stop.original.uid} className={row.hard ? 'hard' : row.beforeNote ? 'tough' : ''}>
-                        <th scope="row">{row.name}</th>
+                        <th scope="row">{breakName(row.name)}</th>
                         <td className="num">{row.before}{row.beforeNote && <span>{row.beforeNote}</span>}</td>
                         <td>{row.after}{row.afterNote && <span>{row.afterNote}</span>}</td>
                       </tr>

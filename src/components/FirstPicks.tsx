@@ -5,6 +5,7 @@ import type { Visit } from '../utils/climb';
 import { AI_WEEK, type AiSwap, type FirstPick, PICK_AREAS, climbLeft, rankText, visitText } from '../utils/firstPicks';
 import { climbHeight } from '../utils/bfPlaces';
 import { categoryUrl, shortCategory } from '../utils/genrankLabel';
+import { breakName } from '../utils/breakName';
 import { formatWeek } from '../utils/week';
 import { placeIntro } from '../utils/placeIntro';
 import { PhotoCreditLine } from './PhotoCreditLine';
@@ -55,8 +56,7 @@ const NoPhoto: React.FC = () => (
   </svg>
 );
 
-/** 좁은 칸에서 '박물/관'으로 끊기지 않게 줄 바꿀 자리를 정해 둔다. */
-const shortName = (label: string) => label.replace(/ (본관|서울)$/, '').replace(/(?<=.{3})(자연사박물관|박물관|미술관|과학관|해수욕장)$/, '\u200b$1');
+const shortName = (label: string) => breakName(label.replace(/ (본관|서울)$/, ''));
 
 /** 받침에 맞춰 은/는을 붙인다. */
 const withTopic = (name: string) => `${name}${(name.charCodeAt(name.length - 1) - 0xac00) % 28 ? '은' : '는'}`;

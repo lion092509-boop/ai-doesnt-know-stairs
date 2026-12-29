@@ -23,7 +23,10 @@ export const WeekRanks: React.FC<Props> = ({ spots, audit }) => {
     .slice(0, SHOWN);
   return (
     <section className="week-ranks" aria-labelledby="week-ranks-title">
-      <h2 id="week-ranks-title">AI가 많이 추천한 명소, 몇 층 높이일까요?</h2>
+      <h2 id="week-ranks-title">
+        AI가 많이 추천한 명소, 몇 층 높이일까요?
+        <svg className="week-ranks-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" /></svg>
+      </h2>
       <p className="week-ranks-when num">GenRank.com {formatWeek(audit.week_start)}</p>
       <ol>
         {top.map((s) => (
@@ -40,7 +43,6 @@ export const WeekRanks: React.FC<Props> = ({ spots, audit }) => {
   );
 };
 
-/** AI 답변에 계단 이야기가 얼마나 있었는지. 분야마다 GenRank.com 원문이 있다. */
 /** 10주 동안 모은 AI 추천과, 그 답변에 계단 이야기가 있었는지. 숫자는 src/data/aiCounts.json. */
 export const StairMentions: React.FC = () => (
   <section className="week-ranks" aria-labelledby="stair-mentions-title">

@@ -95,7 +95,7 @@ export const FloorQuestion: React.FC<Props> = ({ limit, onChange, onDone, onNoSt
         <button type="button" className="floor-ask-none" onClick={onNoStairs}>계단은 아예 못 오르세요</button>
       </div>
     </main>
-    {children && <div className="floor-ask-more">{children}</div>}
+    {children && <div className="floor-ask-more" id="floor-ask-more">{children}</div>}
     </>
   );
 };

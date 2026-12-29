@@ -21,6 +21,10 @@ let pending: Promise<MediaTable> | null = null;
 
 export function loadPlaceMedia(): Promise<MediaTable> {
   pending ??= import('../data/placeMedia.json').then((mod) => (mod.default || mod) as MediaTable);
+  // 한 번 못 받았다고 계속 실패로 남지 않게, 다음에 다시 받는다.
+  pending.catch(() => {
+    pending = null;
+  });
   return pending;
 }
 

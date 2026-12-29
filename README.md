@@ -19,16 +19,55 @@ AI에게 여행지를 추천받은 뒤 출발하기 전에 씁니다. 동행을 
 
 ## 무엇을 하나
 
-1. **층수 질문**: 부모님이 쉬지 않고 오르는 층수를 먼저 묻습니다. 답은 화면 위에 남아 있고, 바꾸면 추천과 지도, 검색, 코스가 함께 바뀝니다.
+1. **층수 질문**: 부모님이 쉬지 않고 오르는 층수를 먼저 묻습니다. 답은 화면 위에 남아 있고, 바꾸면 추천과 지도, 검색, 코스가 함께 바뀝니다. 고른 층수는 휴대폰에 저장되어 다음에 열 때 그대로 있습니다.
 2. **갈 만한 4곳**: 위에는 GenRank.com에서 AI가 추천한 그 도시의 명소를, 아래에는 그중 힘든 곳만 바꾼 4곳을 보여 줍니다. 서울이면 N서울타워(65층 높이)에 X가 붙고 별마당 도서관이 대신 들어갑니다. 서울·수원·인천·강릉·대전·대구·경주·부산·제주를 고를 수 있고, 층수를 바꾸면 바뀌는 곳도 달라집니다. AI 추천이 모자라거나 바꿀 곳이 없으면 전국 무장애 자료에서 입구 턱이 없는 곳을 채웁니다. 큰 버튼으로 그 도시의 지도를 열거나 4곳을 바로 코스로 만듭니다.
 3. **계단 지도**: 전국 명소 가운데 갈 만한 곳만 보여 줍니다. 층수를 아는 힘든 명소는 "N서울타워 65층 높이"처럼 띄웁니다. 빨간색은 힘든 곳, 주황색은 쉬엄쉬엄 갈 곳이고, 층수를 바꾸면 색이 바로 바뀝니다. 나머지 힘든 곳과 사진도 설명도 없는 곳은 숨기고, 이름을 검색하면 보여 줍니다.
 4. **검색 경고**: 힘든 곳을 검색하면 아파트 몇 층 높이인지, 걸어 오르기에 힘든지, 덜 걷는 길, 같은 목적으로 대신 갈 2곳이 나옵니다.
 5. **코스 다시 짜기**: 고른 곳으로 하루 코스를 짭니다. 힘든 곳은 덜 걷는 길을 알려 주거나 35km 안의 덜 힘든 곳으로 바꿔 점심 1시간이 든 한 장짜리 일정으로 만듭니다. 이미지로 저장하거나 단톡방에 공유할 수 있습니다.
 6. **장소별 페이지**: 명소 48곳마다 주소가 따로 있습니다. 공유하면 그 장소의 사진과 층수가 미리보기에 뜹니다.
 
-| 갈 만한 4곳 | 장소 목록 | 상세 보기 | 장소별 페이지 | 모바일 지도 |
-|---|---|---|---|---|
-| ![갈 만한 4곳](./docs/screenshots/06_mobile_picks.png) | ![목록](./docs/screenshots/01_place_list.png) | ![상세](./docs/screenshots/02_place_detail.png) | ![장소별 페이지](./docs/screenshots/03_desktop_place_page.png) | ![모바일](./docs/screenshots/04_mobile_map.png) |
+| 장소 목록 | 상세 보기 | 장소별 페이지 |
+|---|---|---|
+| ![목록](./docs/screenshots/01_place_list.png) | ![상세](./docs/screenshots/02_place_detail.png) | ![장소별 페이지](./docs/screenshots/03_desktop_place_page.png) |
+
+## 휴대폰 화면 디자인
+
+폭 390px 휴대폰을 기준으로 그렸습니다. 아래는 실제 화면입니다.
+
+| 1. 층수를 묻는다 | 2. 힘든 곳만 바꾼다 | 3. 지도로 본다 | 4. 한 장 일정으로 만든다 |
+|---|---|---|---|
+| ![층수 질문](./docs/screenshots/07_phone_question.png) | ![바꾼 4곳](./docs/screenshots/06_mobile_picks.png) | ![지도](./docs/screenshots/04_mobile_map.png) | ![한 장 일정](./docs/screenshots/08_phone_course.png) |
+
+- **정보 순서**: 한 화면에 할 일은 하나입니다. 층수 질문 화면 맨 아래에는 다음 제목 "AI가 많이 추천한 명소, 몇 층 높이일까요?"가 늘 보여서 내려 볼 것이 있음을 알립니다. 그다음 화면에서는 AI가 추천한 4곳을 작게, 바꾼 4곳을 크게 놓았습니다.
+- **그림**: 숫자를 적는 칸 대신 10층 계단 그림을 누르거나 끌어서 층수를 고릅니다. 고른 층에 어르신이 앉습니다.
+- **색**: 판정에만 씁니다. 초록은 갈 만한 곳, 주황은 쉬엄쉬엄 갈 곳, 빨강은 힘든 곳이고, 지도와 사진과 표에서 뜻이 같습니다. 버튼은 초록 하나입니다.
+- **여백과 모서리**: 화면 왼쪽 끝선은 모든 화면에서 20px, 사진과 버튼의 모서리는 8px입니다. 하나를 고르는 칩만 둥글게 했습니다.
+- **글꼴**: Pretendard 하나를 씁니다. 휴대폰에서 읽는 글은 13px 이상(지도 위 지명은 제외), 누르는 버튼은 높이 40px 이상입니다. "박물/관"처럼 이름이 중간에서 끊기지 않게 줄 바꿀 자리를 정했고, 위쪽 "큰 글씨"로 글자를 키울 수 있습니다.
+- **크기에 맞춤**: 360, 390, 430, 768, 1280px에서 가로로 넘치는 화면이 없는 것을 확인했습니다.
+
+기준값은 [`src/styles/tokens.css`](./src/styles/tokens.css), 휴대폰 배치는 [`src/styles/phone.css`](./src/styles/phone.css)에 있습니다.
+
+## 늦거나, 없거나, 끊겼을 때
+
+화면이 비거나 멈춘 것처럼 보이지 않게, 상황마다 무슨 일인지와 다음에 누를 것을 알립니다. 안내는 모두 [`src/components/StatusNotice.tsx`](./src/components/StatusNotice.tsx) 하나로 그리고, 모양은 [`src/styles/notice.css`](./src/styles/notice.css)에 있습니다.
+
+| 느린 응답 | 빈 결과 | 자료 요청 실패 | 앱을 못 받았을 때 |
+|---|---|---|---|
+| ![받는 중 안내](./docs/screenshots/09_notice_slow.png) | ![목록에 없는 곳 안내](./docs/screenshots/10_notice_empty.png) | ![실패 안내와 다시 받기](./docs/screenshots/11_notice_failed.png) | ![앱을 못 받은 안내](./docs/screenshots/12_notice_boot.png) |
+
+| 상황 | 화면에 뜨는 말 | 이어서 할 일 | 코드 |
+|---|---|---|---|
+| 전국 장소 자료가 3초 넘게 안 옴 | "전국 장소를 받는 중이에요" | 기다리는 동안 추천 4곳은 그대로 봄 | `src/App.tsx` (`placesStatus`) |
+| 전국 장소 자료를 못 받음 | "전국 장소를 받지 못했어요" | 다시 받기 | `src/App.tsx` (`placesStatus`) |
+| 자료가 오기 전에 코스 짜기를 누름 | "다 받으면 바로 이어져요" | 받으면 코스가 저절로 열리고, 실패하면 다시 받기 | `src/App.tsx` (`withPlaces`) |
+| 찾는 곳이 목록에 없음 | "목록에 없어요" | 전국 지도에서 찾기, 전체 명소 보기 | `src/App.tsx`, `src/components/SpotMapView.tsx` |
+| 지도 검색 API가 늦거나 실패함 | "높이를 재고 있어요", "지도 검색에 연결하지 못했어요" | 다시 찾기 | `src/App.tsx` (`liveLoading`, `liveFailed`) |
+| 도로 지도 서버가 모두 막힘 | "도로 지도를 못 받아 경계만 보여요" | 시·군·구 경계 지도로 계속 쓰거나 다시 받기 | `src/components/SpotMapView.tsx` (`tilesFailed`) |
+| 장소 사진 자료를 못 받음 | "사진을 받지 못했어요" | 다시 받기 | `src/components/PlaceMediaView.tsx` |
+| 쓰는 중에 인터넷이 끊김 | "인터넷이 끊겼어요" | 받아 둔 장소와 코스는 계속 봄 | `src/utils/useOffline.ts` |
+| 앱 파일이 늦거나 실패함 | "층수 고르는 화면을 받지 못했어요" | 첫 HTML의 명소 높이를 보거나 다시 받기 | `index.html` (`#boot-notice`) |
+
+GenRank.com API는 앱이 도는 동안 부르지 않고 `scripts/refresh-genrank.mjs`가 미리 받아 저장합니다. 요청이 많다는 응답(429)이면 기다렸다가 다섯 번까지 다시 부르고, 끝내 못 받은 순위에는 원래 측정 주를 그대로 표시합니다.
 
 ## 데이터에서 찾은 것
 
@@ -92,10 +131,10 @@ TOUR_API_KEY=... node scripts/collect-visitkorea.mjs
 | 데이터의 새 쓰임 | AI 추천 순위에 전국 무장애 편의시설과 지형 고도를 결합. AI 답변 1,224개 중 계단이나 휠체어, 유모차 이야기를 한 답변을 분야별로 셈 | `src/components/WeekRanks.tsx`, `src/utils/bfPlaces.ts`, `src/data/` |
 | 사용자와 문제 | 부모님, 휠체어·유모차 동행 두 가지로 기준을 나눔 | `src/utils/hiddenSpots.ts` |
 | 핵심 기능 | 검색 경고, 대신 갈 곳, 코스 재설계 | `src/utils/courseEngine.ts`, `src/components/PasteCheckerModal.tsx`, `src/components/HardPlaceNotices.tsx` |
-| 디자인과 만듦새 | 폰(390px) 먼저 설계: 계단 그림에서 층수를 고르고, 2x2 사진과 큰 버튼 2개로 이어짐. 색은 초록(갈 만함), 주황(쉬엄쉬엄), 빨강(힘듦) 셋, 큰 글씨 모드 | `src/components/FloorQuestion.tsx`, `src/components/FirstPicks.tsx`, `src/styles.css` |
+| 디자인과 만듦새 | 폰(390px) 먼저 설계: 계단 그림에서 층수를 고르고, 2x2 사진과 큰 버튼 2개로 이어짐. 색은 초록(갈 만함), 주황(쉬엄쉬엄), 빨강(힘듦) 셋, 큰 글씨 모드. 위 "휴대폰 화면 디자인"에 화면 사진 | `src/styles/tokens.css`, `src/styles/phone.css`, `src/components/FloorQuestion.tsx`, `src/components/FirstPicks.tsx` |
 | 검색 노출 | 내용이 담긴 첫 HTML, 페이지별 제목·설명·대표 이미지, 장소·카테고리·질문별 주소 | `src/pages/`, `scripts/prerender.mjs` |
 | GenRank.com 연결 | 순위마다 측정 주와 GenRank.com 원문 링크, 한 주 전 순위 | `src/components/WeekRanks.tsx`, `src/utils/week.ts`, `scripts/refresh-genrank.mjs` |
-| 안정성 | 키 없는 정적 빌드. 자료가 늦으면 받는 중, 못 받으면 실패 안내와 다시 받기, 검색 결과가 없으면 없다고 안내. 지도 서버가 막히면 예비 서버로 넘어감 | `src/components/StatusNotice.tsx`, `src/components/SpotMapView.tsx`, `.github/workflows/` |
+| 안정성 | 키 없는 정적 빌드. 자료가 늦으면 받는 중, 못 받으면 실패 안내와 다시 받기, 검색 결과가 없으면 없다고 안내. 지도 서버가 막히면 예비 서버로 넘어가고, 그것도 막히면 알림. 위 "늦거나, 없거나, 끊겼을 때"에 상황별 표 | `src/components/StatusNotice.tsx`, `src/App.tsx`, `index.html`, `src/components/SpotMapView.tsx`, `.github/workflows/` |
 | 확산 2개 항목 | 장소별 공유 주소와 미리보기 이미지 | `src/pages/renderSite.tsx`, `public/og/` |
 
 ## AI 도구를 쓴 범위
