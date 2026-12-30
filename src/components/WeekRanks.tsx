@@ -7,7 +7,9 @@ import { placePath } from '../utils/placeUrl';
 import { formatWeek, rankMove } from '../utils/week';
 
 const num = (n: number) => n.toLocaleString('ko-KR');
-const SHOWN = 6;
+const SHOWN = 3;
+/** 이 층수보다 높은 곳만 보여 준다. */
+const HARD_FLOORS = 20;
 const ATTRACTIONS = 'places-travel-attractions';
 
 interface Props {
@@ -15,18 +17,16 @@ interface Props {
   audit: AuditData;
 }
 
-/** 첫 화면 아래와 첫 HTML에 똑같이 나오는 AI 추천 순위와 높이. 줄마다 GenRank.com 원문이 있다. */
+/** 첫 화면 아래와 첫 HTML에 똑같이 나온다. AI 추천 명소 중 20층이 넘는 곳을 추천 순위대로 3곳 골라 높은 순으로 보여 준다. 줄마다 GenRank.com 원문이 있다. */
 export const WeekRanks: React.FC<Props> = ({ spots, audit }) => {
   const top = spots
-    .filter((s) => s.genrank.category === ATTRACTIONS)
+    .filter((s) => s.genrank.category === ATTRACTIONS && (s.mobility.apartment_floors ?? 0) > HARD_FLOORS)
     .sort((a, b) => a.genrank.category_rank - b.genrank.category_rank)
-    .slice(0, SHOWN);
+    .slice(0, SHOWN)
+    .sort((a, b) => (b.mobility.apartment_floors ?? 0) - (a.mobility.apartment_floors ?? 0));
   return (
     <section className="week-ranks" aria-labelledby="week-ranks-title">
-      <h2 id="week-ranks-title">
-        AI가 많이 추천한 명소, 몇 층 높이일까요?
-        <svg className="week-ranks-down" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" /></svg>
-      </h2>
+      <h2 id="week-ranks-title">AI가 추천한 명소인데 이만큼 올라가요</h2>
       <p className="week-ranks-when num">GenRank.com {formatWeek(audit.week_start)}</p>
       <ol>
         {top.map((s) => (
@@ -43,25 +43,23 @@ export const WeekRanks: React.FC<Props> = ({ spots, audit }) => {
   );
 };
 
-/** 10주 동안 모은 AI 추천과, 그 답변에 계단 이야기가 있었는지. 숫자는 src/data/aiCounts.json. */
+/** 10주 동안 모은 AI 추천과, 그 답변에 계단 이야기가 있었는지. 접어 두고, 누르면 펼친다. 숫자는 src/data/aiCounts.json. */
 export const StairMentions: React.FC = () => (
-  <section className="week-ranks" aria-labelledby="stair-mentions-title">
-    <h2 id="stair-mentions-title" className="num">
-      AI가 10주 동안 여행지를 {num(AI_COUNTS.recommendations_over)}번 넘게 추천했어요
-    </h2>
+  <details className="week-ranks stair-mentions">
+    <summary>AI 답변에 계단 이야기가 있었을까요?</summary>
     <p className="week-ranks-when num">
-      그런데 명소 답변 {num(AI_COUNTS.answers_read)}개 중 계단이나 휠체어, 유모차로 다니기 어떤지 말한 답변은{' '}
+      AI가 10주 동안 여행지를 {num(AI_COUNTS.recommendations_over)}번 넘게 추천했어요. 그런데 명소 답변 {num(AI_COUNTS.answers_read)}개 중 계단이나 휠체어, 유모차로 다니기 어떤지 말한 답변은{' '}
       <strong>{AI_COUNTS.answers_with_stairs_or_wheels}개</strong>뿐이에요. 등산할 산, 섬, 해변을 물은 답변은 빼고 셌어요.
     </p>
     <MentionList />
-  </section>
+  </details>
 );
 
 export const MentionList: React.FC = () => (
   <ul>
     {AI_COUNTS.categories.map((c) => (
       <li key={c.category}>
-        <a className="week-ranks-name" href={categoryUrl(c.category) ?? undefined} target="_blank" rel="noopener noreferrer">{c.label}</a>
+        <a className="week-ranks-name" href={categoryUrl(c.label) ?? undefined} target="_blank" rel="noopener noreferrer">{c.label}</a>
         <b className="num">{c.answers}개 중 {c.mentions}개</b>
       </li>
     ))}

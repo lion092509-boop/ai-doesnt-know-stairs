@@ -33,9 +33,6 @@
 .map-place-photo.is-empty button { min-height: var(--touch); padding: 0 16px; border: 0; border-radius: var(--radius-md); background: var(--safe); color: #fff; font: inherit; font-weight: 700; }
 .map-list-empty .status-notice { padding: 16px 0; }
 
-/* 첫 질문 화면 아래에 다음 제목이 보이게 해, 내려 볼 것이 있음을 알린다. */
-.week-ranks-down { display: none; }
-
 @media (max-width: 760px) {
   body { font-size: 16px; }
 
@@ -57,22 +54,10 @@
   .topbar-inner, .topbar--map .topbar-inner { row-gap: 0; padding-top: 4px; }
 
   /* ---------- 층수 질문 ---------- */
-  .floor-ask { min-height: calc(100vh - 56px); min-height: calc(100svh - 56px); padding: 20px var(--edge) 12px; }
+  .floor-ask { padding: 20px var(--edge) 12px; }
   .floor-ask-in { gap: 10px; margin: auto; }
   .floor-ask .floor-ask-go { border-radius: var(--radius-md); }
-  .floor-ask-more { padding-top: 0; }
-  .floor-ask-more .week-ranks:first-child { margin-top: 0; }
-  .floor-ask-more .week-ranks:first-child h2 {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 56px;
-    font-size: clamp(16px, 4.7vw, 19px);
-    white-space: nowrap;
-  }
-  .floor-ask-more .week-ranks-when { margin-top: 0; }
   .first-html-floors a { border-radius: var(--radius-md); }
-  .floor-ask-more .week-ranks-down { display: block; flex: none; width: 24px; height: 24px; fill: none; stroke: var(--safe); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 
   /* ---------- 갈 만한 4곳 ---------- */
   .ai-picks { padding: 14px 0; }
