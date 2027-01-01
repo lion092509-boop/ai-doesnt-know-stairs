@@ -259,8 +259,8 @@ export const SpotDetailPanel: React.FC<PanelProps> = ({
       ctx.font = '700 30px Pretendard, sans-serif';
       ctx.fillText(
         spot.mobility.apartment_floors === 0
-          ? '부모님 모시고 가기 편한 완전 평지 명소예요'
-          : '부모님과 함께 가기 좋은 완만한 명소예요',
+          ? '부모님 모시고 가기 편한 평지예요'
+          : '부모님과 함께 가기 좋은 완만한 곳이에요',
         48,
         114
       );
@@ -425,7 +425,7 @@ export const SpotDetailPanel: React.FC<PanelProps> = ({
             </>
           ) : (
             <p className="unregistered-warn">
-              한국관광공사 무장애 편의 정보가 등록되지 않은 곳이에요. 계단이나 경사가 많아 부모님·휠체어와 함께라면 위에 적은 다른 곳을 권해드려요.
+              한국관광공사에 편의시설 정보가 없는 곳이에요. 계단이나 경사가 많으니 부모님이나 휠체어와 함께라면 위에 적은 다른 곳이 나아요.
             </p>
           )}
         </section>
@@ -466,7 +466,7 @@ export const SpotDetailPanel: React.FC<PanelProps> = ({
           </div>
           {spot.genrank.recommended_models && spot.genrank.recommended_models.length > 0 && (
             <div className="ext-models-note num">
-              추천 관측 AI ({spot.genrank.recommended_models.length}개):{' '}
+              추천한 AI ({spot.genrank.recommended_models.length}개):{' '}
               {spot.genrank.recommended_models.join(' · ')}
             </div>
           )}

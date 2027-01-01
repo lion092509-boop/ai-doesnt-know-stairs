@@ -19,7 +19,6 @@ import {
   RefreshCw,
   RotateCcw,
   Search,
-  Sparkles,
   X,
 } from 'lucide-react';
 import type { CompanionMode, SamplePasteText, Spot } from '../types';
@@ -77,9 +76,9 @@ const COMPANION_MODES: { id: CompanionMode; label: string }[] = [
 
 
 const ANALYSIS_STEPS = [
-  '1/3 · 계단과 경사 확인 중…',
-  '2/3 · 대신 갈 곳 찾는 중…',
-  '3/3 · 한 장으로 정리 중…',
+  '계단과 경사를 보는 중…',
+  '대신 갈 곳을 찾는 중…',
+  '한 장으로 옮기는 중…',
 ];
 
 export const PasteCheckerView: React.FC<Props> = ({
@@ -281,7 +280,7 @@ export const PasteCheckerView: React.FC<Props> = ({
     onChangeSelectedPlaces(mapped);
     setPasteNotice('');
     setSearchFeedback('');
-    triggerCourseAnalysis(`‘${presetLabel}’ ${mapped.length}곳 분석 완료`, true);
+    triggerCourseAnalysis(`‘${presetLabel}’ ${mapped.length}곳으로 코스를 짰어요`, true);
   };
 
   const handleAddPlace = (place: CoursePlace, scrollToResult = false) => {
@@ -298,7 +297,7 @@ export const PasteCheckerView: React.FC<Props> = ({
     setSearchQuery('');
     setSearchOpen(false);
     setSearchFeedback('');
-    triggerCourseAnalysis(`‘${place.name}’ 반영 완료 · 총 ${nextList.length}곳 재설계`, scrollToResult);
+    triggerCourseAnalysis(`‘${place.name}’ 넣고 ${nextList.length}곳으로 다시 짰어요`, scrollToResult);
   };
 
   const handleSubmitSearch = (scrollToResult = true) => {
@@ -320,11 +319,11 @@ export const PasteCheckerView: React.FC<Props> = ({
       (p) => p.name.toLowerCase().includes(q.toLowerCase())
     );
     if (already) {
-      setSearchFeedback(`‘${already.name}’은(는) 이미 코스에 포함되어 있어요.`);
-      triggerCourseAnalysis(`‘${already.name}’ 포함 · 총 ${selectedPlaces.length}곳 확인 완료`, scrollToResult);
+      setSearchFeedback(`‘${already.name}’은(는) 이미 코스에 담겨 있어요.`);
+      triggerCourseAnalysis(`‘${already.name}’ 포함 ${selectedPlaces.length}곳을 확인했어요`, scrollToResult);
       return;
     }
-    setSearchFeedback(`‘${q}’와 일치하는 관광지를 찾지 못했어요. 공식 명칭으로 검색해 보세요.`);
+    setSearchFeedback(`‘${q}’와 일치하는 관광지를 찾지 못했어요. 정확한 이름으로 다시 검색해 보세요.`);
   };
 
   const handleRemovePlace = (uid: string) => {
@@ -343,7 +342,7 @@ export const PasteCheckerView: React.FC<Props> = ({
     const nextList = selectedPlaces.filter((p) => p.uid !== uid);
     onChangeSelectedPlaces(nextList);
     if (nextList.length > 0 && target) {
-      triggerCourseAnalysis(`‘${target.name}’ 제외 · ${nextList.length}곳 동선 재정렬 완료`, false);
+      triggerCourseAnalysis(`‘${target.name}’ 빼고 ${nextList.length}곳으로 다시 짰어요`, false);
     } else {
       setAnalysisPhase('idle');
     }
@@ -357,7 +356,7 @@ export const PasteCheckerView: React.FC<Props> = ({
       return next;
     });
     setManualSwaps((prev) => ({ ...prev, [origUid]: replacement }));
-    triggerCourseAnalysis(`‘${replacement.name}’ 다른 곳으로 교체 완료`, false);
+    triggerCourseAnalysis(`‘${replacement.name}’ 넣고 다시 짰어요`, false);
   };
 
   const handleKeepOriginalToggle = (orig: CoursePlace, keep: boolean) => {
@@ -372,14 +371,14 @@ export const PasteCheckerView: React.FC<Props> = ({
         next.add(orig.uid);
         return next;
       });
-      triggerCourseAnalysis(`‘${orig.name}’ 원래 장소 그대로 유지 완료`, false);
+      triggerCourseAnalysis(`‘${orig.name}’ 그대로 두었어요`, false);
     } else {
       setKeepOriginalUids((prev) => {
         const next = new Set(prev);
         next.delete(orig.uid);
         return next;
       });
-      triggerCourseAnalysis(`‘${orig.name}’ 다른 곳으로 바꿈 다시 적용`, false);
+      triggerCourseAnalysis(`‘${orig.name}’ 대신 다른 곳을 다시 넣었어요`, false);
     }
   };
 
@@ -387,13 +386,13 @@ export const PasteCheckerView: React.FC<Props> = ({
     onChangeMode(nextMode);
     if (selectedPlaces.length > 0) {
       const label = COMPANION_MODES.find((m) => m.id === nextMode)?.label || '동행 조건';
-      triggerCourseAnalysis(`‘${label}’ 기준으로 ${selectedPlaces.length}곳 재분석 완료`, false);
+      triggerCourseAnalysis(`‘${label}’에 맞춰 ${selectedPlaces.length}곳을 다시 봤어요`, false);
     }
   };
 
   const handleRunAnalyzeNow = () => {
     if (selectedPlaces.length === 0) return;
-    triggerCourseAnalysis(`선택한 ${selectedPlaces.length}곳 계단 분석 · 한 장 일정 완성`, true);
+    triggerCourseAnalysis(`고른 ${selectedPlaces.length}곳으로 한 장 일정을 만들었어요`, true);
   };
 
   const handleParsePastedText = (rawText: string) => {
@@ -432,7 +431,7 @@ export const PasteCheckerView: React.FC<Props> = ({
     onChangeSelectedPlaces(merged);
     setPasteNotice(`${merged.length}곳을 불러와 덜 걷는 코스로 바로 다시 짰어요.`);
     setPasteDrawerOpen(false);
-    triggerCourseAnalysis(`붙여넣은 일정에서 ${merged.length}곳 추출 · 코스 완성`, true);
+    triggerCourseAnalysis(`붙여넣은 일정에서 ${merged.length}곳을 찾아 코스를 짰어요`, true);
   };
 
   const handlePasteFromClipboard = async () => {
@@ -443,7 +442,7 @@ export const PasteCheckerView: React.FC<Props> = ({
         handleParsePastedText(clip);
       }
     } catch {
-      setPasteNotice('브라우저에서 클립보드 읽기가 제한되어 있어요. 아래 입력창에 Ctrl+V로 붙여넣어 주세요.');
+      setPasteNotice('복사한 글을 바로 읽지 못했어요. 아래 칸에 직접 붙여넣어 주세요.');
     }
   };
 
@@ -532,7 +531,7 @@ export const PasteCheckerView: React.FC<Props> = ({
             </span>
             <div className="cp-selected-chips">
               {selectedPlaces.length === 0 ? (
-                <span className="cp-empty-hint">아래에서 가고 싶은 관광지 2~5곳을 골라보세요</span>
+                <span className="cp-empty-hint">아래에서 가고 싶은 곳을 2~5곳 골라 보세요</span>
               ) : (
                 selectedPlaces.map((pl) => (
                   <span key={pl.uid} className={`cp-picked-item ${pl.grade}`}>
@@ -680,11 +679,10 @@ export const PasteCheckerView: React.FC<Props> = ({
               {analysisPhase === 'running' ? (
                 <>
                   <Loader2 size={15} strokeWidth={2.2} className="op-spin" aria-hidden="true" />
-                  계단·무장애 DB 분석 중…
+                  계단과 경사를 보는 중…
                 </>
               ) : (
                 <>
-                  <Sparkles size={15} strokeWidth={2} aria-hidden="true" />
                   {selectedPlaces.length}곳으로 코스 만들기
                   <ArrowRight size={15} strokeWidth={2} aria-hidden="true" />
                 </>
@@ -696,10 +694,10 @@ export const PasteCheckerView: React.FC<Props> = ({
           {pasteDrawerOpen && (
             <div className="cp-paste-drawer">
               <div className="cp-paste-drawer-top">
-                <p>카톡·블로그·AI가 짜준 일정을 통째로 넣으면 장소를 자동으로 추출해 덜 걷는 코스로 다시 짜드려요.</p>
+                <p>카톡·블로그·AI가 짜준 일정을 통째로 넣으면 장소를 찾아 덜 걷는 코스로 다시 짜 드려요.</p>
                 <div className="cp-paste-quick">
                   <button type="button" className="text-action-btn" onClick={handlePasteFromClipboard}>
-                    <ClipboardPaste size={13} /> 클립보드 바로 붙여넣기
+                    <ClipboardPaste size={13} /> 복사한 일정 붙여넣기
                   </button>
                   {samples[0] && (
                     <button
@@ -710,7 +708,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                         handleParsePastedText(samples[0].text);
                       }}
                     >
-                      <Sparkles size={13} /> 실제 AI 답변 예시 불러오기
+                      AI가 답한 일정으로 해 보기
                     </button>
                   )}
                 </div>
@@ -740,7 +738,7 @@ export const PasteCheckerView: React.FC<Props> = ({
       {/* ==================== EasyTour-st Editorial One-Pager Document ==================== */}
       {!course ? (
         <div className="op-empty-sheet">
-          <p className="empty-title">여행지 2~5곳을 선택하면 한 장짜리 일정이 완성돼요</p>
+          <p className="empty-title">여행지 2~5곳을 고르면 한 장짜리 일정이 나와요</p>
           <p className="empty-desc">
             위 예시 코스를 누르거나, 가고 싶은 장소를 검색해 담아보세요. 계단·급경사가 있는 곳은 가까운 덜 힘든 곳으로 바꿔 드려요.
           </p>
@@ -761,17 +759,6 @@ export const PasteCheckerView: React.FC<Props> = ({
                       <Loader2 size={15} strokeWidth={2.2} className="op-spin" aria-hidden="true" />
                       <strong>{ANALYSIS_STEPS[analysisStep]}</strong>
                     </span>
-                    <span className="op-status-pct num">
-                      {analysisStep === 0 ? '35%' : analysisStep === 1 ? '72%' : '96%'}
-                    </span>
-                  </div>
-                  <div className="op-status-track" aria-hidden="true">
-                    <div
-                      className="op-status-fill"
-                      style={{
-                        width: analysisStep === 0 ? '35%' : analysisStep === 1 ? '72%' : '96%',
-                      }}
-                    />
                   </div>
                 </>
               ) : (
@@ -780,9 +767,9 @@ export const PasteCheckerView: React.FC<Props> = ({
                     <Check size={13} strokeWidth={2.6} />
                   </span>
                   <div className="op-status-done-text">
-                    <strong>{analysisSummary || `선택한 ${course.stops.length}곳 분석 완료`}</strong>
+                    <strong>{analysisSummary || `고른 ${course.stops.length}곳으로 코스를 짰어요`}</strong>
                     <span className="op-status-stops">
-                      반영 코스: {course.stops.map((s) => s.final.name).join(' → ')}
+                      {course.stops.map((s) => s.final.name).join(' → ')}
                     </span>
                   </div>
                 </div>
@@ -806,11 +793,11 @@ export const PasteCheckerView: React.FC<Props> = ({
                 disabled={downloadingPng || analysisPhase === 'running'}
               >
                 <Download size={14} strokeWidth={1.8} />
-                {downloadingPng ? '이미지 생성 중…' : '이미지로 저장'}
+                {downloadingPng ? '이미지 만드는 중…' : '이미지로 저장'}
               </button>
               <button type="button" className="op-btn-outline" onClick={handleCopyKakao}>
                 {copiedKakao ? <Check size={14} strokeWidth={2} /> : <Copy size={14} strokeWidth={1.6} />}
-                {copiedKakao ? '카톡 일정 복사 완료' : '카톡 일정 복사'}
+                {copiedKakao ? '복사했어요' : '카톡 일정 복사'}
               </button>
               <button type="button" className="op-btn-outline" onClick={handlePrintPdf}>
                 <Printer size={14} strokeWidth={1.6} />
@@ -884,13 +871,13 @@ export const PasteCheckerView: React.FC<Props> = ({
             </section>
 
             {/* 3. Visual Route Timeline (EasyTour steps grammar) */}
-            <section className="op-timeline-section" aria-label="추천 동선 타임라인">
+            <section className="op-timeline-section" aria-label="시간표">
               <div className="op-sec-header">
-                <h3 className="op-sec-title">추천 동선 타임라인</h3>
+                <h3 className="op-sec-title">하루 시간표</h3>
                 <span className="op-sec-meta num">
                   {course.metrics.totalDriveMin > 0
-                    ? `차량 이동 합계 약 ${course.metrics.totalDriveMin}분 · ${course.metrics.totalRoadKm}km`
-                    : `${course.metrics.stopCount}곳 맞춤 동선`}
+                    ? `차로 이동 모두 약 ${course.metrics.totalDriveMin}분 · ${course.metrics.totalRoadKm}km`
+                    : `${course.metrics.stopCount}곳을 도는 순서`}
                 </span>
               </div>
 
@@ -940,7 +927,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                           </div>
                         ) : stop.status === 'forced_kept' ? (
                           <div className="op-forced-strip num">
-                            <span>원래 장소 직접 유지 · {stop.swapReason}</span>
+                            <span>고른 곳 그대로 · {stop.swapReason}</span>
                           </div>
                         ) : stop.final.floors ? (
                           <div className="op-keep-strip num">
@@ -1014,7 +1001,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                                 onClick={() => handleKeepOriginalToggle(stop.original, false)}
                               >
                                 <RefreshCw size={11} strokeWidth={1.8} aria-hidden="true" />
-                                다른 곳으로 바꿈 다시 적용
+                                다른 곳으로 다시 바꾸기
                               </button>
                             ) : (
                               <>
@@ -1044,7 +1031,7 @@ export const PasteCheckerView: React.FC<Props> = ({
                                     onClick={() => handleKeepOriginalToggle(stop.original, true)}
                                   >
                                     <RotateCcw size={11} strokeWidth={1.9} aria-hidden="true" />
-                                    {stop.original.name} 그대로 유지
+                                    {stop.original.name} 그대로 가기
                                   </button>
                                 )}
                               </>

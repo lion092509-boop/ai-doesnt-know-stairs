@@ -61,11 +61,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 구간 평지·엘리베이터 완비, 휠체어 10대 대여",
+      "stairs_note": "모든 구간이 평지이고 엘리베이터가 있음",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "지하 1층 장애인 주차장→전시관 엘리베이터 직결, 상설전시관 휠체어 10대 무료 대여",
+      "bypass_tip": "지하 1층 장애인 주차장에서 엘리베이터로 전시관까지 바로 올라감. 상설전시관에서 휠체어 10대를 무료로 빌려줌",
       "floors_basis": "flat"
     },
     "scores": {
@@ -226,11 +226,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 층 엘리베이터·경사로·전동휠체어 대여 완비",
+      "stairs_note": "모든 층에 엘리베이터와 경사로가 있고 전동휠체어를 빌려줌",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "지하 주차장 엘리베이터 직결, 수동·전동 휠체어 7대 및 휴식 벤치 완비",
+      "bypass_tip": "지하 주차장에서 엘리베이터로 바로 올라감. 수동·전동 휠체어 7대와 쉴 벤치가 있음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -545,11 +545,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "넓은 평지 마당과 실내 전시관 엘리베이터 완비",
+      "stairs_note": "넓은 마당은 평지이고 전시관에는 엘리베이터가 있음",
       "walk_min": 25,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "신라역사관·성덕대왕신종 모두 단차 없이 이동 가능, 휠체어 무료 대여",
+      "bypass_tip": "신라역사관과 성덕대왕신종까지 턱 없이 갈 수 있음. 휠체어는 무료로 빌려줌",
       "floors_basis": "flat"
     },
     "scores": {
@@ -617,11 +617,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "출입구·산책로 단차 없는 평탄한 도심 숲길",
+      "stairs_note": "출입구와 산책로에 턱이 없는 평평한 숲길",
       "walk_min": 20,
       "terrain_tag": "평지 산책",
       "can_bypass": true,
-      "bypass_tip": "방문자센터 휠체어 무료 대여, 거울연못~사슴방사장 무장애 데크 코스 추천",
+      "bypass_tip": "방문자센터에서 휠체어를 무료로 빌려 거울연못에서 사슴방사장까지 데크길로 걷기",
       "floors_basis": "flat"
     },
     "scores": {
@@ -695,11 +695,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 구간 실내 평지·엘리베이터·넓은 관람 통로",
+      "stairs_note": "모든 구간이 실내 평지. 엘리베이터가 있고 관람 통로가 넓음",
       "walk_min": 25,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "대공원역 6번 출구 엘리베이터 연결, 손주·부모님 3대 가족 나들이 최적",
+      "bypass_tip": "대공원역 6번 출구 엘리베이터로 올라오면 됨. 부모님과 손주까지 3대가 함께 가기 좋음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -774,7 +774,7 @@
       "walk_min": 35,
       "terrain_tag": "평지",
       "can_bypass": true,
-      "bypass_tip": "흥례문 무장애 경사로 및 휠체어 대여 이용, 마사토 흙길은 비 온 뒤 피하기",
+      "bypass_tip": "흥례문 경사로로 들어가고, 휠체어는 빌릴 수 있음. 마사토 흙길은 비 온 뒤에는 피하기",
       "floors_basis": "none"
     },
     "scores": {
@@ -850,11 +850,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "실내 온실 엘리베이터·경사로 완비 사계절 평지",
+      "stairs_note": "실내 온실에 엘리베이터와 경사로가 있어 사계절 평지로 다님",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "실내 온실이라 날씨 무관하게 부모님과 평지 산책 가능, 휠체어·유모차 대여",
+      "bypass_tip": "실내 온실이라 날씨와 상관없이 평지로 걸을 수 있음. 휠체어와 유모차를 빌려줌",
       "floors_basis": "flat"
     },
     "scores": {
@@ -1012,11 +1012,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "코엑스몰 실내 단차 없는 평지, 도보 10분 알짜 동선",
+      "stairs_note": "코엑스몰 안이라 턱 없는 평지. 둘러보는 데 걸어서 10분",
       "walk_min": 10,
       "terrain_tag": "실내 평지",
       "can_bypass": true,
-      "bypass_tip": "코엑스몰 안내데스크 휠체어·유모차 대여 가능, 주변 카페·휴식 의자 풍부",
+      "bypass_tip": "휠체어와 유모차는 코엑스몰 안내데스크에서 빌리기. 가까이에 카페와 쉴 의자가 많음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -1094,7 +1094,7 @@
       "walk_min": 20,
       "terrain_tag": "진입로 오르막",
       "can_bypass": true,
-      "bypass_tip": "한강진역 도보 오르막이 가파르므로 택시·차량으로 미술관 로비 앞 바로 하차 권장",
+      "bypass_tip": "한강진역에서 걸으면 오르막이 가파르니 택시나 차로 미술관 로비 앞에서 내리기",
       "floors_basis": "none"
     },
     "scores": {
@@ -1248,7 +1248,7 @@
       "walk_min": 30,
       "terrain_tag": "평지",
       "can_bypass": true,
-      "bypass_tip": "태조로·경기전 평지 동선만 이용하고 오목대 돌계단 코스는 생략 권장",
+      "bypass_tip": "평지인 태조로와 경기전만 걷고 오목대 돌계단은 빼기",
       "floors_basis": "none"
     },
     "scores": {
@@ -1323,11 +1323,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "실내 무장애 관람로·수조 앞 휴식 벤치·수유실 완비",
+      "stairs_note": "관람로에 턱이 없고 수조 앞 벤치와 수유실이 있음",
       "walk_min": 25,
       "terrain_tag": "실내 평지",
       "can_bypass": true,
-      "bypass_tip": "지체·어르신·유모차 공식 편의 20항목 등록, 앉아서 쉬며 관람하는 수조 다수",
+      "bypass_tip": "지체장애인·어르신·유모차 편의시설 20가지가 등록돼 있음. 앉아서 볼 수 있는 수조가 많음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -1405,7 +1405,7 @@
       "walk_min": 20,
       "terrain_tag": "완만한 진입로",
       "can_bypass": true,
-      "bypass_tip": "본관 정문 좌측 무장애 경사로 진입 가능, 덕수궁 돌담길 평지 산책과 연계 추천",
+      "bypass_tip": "본관 정문 왼쪽 경사로로 들어가기. 평지인 덕수궁 돌담길과 함께 걷기 좋음",
       "floors_basis": "none"
     },
     "scores": {
@@ -1711,11 +1711,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "해변 호안 산책로~누리마루 무장애 평지·엘리베이터",
+      "stairs_note": "해변 산책로에서 누리마루까지 턱 없는 평지, 누리마루에는 엘리베이터",
       "walk_min": 20,
       "terrain_tag": "해안 평지",
       "can_bypass": true,
-      "bypass_tip": "동백섬 계단 구간 대신 해운대해변~누리마루 APEC하우스 무장애 평지 진입로·엘리베이터 이용",
+      "bypass_tip": "동백섬 계단 대신 해운대해변에서 누리마루 APEC하우스까지 평지 길과 엘리베이터로 가기",
       "floors_basis": "flat"
     },
     "scores": {
@@ -1786,11 +1786,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전시관 엘리베이터 및 야외 7080 추억의 거리 평지",
+      "stairs_note": "전시관에 엘리베이터가 있고, 야외 7080 추억의 거리는 평지",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "추억의 거리가 단차 없이 조성되어 부모님 세대 공감·도보 만족도 우수",
+      "bypass_tip": "추억의 거리는 턱이 없어 걷기 편함. 부모님 세대가 반가워할 옛 거리",
       "floors_basis": "flat"
     },
     "scores": {
@@ -1865,7 +1865,7 @@
       "walk_min": 30,
       "terrain_tag": "박석길",
       "can_bypass": true,
-      "bypass_tip": "거친 박석 중앙 대신 측면 평탄 보행로를 따라 이동, 휠체어 동행 보조 권장",
+      "bypass_tip": "가운데 거친 박석 대신 옆쪽 평평한 길로 걷기. 휠체어는 밀어 줄 사람이 함께 가기",
       "floors_basis": "none"
     },
     "scores": {
@@ -2016,11 +2016,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "잠실 실내 평지·엘리베이터·유모차 대여소 완비",
+      "stairs_note": "잠실 실내 평지. 엘리베이터와 유모차 대여소가 있음",
       "walk_min": 30,
       "terrain_tag": "실내 평지",
       "can_bypass": true,
-      "bypass_tip": "잠실역 지하 직결 및 전 층 장애인 화장실·엘리베이터 구비, 날씨 영향 없는 실내 코스",
+      "bypass_tip": "잠실역 지하에서 바로 이어짐. 모든 층에 장애인 화장실과 엘리베이터가 있고, 실내라 날씨를 타지 않음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -2090,11 +2090,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "첨성대~대릉원 전 구간 완전 평지, 도보 15분",
+      "stairs_note": "첨성대에서 대릉원까지 모두 평지, 걸어서 15분",
       "walk_min": 15,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "비단벌레 전동차 탑승 시 걷지 않고도 경주 핵심 평지 유적 일주 가능",
+      "bypass_tip": "비단벌레 전동차를 타면 걷지 않고도 경주의 주요 평지 유적을 돌아볼 수 있음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -2403,11 +2403,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 층 엘리베이터·경사로를 갖춘 제주 실내 완전 평지",
+      "stairs_note": "모든 층에 엘리베이터와 경사로가 있는 실내 평지",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "휠체어·유모차 무료 대여 및 정원까지 단차 없는 평지라 비·바람 부는 날 제주 추천",
+      "bypass_tip": "휠체어와 유모차를 무료로 빌려줌. 정원까지 턱이 없고, 비바람 부는 날 가기 좋음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -2483,11 +2483,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "바다 전망 실내 전시관 전 층 엘리베이터·평지 완비",
+      "stairs_note": "바다가 보이는 실내 전시관. 모든 층이 평지이고 엘리베이터가 있음",
       "walk_min": 25,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "휠체어·유모차 무료 대여 및 실내 수족관·바다 전망 휴게공간이 넓어 부산 추천",
+      "bypass_tip": "휠체어와 유모차를 무료로 빌려줌. 실내 수족관이 있고, 바다를 보며 쉬는 곳이 넓음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -2623,7 +2623,7 @@
       "walk_min": 30,
       "terrain_tag": "평지",
       "can_bypass": true,
-      "bypass_tip": "선착장 휠체어 승선 지원, 섬 내부 나눔열차·투어버스 탑승 시 도보 부담 최소화",
+      "bypass_tip": "선착장에서 휠체어로 배에 탈 수 있게 도와줌. 섬 안에서는 나눔열차나 투어버스를 타면 덜 걸음",
       "floors_basis": "none"
     },
     "scores": {
@@ -2778,7 +2778,7 @@
       "walk_min": 30,
       "terrain_tag": "평지",
       "can_bypass": true,
-      "bypass_tip": "주차장~마을 셔틀버스 운행, 강 건너 부용대 등산만 제외하면 전 구간 평탄한 흙길",
+      "bypass_tip": "주차장에서 마을까지 셔틀버스가 다님. 강 건너 부용대 산길만 빼면 모두 평평한 흙길",
       "floors_basis": "none"
     },
     "scores": {
@@ -2925,7 +2925,7 @@
       "walk_min": 25,
       "terrain_tag": "데크 평지",
       "can_bypass": true,
-      "bypass_tip": "용산전망대 산길은 생략하고 갈대밭 무장애 데크길과 순천만 갈대열차만 이용 추천",
+      "bypass_tip": "용산전망대 산길은 빼고 갈대밭 데크길과 순천만 갈대열차만 이용하기",
       "floors_basis": "none"
     },
     "scores": {
@@ -3070,11 +3070,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "성산일출봉 5분 거리 실내 완전 평지·대형 공연장 의자",
+      "stairs_note": "성산일출봉에서 5분 거리인 실내 평지. 대형 공연장에 의자가 있음",
       "walk_min": 25,
       "terrain_tag": "실내 평지",
       "can_bypass": true,
-      "bypass_tip": "성산일출봉 계단이 부담스러울 때 바로 옆 섭지코지에서 바다 전망과 실내 평지 관람을 함께 해결",
+      "bypass_tip": "성산일출봉 계단이 힘들 때 바로 옆 섭지코지에서 바다와 실내 전시를 평지로 보기",
       "floors_basis": "flat"
     },
     "scores": {
@@ -3225,11 +3225,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "강릉 대표 평지 역사 정원·시립박물관 경사로 완비",
+      "stairs_note": "평지로 된 강릉의 역사 정원. 시립박물관에는 경사로가 있음",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "오죽헌과 시립박물관을 평지로 함께 둘러보기 좋은 곳",
+      "bypass_tip": "오죽헌과 시립박물관을 평지로 함께 둘러보기",
       "floors_basis": "flat"
     },
     "scores": {
@@ -3303,7 +3303,7 @@
       "walk_min": 25,
       "terrain_tag": "완만한 정원길",
       "can_bypass": true,
-      "bypass_tip": "출입구 휠체어·유모차 대여 완비, 하경정원 중심 무장애 관람 동선 지도 비치",
+      "bypass_tip": "출입구에서 휠체어와 유모차를 빌릴 수 있음. 하경정원 쪽 무장애 길을 그린 지도도 있음",
       "floors_basis": "none"
     },
     "scores": {
@@ -3371,11 +3371,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "유모차·어르신도 편히 걷는 제주 대표 평지 숲길",
+      "stairs_note": "유모차나 어르신도 편히 걷는 평지 숲길",
       "walk_min": 25,
       "terrain_tag": "평지 숲길",
       "can_bypass": true,
-      "bypass_tip": "휠체어·유모차 통행 가능한 단축 평지 코스가 정비되어 그늘 아래 무릎 부담 없이 산책 가능",
+      "bypass_tip": "휠체어와 유모차가 다닐 수 있는 짧은 평지 코스로 그늘 아래 걷기",
       "floors_basis": "flat"
     },
     "scores": {
@@ -3448,11 +3448,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 층 엘리베이터·경사로를 갖춘 실내 완전 평지",
+      "stairs_note": "모든 층에 엘리베이터와 경사로가 있는 실내 평지",
       "walk_min": 20,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "해운대 센텀시티 평지 위치, 장애인 주차·엘리베이터·휠체어 대여가 모두 갖춰진 안심 코스",
+      "bypass_tip": "해운대 센텀시티 평지에 있음. 장애인 주차장과 엘리베이터가 있고 휠체어를 빌려줌",
       "floors_basis": "flat"
     },
     "scores": {
@@ -3598,11 +3598,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "넓은 평지 광장·순환열차, 휠체어·유모차 대여 완비",
+      "stairs_note": "넓은 평지 광장. 순환열차가 있고 휠체어와 유모차를 빌려줌",
       "walk_min": 25,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "태극열차(순환열차) 탑승 및 휠체어 무료 대여로 충청권 부모님·3대 가족 나들이에 좋음",
+      "bypass_tip": "태극열차(순환열차)를 타면 덜 걸음. 휠체어를 무료로 빌려줌. 부모님과 아이까지 3대가 함께 가기 좋음",
       "floors_basis": "flat"
     },
     "scores": {
@@ -3671,11 +3671,11 @@
       "grade": "safe",
       "apartment_floors": 0,
       "elevation_source": "관람 동선이 평지이거나 엘리베이터로 이어짐",
-      "stairs_note": "전 구간 평지 산책로·실내 온실 엘리베이터 완비",
+      "stairs_note": "산책로는 모두 평지이고 실내 온실에는 엘리베이터가 있음",
       "walk_min": 25,
       "terrain_tag": "완전 평지",
       "can_bypass": true,
-      "bypass_tip": "휠체어·유모차 대여 완비, 충청권에서 계단 걱정 없는 사계절 평지 수목원",
+      "bypass_tip": "휠체어와 유모차를 빌려줌. 사계절 계단 걱정 없이 걷는 평지 수목원",
       "floors_basis": "flat"
     },
     "scores": {

@@ -999,12 +999,12 @@ export default function App() {
                   />
 
                   {filteredSpots.length === 0 && scopedBfPlaces.length === 0 && liveResults.length > 0 && (
-                    <div className="live-lookup-section" aria-label="실시간 지형·경사 판정 결과" style={{ marginTop: 18 }}>
+                    <div className="live-lookup-section" aria-label="높이를 잰 결과" style={{ marginTop: 18 }}>
                       <div className="gallery-meta-row">
                         <div className="gallery-heading-group">
-                          <h2 className="gallery-heading">“{query.trim()}” 실시간 경사 판정</h2>
+                          <h2 className="gallery-heading">“{query.trim()}” 높이를 재 봤어요</h2>
                           <span className="gallery-count num">
-                            공공 무장애 미등록 · 지형 고도 기준 {liveResults.length}곳 판정
+                            무장애 정보가 없는 곳이라 땅 높이로 {liveResults.length}곳을 쟀어요
                           </span>
                         </div>
                       </div>
@@ -1018,7 +1018,7 @@ export default function App() {
                                 <div className="place-card-top">
                                   <div className="place-card-badges">
                                     <span className={`grade-inline ${lr.grade} num`}>{lr.badgeLabel}</span>
-                                    <span className="bf-flag no">공공 무장애 미등록</span>
+                                    <span className="bf-flag no">무장애 정보 없음</span>
                                   </div>
                                   <MiniTerrainSvg floors={svgFloors} grade={lr.grade} width={56} height={24} />
                                 </div>
@@ -1062,7 +1062,7 @@ export default function App() {
                   )}
                 </>
               ) : filteredSpots.length === 0 && scopedBfPlaces.length === 0 ? (
-                <div className="live-lookup-section" aria-label="실시간 지형·경사 판정 결과">
+                <div className="live-lookup-section" aria-label="높이를 잰 결과">
                   {liveLoading ? (
                     <StatusNotice kind="loading" place="page" title={`“${query.trim()}” 높이를 재고 있어요`}>
                       주변 땅 높이와 공공 무장애 자료를 확인해요. 몇 초 걸려요.
@@ -1071,9 +1071,9 @@ export default function App() {
                     <div className="unified-list-wrap">
                       <div className="gallery-meta-row">
                         <div className="gallery-heading-group">
-                          <h2 className="gallery-heading">“{query.trim()}” 실시간 경사 판정</h2>
+                          <h2 className="gallery-heading">“{query.trim()}” 높이를 재 봤어요</h2>
                           <span className="gallery-count num">
-                            공공 무장애 미등록 · 지형 고도 기준 {liveResults.length}곳 판정
+                            무장애 정보가 없는 곳이라 땅 높이로 {liveResults.length}곳을 쟀어요
                           </span>
                         </div>
                       </div>
@@ -1088,7 +1088,7 @@ export default function App() {
                                 <div className="place-card-top">
                                   <div className="place-card-badges">
                                     <span className={`grade-inline ${lr.grade} num`}>{lr.badgeLabel}</span>
-                                    <span className="bf-flag no">공공 무장애 미등록</span>
+                                    <span className="bf-flag no">무장애 정보 없음</span>
                                   </div>
                                   <MiniTerrainSvg
                                     floors={svgFloors}
@@ -1274,7 +1274,7 @@ export default function App() {
 
                                     {spotGrade === 'trap' && (
                                       <p className="place-verdict-line trap num">
-                                        {mode === 'wheelchair' ? '휠체어·유모차 진입 비추천' : '무릎 약한 부모님께 비추천'} · {floorsText(spot.mobility)}
+                                        {mode === 'wheelchair' ? '휠체어·유모차로는 힘들어요' : '무릎 약한 부모님께 힘들어요'} · {floorsText(spot.mobility)}
                                       </p>
                                     )}
 
@@ -1291,7 +1291,7 @@ export default function App() {
                                           </span>
                                         ))
                                       ) : (
-                                        <span className="bf-flag no">무장애 정보 미등록</span>
+                                        <span className="bf-flag no">무장애 정보 없음</span>
                                       )}
                                       {spot.mobility.can_bypass && spotGrade !== 'safe' && (
                                         <span className="bf-flag yes">덜 걷는 길 있음</span>
@@ -1435,13 +1435,13 @@ export default function App() {
                                 disabled={liveLoading}
                               >
                                 {liveLoading
-                                  ? `“${query.trim()}” 지형 고도를 측정하는 중…`
-                                  : `찾는 곳이 없나요? “${query.trim()}” 실시간 지형·경사 판정하기`}
+                                  ? `“${query.trim()}” 높이를 재는 중…`
+                                  : `찾는 곳이 없나요? “${query.trim()}” 높이 재 보기`}
                               </button>
                             ) : (
                               <div className="live-inline-results">
                                 <p className="live-inline-head num">
-                                  “{query.trim()}” 실시간 지형 판정 (공공 무장애 미등록)
+                                  “{query.trim()}” 땅 높이로 잰 결과 (무장애 정보 없음)
                                 </p>
                                 <ol className="unified-place-grid">
                                   {liveResults.map((lr) => {
@@ -1454,7 +1454,7 @@ export default function App() {
                                               <span className={`grade-inline ${lr.grade} num`}>
                                                 {lr.badgeLabel}
                                               </span>
-                                              <span className="bf-flag no">공공 무장애 미등록</span>
+                                              <span className="bf-flag no">무장애 정보 없음</span>
                                             </div>
                                             <MiniTerrainSvg
                                               floors={lr.elevation ? lr.elevation.estFloors : 3}
@@ -1512,12 +1512,12 @@ export default function App() {
                   </section>
 
                 {bfSearchResults.length > 0 && (
-                  <section className="bf-search-section" aria-label="전국 공공 배리어프리 DB 검색 결과">
+                  <section className="bf-search-section" aria-label="전국 무장애 검색 결과">
                     <div className="gallery-meta-row">
                       <div className="gallery-heading-group">
                         <h2 className="gallery-heading">전국 무장애 검색 결과</h2>
                         <span className="gallery-count num">
-                          “{query.trim()}” 일치 {bfSearchResults.length}곳 · 지형 고도 반영
+                          “{query.trim()}” {bfSearchResults.length}곳, 땅 높이까지 봤어요
                         </span>
                       </div>
                     </div>

@@ -317,13 +317,13 @@ function buildCautionNote(place: CoursePlace, mode: CompanionMode = 'knee'): str
     }
   }
   if (isWheelchairMode(mode) && !place.isIndoor) {
-    return '야외 평지 구간 · 바퀴 주행 노면 사전 확인';
+    return '야외 평지. 바퀴로 다닐 만한 길인지 가기 전에 확인';
   }
   if (place.spot?.mobility.can_bypass === false) return '돌계단을 피할 길이 없음';
   if (place.floors === null) return '일부 계단·오르막 확인';
   if (place.floors > 0 && place.bf && !place.bf.climb && place.floors <= 2) return `완만한 오르막 ${place.floors}층 높이, 쉬엄쉬엄 가세요`;
   if (place.floors > 0) return `오르막 약 ${place.floors}층 구간 확인`;
-  return '출입구·편의시설 사전 확인 권장';
+  return '출입구와 편의시설은 가기 전에 확인';
 }
 
 function buildSwapReason(orig: CoursePlace, mode: CompanionMode): string {
@@ -334,15 +334,15 @@ function buildSwapReason(orig: CoursePlace, mode: CompanionMode): string {
   }
   if (isWheelchairMode(mode)) {
     if (orig.floors === null && !orig.bf) return '계단·오르막이 있어 바퀴로 다니기 어려움';
-    if (orig.floors !== null && orig.floors >= 2) return `오르막 약 ${orig.floors}층 · 휠체어·유모차 주행 부담`;
-    if (orig.bf && !orig.bf.flags.entrance) return '출입구 단차 · 휠체어·유모차 진입 불가';
-    return '바퀴 이동에 편한 실내로 교체';
+    if (orig.floors !== null && orig.floors >= 2) return `오르막 약 ${orig.floors}층, 휠체어나 유모차로는 힘듦`;
+    if (orig.bf && !orig.bf.flags.entrance) return '출입구에 턱이 있어 휠체어·유모차가 못 들어감';
+    return '바퀴로 다니기 편한 실내로 바꿈';
   }
   if (orig.grade === 'caution') {
-    if (orig.floors !== null && orig.floors >= 3) return `오르막 약 ${orig.floors}층 · 무릎 피로 우려`;
-    return '일부 단차·편의시설 확인 필요';
+    if (orig.floors !== null && orig.floors >= 3) return `오르막 약 ${orig.floors}층, 무릎이 힘듦`;
+    return '턱이 있는지, 편의시설이 있는지 가기 전에 확인';
   }
-  return '평지 코스로 최적화';
+  return '평지로 바꿈';
 }
 
 /** Large enough that a view swaps for a view even when a famous museum is next door. */
@@ -515,7 +515,7 @@ function buildCompanionChecklist(mode: CompanionMode, stops: RedesignedStop[], l
     return [
       rental.length > 0
         ? rentalTip
-        : '전용 주차 구역과 엘리베이터·경사로 연결 동선을 먼저 이용해 주세요.',
+        : '장애인 주차장에 세우고 엘리베이터나 경사로로 가세요.',
       '입구 턱과 장애인 화장실은 가기 전에 전화로 한 번 더 확인하세요.',
     ];
   }
@@ -739,7 +739,7 @@ export function buildRedesignedCourse(
         final: orig,
         status: 'caution_kept' as StopStatus,
         swapped: false,
-        swapReason: '근처 대체 평지 없음 · 우회 동선 참고',
+        swapReason: '가까운 평지를 찾지 못함. 덜 걷는 길로 가기',
         cautionNote: (visit?.kind === 'rest' && restText(visit)) || buildCautionNote(orig, mode),
         distanceToSwapKm: null as number | null,
         alternateSwaps: [] as CoursePlace[],
@@ -871,7 +871,7 @@ export function buildRedesignedCourse(
           `${regionTitle} ${stops.some((s) => s.final.bf) ? '편한' : '평지'} 코스`
         : `${regionTitle} 나들이 코스`;
 
-  const eyebrow = `${regionTitle} ${stops.length}곳 ${lateNote ? '' : '당일 '}동선 · ${modeLabel}`;
+  const eyebrow = `${regionTitle} ${stops.length}곳 ${lateNote ? '' : '하루 '}코스 · ${modeLabel}`;
   const easedCount = stops.filter((s) => s.status === 'eased').length;
   const asPicked = keptCount - easedCount;
   const ease = easeLine(stops);
@@ -955,7 +955,7 @@ export function buildKakaoCourseText(course: RedesignedCourse): string {
         : s.status === 'eased'
           ? ' (덜 걷는 길로)'
           : s.status === 'forced_kept'
-          ? ' (원래 장소 유지)'
+          ? ' (고른 곳 그대로)'
           : '';
     if (s.lunchAt) lines.push(`   ${s.lunchAt} 점심 1시간`);
     lines.push(`${s.slotIndex}. ${s.timeLabel} ${s.final.name} [${stopBadge(s.final)}${grTag}]${swapNote}`);

@@ -60,14 +60,14 @@ export const StairVisualizer: React.FC<Props> = ({ spot, mode, limit }) => {
   const modeVerdict = (() => {
     if (wheels) {
       if (floors === 0 && spot.visitkorea.physicalCnt >= 4) {
-        return '단차 없이 휠체어·유모차 진입과 이동이 원활한 평지 코스예요.';
+        return '턱이 없어 휠체어나 유모차로 다니기 편한 평지예요.';
       }
       if (floors <= 2) {
-        return '평지 위주지만 박석·문턱 구간에서 바퀴 주행 시 보조가 필요해요.';
+        return '대체로 평지지만 돌길과 문턱에서는 밀어 줄 사람이 필요해요.';
       }
       return spot.mobility.can_bypass
-        ? '계단·급경사가 있어 아래 엘리베이터·우회 동선을 꼭 확인하세요.'
-        : '우회 경사로가 없어 휠체어·유모차 진입이 어려운 구간이에요.';
+        ? '계단이나 가파른 길이 있어요. 아래 덜 걷는 길을 꼭 확인하세요.'
+        : '돌아갈 경사로가 없어 휠체어나 유모차로 가기 어려워요.';
     }
     if (visit.kind === 'flat') return known === 0 ? '계단이나 오르막 걱정 없이 다닐 수 있어요.' : '계단이 있는지 가기 전에 전화로 확인하세요.';
     const climb = restDetail(visit, limit);
@@ -109,7 +109,7 @@ export const StairVisualizer: React.FC<Props> = ({ spot, mode, limit }) => {
           role="img"
           aria-label={
             floors === 0
-              ? `${spot.name} 단차 없는 평지 동선`
+              ? `${spot.name}, 턱 없는 평지`
               : `${spot.name} ${floorsText(spot.mobility)}`
           }
         >

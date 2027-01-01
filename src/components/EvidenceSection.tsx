@@ -18,11 +18,11 @@ export const EvidenceSection: React.FC<Props> = ({ audit }) => {
         <div className="evidence-summary-left">
           <span className="evidence-kicker">데이터 출처</span>
           <span className="evidence-headline">
-            <strong>GenRank.com</strong> AI 추천 순위와 한국관광공사 무장애 여행 정보를 결합했어요
+            <strong>GenRank.com</strong> AI 추천 순위와 한국관광공사 무장애 여행 정보를 함께 봤어요
           </span>
         </div>
         <span className="evidence-toggle-label">
-          산출 기준 보기 <ChevronDown size={15} strokeWidth={1.5} />
+          어떻게 셌는지 보기 <ChevronDown size={15} strokeWidth={1.5} />
         </span>
       </summary>
 
@@ -47,7 +47,7 @@ export const EvidenceSection: React.FC<Props> = ({ audit }) => {
             </p>
             <p className="evidence-method">
               판정 기준: 실내는 공공 무장애 편의시설(출입구·휠체어·화장실·주차), 야외는 SRTM 30m 지형 경사(1층 ≈ 3m)와
-              무장애 편의를 함께 반영합니다. · 결합 데이터: GenRank.com 주간 AI 추천 지수({formatWeek(audit.week_start)}) + 한국관광공사
+              무장애 편의를 함께 봐요. 쓴 자료: GenRank.com 주간 AI 추천 지수({formatWeek(audit.week_start)}) + 한국관광공사
               무장애 여행(access.visitkorea.or.kr) + 한국문화정보원 전국 배리어프리 문화예술관광지(2022년 11월 자료, 공공데이터포털 15111386)
             </p>
           </div>
@@ -70,7 +70,7 @@ export const EvidenceSection: React.FC<Props> = ({ audit }) => {
         </div>
 
         <div className="evidence-newsroom">
-          <h3 className="evidence-subhead">“가족이 가기 좋은 명소는?” 실제 AI 답변 발췌</h3>
+          <h3 className="evidence-subhead">“가족이 가기 좋은 명소는?” AI가 실제로 한 답</h3>
           <div className="evidence-grid">
             {audit.family_question_evidence.slice(0, 4).map((item, idx) => (
               <article key={`${item.model}-${idx}`} className="evidence-col">

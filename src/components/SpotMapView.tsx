@@ -2212,14 +2212,14 @@ export function SpotMapView({
           )}
 
           {!selectedItem && !selectedBfPlace && selectedLive && (
-            <div className="map-preview-card map-bf-preview" role="region" aria-label={`${selectedLive.name} 실시간 경사 판정`}>
+            <div className="map-preview-card map-bf-preview" role="region" aria-label={`${selectedLive.name} 높이`}>
               <div className="map-bf-preview-body">
                 <div className="map-preview-badges num">
                   <span className={`map-preview-floor ${selectedLive.grade}`}>
                     <i className={`badge-dot ${selectedLive.grade}`} />
                     {selectedLive.badgeLabel}
                   </span>
-                  <span className="map-preview-rank">공공 무장애 미등록</span>
+                  <span className="map-preview-rank">무장애 정보 없음</span>
                 </div>
 
                 <div className="map-preview-title-row">

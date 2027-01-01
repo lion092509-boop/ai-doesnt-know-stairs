@@ -557,16 +557,16 @@ export async function lookupLiveKoreanPlaces(rawQuery: string): Promise<LivePlac
           ? `비추천 · ${floors}층 오르막`
           : floors !== undefined && floors >= 3
             ? `오르막 ${floors}층`
-            : '확인 · 미등록';
+            : '정보 없음';
 
       const verdictReason =
         isTrap && elev
-          ? `아파트 ${elev.estFloors}층 높이 오르막 · 공공 무장애 시설도 미등록으로 비추천`
+          ? `아파트 ${elev.estFloors}층 높이 오르막이고 무장애 정보도 없어 권하지 않아요`
           : elev && elev.estFloors >= 3
-            ? `아파트 ${elev.estFloors}층 높이 오르막 · 공공 무장애 정보가 없어 경사·계단 확인 필요`
+            ? `아파트 ${elev.estFloors}층 높이 오르막이에요. 무장애 정보가 없으니 계단이 있는지 확인하세요`
             : elev
-              ? `경사는 완만(${elev.estFloors}층)하지만 공공 무장애(경사로·휠체어·화장실) 미등록 · 입구 단차 확인 필요`
-              : '공공 무장애 시설에 등록되지 않은 장소예요. 방문 전 계단·주차 동선을 확인하세요.';
+              ? `경사는 완만해요(${elev.estFloors}층). 경사로·휠체어·화장실 정보가 없으니 입구에 턱이 있는지 확인하세요`
+              : '무장애 정보가 없는 곳이에요. 가기 전에 계단과 주차장을 확인하세요.';
 
       return {
         id: `live-${h.place_id}`,

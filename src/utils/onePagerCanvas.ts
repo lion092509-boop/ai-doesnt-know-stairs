@@ -226,15 +226,15 @@ export async function downloadCourseOnePagerPng(course: RedesignedCourse): Promi
   y += COMPARE_H + 44;
   ctx.fillStyle = C_INK;
   ctx.font = `800 30px ${FONT}`;
-  ctx.fillText('추천 동선 타임라인', PAD_X, y + 32);
+  ctx.fillText('하루 시간표', PAD_X, y + 32);
 
   ctx.textAlign = 'right';
   ctx.fillStyle = C_INK3;
   ctx.font = `600 19px ${FONT}`;
   ctx.fillText(
     course.metrics.totalDriveMin > 0
-      ? `총 차량 이동 약 ${course.metrics.totalDriveMin}분 · ${course.metrics.totalRoadKm}km`
-      : '맞춤 코스 동선',
+      ? `차로 이동 모두 약 ${course.metrics.totalDriveMin}분 · ${course.metrics.totalRoadKm}km`
+      : '도는 순서',
     W - PAD_X,
     y + 32
   );
@@ -334,7 +334,7 @@ export async function downloadCourseOnePagerPng(course: RedesignedCourse): Promi
     } else if (stop.status === 'forced_kept') {
       ctx.fillStyle = C_DANGER;
       ctx.font = `700 19px ${FONT}`;
-      ctx.fillText(`원래 장소 유지 · ${stop.final.floorBadge} (${stop.swapReason})`, contentX, rowTop + 26);
+      ctx.fillText(`고른 곳 그대로 · ${stop.final.floorBadge} (${stop.swapReason})`, contentX, rowTop + 26);
     } else {
       ctx.fillStyle = C_FOREST;
       ctx.font = `700 19px ${FONT}`;
@@ -436,7 +436,7 @@ export async function downloadCourseOnePagerPng(course: RedesignedCourse): Promi
   // Trigger download
   const safeName = course.title.replace(/[^\w가-힣-]+/g, '_');
   const link = document.createElement('a');
-  link.download = `${safeName}_원페이저.png`;
+  link.download = `${safeName}_한장일정.png`;
   link.href = canvas.toDataURL('image/png');
   link.click();
 }
